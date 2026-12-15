@@ -14842,6 +14842,25 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   }
 
   // src/speech.ts
+  var ACCENT_KEY = "read-english.accent";
+  var currentAccent = "us";
+  function initAccent() {
+    try {
+      const saved = window.localStorage.getItem(ACCENT_KEY);
+      if (saved === "uk" || saved === "us") currentAccent = saved;
+    } catch {
+    }
+  }
+  function getAccent() {
+    return currentAccent;
+  }
+  function setAccent(next) {
+    currentAccent = next;
+    try {
+      window.localStorage.setItem(ACCENT_KEY, next);
+    } catch {
+    }
+  }
   var chosen = null;
   var chosenUs = null;
   var chosenUk = null;
@@ -14902,7 +14921,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       refreshAccents();
     }, 600);
   }
-  function speak(text, rate = 0.85, accent = "us") {
+  function speak(text, rate = 0.85, accent = currentAccent) {
     if (!speechSupported) return false;
     const synth = window.speechSynthesis;
     if (!chosen) chosen = chooseVoice();
@@ -25456,22 +25475,57 @@ zucchini	Zucchini has water and fiber.	\u062A\u062D\u062A\u0648\u064A \u0627\u06
     const general = dictLoaded() ? suggestGeneral(q3, 8).filter((word) => !taken.has(word) && !glossary[word]) : [];
     return [...course.map((word) => ({ word, general: false })), ...general.map((word) => ({ word, general: true }))].slice(0, 8);
   }
+  var US_FLAG = /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("svg", { viewBox: "0 0 20 14", width: "19", height: "13", "aria-hidden": "true", focusable: "false", children: [
+    /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("rect", { width: "20", height: "14", fill: "#fff" }),
+    /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("g", { fill: "#b22234", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("rect", { width: "20", height: "2", y: "0" }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("rect", { width: "20", height: "2", y: "4" }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("rect", { width: "20", height: "2", y: "8" }),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("rect", { width: "20", height: "2", y: "12" })
+    ] }),
+    /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("rect", { width: "9", height: "8", fill: "#3c3b6e" })
+  ] });
+  var UK_FLAG = /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("svg", { viewBox: "0 0 20 14", width: "19", height: "13", "aria-hidden": "true", focusable: "false", children: [
+    /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("rect", { width: "20", height: "14", fill: "#012169" }),
+    /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M0 0l20 14M20 0L0 14", stroke: "#fff", strokeWidth: "3.4" }),
+    /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M0 0l20 14M20 0L0 14", stroke: "#c8102e", strokeWidth: "1.6" }),
+    /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M10 0v14M0 7h20", stroke: "#fff", strokeWidth: "4.6" }),
+    /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M10 0v14M0 7h20", stroke: "#c8102e", strokeWidth: "2.6" })
+  ] });
   function SoundButtons({ word }) {
-    return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("span", { className: "en-sound-pair", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("button", { type: "button", className: "en-sound-btn", onClick: () => speak(word, 0.9, "us"), "aria-label": `\u0646\u0637\u0642 \u0623\u0645\u0631\u064A\u0643\u064A \u0644\u0643\u0644\u0645\u0629 ${word}`, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("svg", { viewBox: "0 0 16 16", width: "13", height: "13", "aria-hidden": "true", focusable: "false", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M2.5 6h2L8 3.2v9.6L4.5 10h-2z", fill: "currentColor" }),
-          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M10.2 5.4a3.4 3.4 0 0 1 0 5.2M11.8 3.6a5.8 5.8 0 0 1 0 8.8", fill: "none", stroke: "currentColor", strokeWidth: "1.1", strokeLinecap: "round" })
-        ] }),
-        "\u0623\u0645\u0631\u064A\u0643\u064A"
-      ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("button", { type: "button", className: "en-sound-btn", onClick: () => speak(word, 0.9, "uk"), "aria-label": `\u0646\u0637\u0642 \u0628\u0631\u064A\u0637\u0627\u0646\u064A \u0644\u0643\u0644\u0645\u0629 ${word}`, children: [
-        /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("svg", { viewBox: "0 0 16 16", width: "13", height: "13", "aria-hidden": "true", focusable: "false", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M2.5 6h2L8 3.2v9.6L4.5 10h-2z", fill: "currentColor" }),
-          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M10.2 5.4a3.4 3.4 0 0 1 0 5.2M11.8 3.6a5.8 5.8 0 0 1 0 8.8", fill: "none", stroke: "currentColor", strokeWidth: "1.1", strokeLinecap: "round" })
-        ] }),
-        "\u0628\u0631\u064A\u0637\u0627\u0646\u064A"
-      ] })
+    const [accent, setLocal] = import_react30.default.useState(() => getAccent());
+    const pick = (next) => {
+      setAccent(next);
+      setLocal(next);
+      speak(word, 0.9, next);
+    };
+    return /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("span", { className: "en-sound-pair", role: "group", "aria-label": "\u0627\u062E\u062A\u0627\u0631 \u0627\u0644\u0646\u0637\u0642: \u0623\u0645\u0631\u064A\u0643\u064A \u0623\u0648 \u0628\u0631\u064A\u0637\u0627\u0646\u064A", children: [
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(
+        "button",
+        {
+          type: "button",
+          className: accent === "us" ? "en-accent-btn is-on" : "en-accent-btn",
+          "aria-pressed": accent === "us",
+          onClick: () => pick("us"),
+          children: [
+            US_FLAG,
+            /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "en-accent-label", children: "\u0623\u0645\u0631\u064A\u0643\u064A" })
+          ]
+        }
+      ),
+      /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(
+        "button",
+        {
+          type: "button",
+          className: accent === "uk" ? "en-accent-btn is-on" : "en-accent-btn",
+          "aria-pressed": accent === "uk",
+          onClick: () => pick("uk"),
+          children: [
+            UK_FLAG,
+            /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "en-accent-label", children: "\u0628\u0631\u064A\u0637\u0627\u0646\u064A" })
+          ]
+        }
+      )
     ] });
   }
   function CreditName({ id: id2, name }) {
@@ -28103,6 +28157,11 @@ Public License instead of this License.`;
     }, []);
     const stored = Array.isArray(saved.done) ? saved.done : [];
     const [theme, setTheme] = (0, import_react35.useState)(() => readTheme());
+    const [accent, setAccentState] = (0, import_react35.useState)(() => getAccent());
+    const pickAccent = (next) => {
+      setAccent(next);
+      setAccentState(next);
+    };
     const [themeOpen, setThemeOpen] = (0, import_react35.useState)(false);
     (0, import_react35.useEffect)(() => {
       applyTheme(theme);
@@ -28200,6 +28259,10 @@ Public License instead of this License.`;
           /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("button", { type: "button", className: size === 2 ? "en-size-btn is-on" : "en-size-btn", onClick: () => setSize(2), "aria-pressed": size === 2, children: "\u0623" }),
           /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("button", { type: "button", className: size === 3 ? "en-size-btn is-on" : "en-size-btn", onClick: () => setSize(3), "aria-pressed": size === 3, children: "\u0623" })
         ] }),
+        /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)("span", { className: "en-accent-switch", role: "group", "aria-label": "\u0646\u0637\u0642 \u0623\u0645\u0631\u064A\u0643\u064A \u0623\u0648 \u0628\u0631\u064A\u0637\u0627\u0646\u064A", children: [
+          /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("button", { type: "button", className: accent === "us" ? "en-accent-mini is-on" : "en-accent-mini", "aria-pressed": accent === "us", onClick: () => pickAccent("us"), children: "US" }),
+          /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("button", { type: "button", className: accent === "uk" ? "en-accent-mini is-on" : "en-accent-mini", "aria-pressed": accent === "uk", onClick: () => pickAccent("uk"), children: "UK" })
+        ] }),
         /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)("div", { className: "en-theme", onClick: (event) => event.stopPropagation(), children: [
           /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)(
             "button",
@@ -28266,6 +28329,7 @@ Public License instead of this License.`;
   // src/main.tsx
   var import_jsx_runtime34 = __toESM(require_jsx_runtime());
   applyTheme(readTheme());
+  initAccent();
   (0, import_client.createRoot)(document.getElementById("root")).render(/* @__PURE__ */ (0, import_jsx_runtime34.jsx)(FileRouter, { children: /* @__PURE__ */ (0, import_jsx_runtime34.jsx)(App, {}) }));
   var warm = () => {
     void loadDict();
