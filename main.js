@@ -27416,8 +27416,45 @@ Public License instead of this License.`;
   }
 
   // src/theme.ts
-  var DESIGN = "classic";
-  var START_MODE = DESIGN === "lux" ? "dark" : "light";
+  var THEMES = [
+    { id: "classic-light", label: "\u0643\u062A\u0627\u0628", design: "classic", mode: "light", dot: "#7d5f1c" },
+    { id: "classic-dark", label: "\u0643\u062A\u0627\u0628 \u062F\u0627\u0643\u0646", design: "classic", mode: "dark", dot: "#d3ae63" },
+    { id: "modern-light", label: "\u062D\u062F\u064A\u062B", design: "modern", mode: "light", dot: "#4f46e5" },
+    { id: "modern-dark", label: "\u0644\u064A\u0644\u064A", design: "modern", mode: "dark", dot: "#8f8dff" },
+    { id: "lux-dark", label: "\u0641\u0627\u062E\u0631", design: "lux", mode: "dark", dot: "#c9a24a" },
+    { id: "emerald-light", label: "\u0632\u0645\u0631\u062F\u064A", design: "emerald", mode: "light", dot: "#1f6b4a" },
+    { id: "emerald-dark", label: "\u0632\u0645\u0631\u062F\u064A \u062F\u0627\u0643\u0646", design: "emerald", mode: "dark", dot: "#7fce9f" },
+    { id: "ink-light", label: "\u062D\u0628\u0631\u064A", design: "ink", mode: "light", dot: "#0b0b0b" }
+  ];
+  var KEY = "read-english.theme";
+  function findTheme(id2) {
+    return THEMES.find((theme) => theme.id === id2) || THEMES[0];
+  }
+  function readTheme() {
+    try {
+      return findTheme(window.localStorage.getItem(KEY));
+    } catch {
+      return THEMES[0];
+    }
+  }
+  function applyTheme(theme) {
+    const root = document.documentElement;
+    root.dataset.design = theme.design;
+    root.dataset.theme = theme.mode;
+  }
+  function saveTheme(theme) {
+    applyTheme(theme);
+    try {
+      window.localStorage.setItem(KEY, theme.id);
+    } catch {
+    }
+  }
+  function flipMode(theme) {
+    const wanted = theme.mode === "dark" ? "light" : "dark";
+    return THEMES.find((item) => item.design === theme.design && item.mode === wanted) || theme;
+  }
+  var DESIGN = THEMES[0].design;
+  var START_MODE = THEMES[0].mode;
 
   // src/App.tsx
   var import_jsx_runtime33 = __toESM(require_jsx_runtime());
@@ -27832,7 +27869,7 @@ Public License instead of this License.`;
             ] }),
             " \u2014 \u0627\u0639\u0645\u0644 bookmark \u0639\u0644\u064A\u0647\u060C \u0648\u062A\u0631\u062C\u0639 \u0628\u064A\u0647 \u0644\u0646\u0641\u0633 \u0627\u0644\u062F\u0631\u0633 \u0641\u064A \u0623\u064A \u0648\u0642\u062A."
           ] }),
-          /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("span", { children: "\u0627\u0644\u062A\u0642\u062F\u0645 \u0645\u0634 \u0645\u062D\u0641\u0648\u0638 \u0644\u0648 \u0642\u0641\u0644\u062A \u0627\u0644\u0635\u0641\u062D\u0629\u060C \u0641\u0647\u064A\u0628\u062F\u0623 \u0645\u0646 \u0627\u0644\u0623\u0648\u0644 \u062A\u0627\u0646\u064A." })
+          /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("span", { children: "\u0627\u0644\u062A\u0642\u062F\u0645 \u0628\u064A\u062A\u062D\u0641\u0638 \u0639\u0644\u0649 \u0627\u0644\u062C\u0647\u0627\u0632 \u062F\u0647\u060C \u0648\u0644\u064A\u0646\u0643 \u0627\u0644\u062A\u0642\u062F\u0645 \u0628\u064A\u0645\u0634\u064A \u0645\u0639\u0627\u0643 \u0639\u0644\u0649 \u0623\u064A \u062C\u0647\u0627\u0632." })
         ] }),
         !speechSupported ? /* @__PURE__ */ (0, import_jsx_runtime33.jsx)(Go, { title: "\u0627\u0644\u0635\u0648\u062A \u0645\u0634 \u0634\u063A\u0627\u0644 \u0641\u064A \u0627\u0644\u0645\u062A\u0635\u0641\u062D \u062F\u0647", tone: "warning", children: "\u0627\u0641\u062A\u062D \u0627\u0644\u0635\u0641\u062D\u0629 \u0641\u064A Chrome \u0623\u0648 Safari\u060C \u0648\u062F\u0648\u0633 \u0639\u0644\u0649 \u0623\u064A \u0643\u0644\u0645\u0629 \u062A\u0633\u0645\u0639\u0647\u0627." }) : null
       ] })
@@ -28024,20 +28061,69 @@ Public License instead of this License.`;
       !speechSupported ? /* @__PURE__ */ (0, import_jsx_runtime33.jsx)(Go, { title: "\u0627\u0644\u0635\u0648\u062A \u0645\u0634 \u0634\u063A\u0627\u0644 \u0641\u064A \u0627\u0644\u0645\u062A\u0635\u0641\u062D \u062F\u0647", tone: "warning", children: "\u0627\u0641\u062A\u062D \u0627\u0644\u0635\u0641\u062D\u0629 \u0641\u064A Chrome \u0623\u0648 Safari\u060C \u0648\u062F\u0648\u0633 \u0639\u0644\u0649 \u0623\u064A \u0643\u0644\u0645\u0629 \u062A\u0633\u0645\u0639\u0647\u0627." }) : null
     ] });
   }
+  var STORE_KEY = "read-english.progress.v1";
+  function readStoredProgress() {
+    try {
+      const raw = window.localStorage.getItem(STORE_KEY);
+      if (!raw) return { done: [], opened: [] };
+      const parsed = JSON.parse(raw);
+      return {
+        done: Array.isArray(parsed.done) ? parsed.done : [],
+        opened: Array.isArray(parsed.opened) ? parsed.opened : []
+      };
+    } catch {
+      return { done: [], opened: [] };
+    }
+  }
+  function writeStoredProgress(value) {
+    try {
+      window.localStorage.setItem(STORE_KEY, JSON.stringify(value));
+    } catch {
+    }
+  }
+  function storageWorks() {
+    try {
+      window.localStorage.setItem("read-english.probe", "1");
+      window.localStorage.removeItem("read-english.probe");
+      return true;
+    } catch {
+      return false;
+    }
+  }
   function App() {
     const seeded = (0, import_react35.useMemo)(readProgressFromUrl, []);
-    const [saved, setSaved] = (0, import_react35.useState)({ done: seeded.done });
+    const local = (0, import_react35.useMemo)(readStoredProgress, []);
+    const canStore = (0, import_react35.useMemo)(storageWorks, []);
+    const [saved, setSaved] = (0, import_react35.useState)({ done: Array.from(/* @__PURE__ */ new Set([...seeded.done, ...local.done])) });
     const [session, setSession] = (0, import_react35.useState)([]);
-    const [opened, setOpened] = (0, import_react35.useState)(seeded.opened);
+    const [opened, setOpened] = (0, import_react35.useState)(Array.from(/* @__PURE__ */ new Set([...seeded.opened, ...local.opened])));
     const [size, setSize] = (0, import_react35.useState)(2);
     (0, import_react35.useEffect)(() => {
       startSpeech();
     }, []);
     const stored = Array.isArray(saved.done) ? saved.done : [];
-    const [mode, setMode] = (0, import_react35.useState)(START_MODE);
+    const [theme, setTheme] = (0, import_react35.useState)(() => readTheme());
+    const [themeOpen, setThemeOpen] = (0, import_react35.useState)(false);
     (0, import_react35.useEffect)(() => {
-      document.documentElement.dataset.theme = mode;
-    }, [mode]);
+      applyTheme(theme);
+    }, [theme]);
+    (0, import_react35.useEffect)(() => {
+      if (!themeOpen) return;
+      const close = () => setThemeOpen(false);
+      const onKey = (event) => {
+        if (event.key === "Escape") setThemeOpen(false);
+      };
+      document.addEventListener("click", close);
+      document.addEventListener("keydown", onKey);
+      return () => {
+        document.removeEventListener("click", close);
+        document.removeEventListener("keydown", onKey);
+      };
+    }, [themeOpen]);
+    const pickTheme = (next) => {
+      setTheme(next);
+      saveTheme(next);
+    };
     (0, import_react35.useEffect)(() => {
       document.documentElement.dataset.size = String(size);
     }, [size]);
@@ -28054,7 +28140,11 @@ Public License instead of this License.`;
           return;
         }
         if (event.key === "d" || event.key === "D") {
-          setMode((current) => current === "dark" ? "light" : "dark");
+          setTheme((current) => {
+            const next = flipMode(current);
+            saveTheme(next);
+            return next;
+          });
           return;
         }
         if (event.key === " ") {
@@ -28079,14 +28169,21 @@ Public License instead of this License.`;
       return () => document.removeEventListener("keydown", onKey);
     }, []);
     const done = Array.from(/* @__PURE__ */ new Set([...stored, ...session]));
-    const markOpened = (id2) => setOpened((items) => items.includes(id2) ? items : [...items, id2]);
+    const markOpened = (id2) => setOpened((items) => {
+      if (items.includes(id2)) return items;
+      const next = [...items, id2];
+      writeStoredProgress({ done: stored, opened: next });
+      return next;
+    });
     const markDone = (id2) => {
       if (done.includes(id2)) return;
       setSession((items) => items.includes(id2) ? items : [...items, id2]);
-      setSaved({ done: [...stored, id2] });
+      const next = [...stored, id2];
+      writeStoredProgress({ done: next, opened });
+      setSaved({ done: next });
     };
     const progressLink = `${ORIGIN}/?d=${done.join(",")}&o=${opened.join(",")}`;
-    const progressText = seeded.done.length || seeded.opened.length ? "\u0627\u0644\u062A\u0642\u062F\u0645 \u062F\u0647 \u062C\u0627\u064A \u0645\u0646 \u0644\u064A\u0646\u0643 \u0627\u0644\u062A\u0642\u062F\u0645 \u0627\u0644\u0644\u064A \u0641\u062A\u062D\u062A\u0647\u060C \u0648\u0647\u0648 \u0645\u062D\u0641\u0648\u0638 \u0641\u064A \u0627\u0644\u0644\u064A\u0646\u0643 \u0646\u0641\u0633\u0647." : "\u0627\u0644\u062A\u0642\u062F\u0645 \u0628\u064A\u062A\u062D\u0633\u0628 \u0641\u064A \u0627\u0644\u0635\u0641\u062D\u0629 \u062F\u064A \u0628\u0633: \u0627\u0644\u0645\u062A\u0635\u0641\u062D \u0628\u064A\u0645\u0646\u0639 \u0627\u0644\u0635\u0641\u062D\u0629 \u0625\u0646\u0647\u0627 \u062A\u062E\u0632\u0646 \u0623\u064A \u062D\u0627\u062C\u0629 \u0639\u0644\u0649 \u062C\u0647\u0627\u0632\u0643\u060C \u0641\u0644\u0648 \u0642\u0641\u0644\u062A \u0627\u0644\u0635\u0641\u062D\u0629 \u0627\u0644\u062A\u0642\u062F\u0645 \u064A\u0628\u062F\u0623 \u0645\u0646 \u0627\u0644\u0623\u0648\u0644. \u0627\u0644\u062D\u0644: \u0644\u064A\u0646\u0643 \u0627\u0644\u062A\u0642\u062F\u0645 \u0627\u0644\u0644\u064A \u062A\u062D\u062A \u2014 \u0627\u0639\u0645\u0644\u0647 bookmark\u060C \u0648\u0623\u0648\u0644 \u0645\u0627 \u062A\u0641\u062A\u062D\u0647 \u062A\u0642\u062F\u0645\u0643 \u064A\u0631\u062C\u0639 \u0632\u064A \u0645\u0627 \u0647\u0648.";
+    const progressText = seeded.done.length || seeded.opened.length ? "\u0627\u0644\u062A\u0642\u062F\u0645 \u062F\u0647 \u062C\u0627\u064A \u0645\u0646 \u0644\u064A\u0646\u0643 \u0627\u0644\u062A\u0642\u062F\u0645 \u0627\u0644\u0644\u064A \u0641\u062A\u062D\u062A\u0647\u060C \u0648\u0627\u062A\u062D\u0641\u0638 \u0639\u0644\u0649 \u0627\u0644\u062C\u0647\u0627\u0632 \u062F\u0647 \u0643\u0645\u0627\u0646." : canStore ? "\u0627\u0644\u062A\u0642\u062F\u0645 \u0628\u064A\u062A\u062D\u0641\u0638 \u0639\u0644\u0649 \u0627\u0644\u062C\u0647\u0627\u0632 \u062F\u0647 \u0644\u0648\u062D\u062F\u0647\u060C \u0641\u0644\u0648 \u0642\u0641\u0644\u062A \u0627\u0644\u0635\u0641\u062D\u0629 \u0648\u0641\u062A\u062D\u062A\u0647\u0627 \u062A\u0627\u0646\u064A \u0647\u062A\u0644\u0627\u0642\u064A\u0647 \u0632\u064A \u0645\u0627 \u0647\u0648. \u0644\u064A\u0646\u0643 \u0627\u0644\u062A\u0642\u062F\u0645 \u0627\u0644\u0644\u064A \u062A\u062D\u062A \u0628\u064A\u062E\u0644\u064A\u0647 \u064A\u0645\u0634\u064A \u0645\u0639\u0627\u0643 \u0639\u0644\u0649 \u0623\u064A \u062C\u0647\u0627\u0632 \u062A\u0627\u0646\u064A." : "\u0627\u0644\u062A\u0642\u062F\u0645 \u0628\u064A\u062A\u062D\u0633\u0628 \u0641\u064A \u0627\u0644\u0635\u0641\u062D\u0629 \u062F\u064A \u0628\u0633: \u0627\u0644\u0645\u062A\u0635\u0641\u062D \u0628\u064A\u0645\u0646\u0639 \u0627\u0644\u0635\u0641\u062D\u0629 \u0625\u0646\u0647\u0627 \u062A\u062E\u0632\u0646 \u0623\u064A \u062D\u0627\u062C\u0629 \u0639\u0644\u0649 \u062C\u0647\u0627\u0632\u0643\u060C \u0641\u0644\u0648 \u0642\u0641\u0644\u062A \u0627\u0644\u0635\u0641\u062D\u0629 \u0627\u0644\u062A\u0642\u062F\u0645 \u064A\u0628\u062F\u0623 \u0645\u0646 \u0627\u0644\u0623\u0648\u0644. \u0627\u0644\u062D\u0644: \u0644\u064A\u0646\u0643 \u0627\u0644\u062A\u0642\u062F\u0645 \u0627\u0644\u0644\u064A \u062A\u062D\u062A \u2014 \u0627\u0639\u0645\u0644\u0647 bookmark\u060C \u0648\u0623\u0648\u0644 \u0645\u0627 \u062A\u0641\u062A\u062D\u0647 \u062A\u0642\u062F\u0645\u0643 \u064A\u0631\u062C\u0639 \u0632\u064A \u0645\u0627 \u0647\u0648.";
     return /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)(cu, { lang: "ar", dir: "rtl", children: [
       /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)("div", { className: "en-topnav", children: [
         /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)("nav", { className: "file-nav", "aria-label": "\u0635\u0641\u062D\u0627\u062A \u0627\u0644\u0645\u0648\u0642\u0639", children: [
@@ -28103,16 +28200,40 @@ Public License instead of this License.`;
           /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("button", { type: "button", className: size === 2 ? "en-size-btn is-on" : "en-size-btn", onClick: () => setSize(2), "aria-pressed": size === 2, children: "\u0623" }),
           /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("button", { type: "button", className: size === 3 ? "en-size-btn is-on" : "en-size-btn", onClick: () => setSize(3), "aria-pressed": size === 3, children: "\u0623" })
         ] }),
-        /* @__PURE__ */ (0, import_jsx_runtime33.jsx)(
-          "button",
-          {
-            type: "button",
-            className: "en-theme-toggle",
-            "aria-pressed": mode === "dark",
-            onClick: () => setMode(mode === "dark" ? "light" : "dark"),
-            children: mode === "dark" ? "\u0644\u0627\u064A\u062A" : "\u062F\u0627\u0631\u0643"
-          }
-        )
+        /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)("div", { className: "en-theme", onClick: (event) => event.stopPropagation(), children: [
+          /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)(
+            "button",
+            {
+              type: "button",
+              className: "en-theme-toggle",
+              "aria-expanded": themeOpen,
+              "aria-haspopup": "menu",
+              onClick: () => setThemeOpen((open) => !open),
+              children: [
+                /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("span", { className: "en-theme-dot", style: { background: theme.dot }, "aria-hidden": "true" }),
+                theme.label
+              ]
+            }
+          ),
+          themeOpen ? /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("div", { className: "en-theme-panel", role: "menu", "aria-label": "\u0627\u062E\u062A\u064A\u0627\u0631 \u0627\u0644\u0645\u0638\u0647\u0631", children: THEMES.map((item) => /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)(
+            "button",
+            {
+              type: "button",
+              role: "menuitemradio",
+              "aria-checked": item.id === theme.id,
+              className: `en-theme-row${item.id === theme.id ? " is-on" : ""}`,
+              onClick: () => {
+                pickTheme(item);
+                setThemeOpen(false);
+              },
+              children: [
+                /* @__PURE__ */ (0, import_jsx_runtime33.jsx)("span", { className: "en-theme-dot", style: { background: item.dot }, "aria-hidden": "true" }),
+                item.label
+              ]
+            },
+            item.id
+          )) }) : null
+        ] })
       ] }),
       /* @__PURE__ */ (0, import_jsx_runtime33.jsxs)(Routes, { children: [
         /* @__PURE__ */ (0, import_jsx_runtime33.jsx)(Route, { path: "/", element: /* @__PURE__ */ (0, import_jsx_runtime33.jsx)(Home, { done, opened, progressText, progressLink }) }),
@@ -28144,7 +28265,7 @@ Public License instead of this License.`;
 
   // src/main.tsx
   var import_jsx_runtime34 = __toESM(require_jsx_runtime());
-  document.documentElement.dataset.design = DESIGN;
+  applyTheme(readTheme());
   (0, import_client.createRoot)(document.getElementById("root")).render(/* @__PURE__ */ (0, import_jsx_runtime34.jsx)(FileRouter, { children: /* @__PURE__ */ (0, import_jsx_runtime34.jsx)(App, {}) }));
   var warm = () => {
     void loadDict();
