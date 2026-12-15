@@ -7309,18 +7309,20 @@ html[data-size="3"] .file-card {
 }
 @media (min-width: 1200px) {
   .en-video-wrap {
-    gap: 40px;
+    gap: 26px;
     align-items: flex-start;
   }
   .en-video-frame {
-    height: clamp(620px, 76vh, 740px);
+    width: clamp(370px, 27vw, 400px);
+    height: auto;
   }
   .en-video-frame.is-large {
-    height: clamp(700px, 86vh, 820px);
+    width: clamp(430px, 31vw, 470px);
+    height: auto;
   }
   .en-video-side {
-    max-width: 460px;
-    flex: 1 1 380px;
+    flex: 1 1 230px;
+    max-width: 262px;
   }
   .en-video-lead {
     font-size: 15px;
