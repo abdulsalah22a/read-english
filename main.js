@@ -25648,6 +25648,10 @@ zucchini	Zucchini has water and fiber.	\u062A\u062D\u062A\u0648\u064A \u0627\u06
   var import_jsx_runtime28 = __toESM(require_jsx_runtime());
   var TOKEN = /([A-Za-z]+(?:'[A-Za-z]+)?)/g;
   function Popover({ open, onClose }) {
+    const born = (0, import_react31.useRef)(Date.now());
+    (0, import_react31.useEffect)(() => {
+      born.current = Date.now();
+    }, [open.word, open.key]);
     (0, import_react31.useEffect)(() => {
       const onDown = (event) => {
         const target = event.target;
@@ -25657,36 +25661,52 @@ zucchini	Zucchini has water and fiber.	\u062A\u062D\u062A\u0648\u064A \u0627\u06
       const onKey = (event) => {
         if (event.key === "Escape") onClose();
       };
+      const onViewportChange = (event) => {
+        const target = event.target;
+        if (target && target.closest && target.closest(".en-pop")) return;
+        if (Date.now() - born.current < 900) return;
+        onClose();
+      };
       document.addEventListener("pointerdown", onDown, true);
       document.addEventListener("keydown", onKey);
-      window.addEventListener("scroll", onClose, true);
-      window.addEventListener("resize", onClose);
+      window.addEventListener("scroll", onViewportChange, true);
+      window.addEventListener("resize", onViewportChange);
       return () => {
         document.removeEventListener("pointerdown", onDown, true);
         document.removeEventListener("keydown", onKey);
-        window.removeEventListener("scroll", onClose, true);
-        window.removeEventListener("resize", onClose);
+        window.removeEventListener("scroll", onViewportChange, true);
+        window.removeEventListener("resize", onViewportChange);
       };
     }, [onClose]);
     const general = open.ar ? null : lookupGeneral(open.word);
     const meaning = open.ar || general?.ar || null;
     const own = exampleOf(open.word);
     const example = own ? [own.en, own.ar] : exampleGeneral(open.word);
-    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("div", { className: open.up ? "en-pop is-up" : "en-pop", style: { left: open.x, top: open.y }, role: "tooltip", children: [
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "en-pop-top", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "en-pop-word", dir: "ltr", children: open.word }),
-        general?.via ? /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "en-pop-via", dir: "ltr", children: [
-          "\u2190 ",
-          general.via
-        ] }) : null
-      ] }),
-      /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(SoundButtons, { word: open.word }),
-      meaning ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "en-pop-ar", children: meaning }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "en-pop-ar en-pop-miss", children: dictLoaded() ? "\u0627\u0644\u0643\u0644\u0645\u0629 \u062F\u064A \u0645\u0634 \u0641\u064A \u0627\u0644\u0642\u0627\u0645\u0648\u0633" : "\u0628\u062D\u0645\u0651\u0644 \u0627\u0644\u0642\u0627\u0645\u0648\u0633\u2026" }),
-      example ? /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "en-pop-ex", children: [
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "en-pop-en", dir: "ltr", children: example[0] }),
-        /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "en-pop-exar", children: example[1] })
-      ] }) : null
-    ] });
+    return /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)(
+      "div",
+      {
+        className: open.up ? "en-pop is-up" : "en-pop",
+        style: { left: open.x, top: open.y },
+        role: "tooltip",
+        onPointerDown: (event) => event.stopPropagation(),
+        onClick: (event) => event.stopPropagation(),
+        children: [
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "en-pop-top", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "en-pop-word", dir: "ltr", children: open.word }),
+            general?.via ? /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "en-pop-via", dir: "ltr", children: [
+              "\u2190 ",
+              general.via
+            ] }) : null
+          ] }),
+          /* @__PURE__ */ (0, import_jsx_runtime28.jsx)(SoundButtons, { word: open.word }),
+          meaning ? /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "en-pop-ar", children: meaning }) : /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "en-pop-ar en-pop-miss", children: dictLoaded() ? "\u0627\u0644\u0643\u0644\u0645\u0629 \u062F\u064A \u0645\u0634 \u0641\u064A \u0627\u0644\u0642\u0627\u0645\u0648\u0633" : "\u0628\u062D\u0645\u0651\u0644 \u0627\u0644\u0642\u0627\u0645\u0648\u0633\u2026" }),
+          example ? /* @__PURE__ */ (0, import_jsx_runtime28.jsxs)("span", { className: "en-pop-ex", children: [
+            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "en-pop-en", dir: "ltr", children: example[0] }),
+            /* @__PURE__ */ (0, import_jsx_runtime28.jsx)("span", { className: "en-pop-exar", children: example[1] })
+          ] }) : null
+        ]
+      }
+    );
   }
   function EnWords({ text, className, dir }) {
     const [open, setOpen] = (0, import_react31.useState)(null);
@@ -25708,10 +25728,11 @@ zucchini	Zucchini has water and fiber.	\u062A\u062D\u062A\u0648\u064A \u0627\u06
       const rect = element.getBoundingClientRect();
       const ar2 = meaningOf(word);
       if (!ar2 && !dictLoaded()) void loadDict().catch(() => void 0);
-      const up = rect.bottom > window.innerHeight - 210;
-      const half = Math.min(140, window.innerWidth / 2 - 8);
+      const up = rect.bottom > window.innerHeight - 230 && rect.top > 240;
+      const half = Math.min(146, window.innerWidth / 2 - 8);
       const x2 = Math.min(Math.max(rect.left + rect.width / 2, half), window.innerWidth - half);
-      setOpen({ key: word.toLowerCase(), word, ar: ar2, x: x2, y: up ? rect.top - 8 : rect.bottom + 8, up });
+      const y = up ? Math.max(rect.top - 8, 220) : rect.bottom + 8;
+      setOpen({ key: word.toLowerCase(), word, ar: ar2, x: x2, y, up });
     };
     const hoverable = typeof window !== "undefined" && window.matchMedia ? window.matchMedia("(hover: hover) and (pointer: fine)").matches : false;
     const parts = text.split(TOKEN);
