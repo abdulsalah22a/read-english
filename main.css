@@ -6988,37 +6988,37 @@ html[data-size="3"] .file-card {
 /* src/theme.css */
 @font-face {
   font-family: "Course Naskh";
-  src: url(/fonts/naskh-400.ttf) format("truetype");
+  src: url(fonts/naskh-400.ttf) format("truetype");
   font-weight: 400;
   font-display: swap;
 }
 @font-face {
   font-family: "Course Naskh";
-  src: url(/fonts/naskh-600.ttf) format("truetype");
+  src: url(fonts/naskh-600.ttf) format("truetype");
   font-weight: 600;
   font-display: swap;
 }
 @font-face {
   font-family: "Course Kufi";
-  src: url(/fonts/kufi-400.ttf) format("truetype");
+  src: url(fonts/kufi-400.ttf) format("truetype");
   font-weight: 400;
   font-display: swap;
 }
 @font-face {
   font-family: "Course Kufi";
-  src: url(/fonts/kufi-500.ttf) format("truetype");
+  src: url(fonts/kufi-500.ttf) format("truetype");
   font-weight: 500;
   font-display: swap;
 }
 @font-face {
   font-family: "Course Sans";
-  src: url(/fonts/sans-400.ttf) format("truetype");
+  src: url(fonts/sans-400.ttf) format("truetype");
   font-weight: 400;
   font-display: swap;
 }
 @font-face {
   font-family: "Course Sans";
-  src: url(/fonts/sans-500.ttf) format("truetype");
+  src: url(fonts/sans-500.ttf) format("truetype");
   font-weight: 500;
   font-display: swap;
 }
