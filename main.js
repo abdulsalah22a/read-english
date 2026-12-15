@@ -27335,6 +27335,9 @@ zucchini	Zucchini has water and fiber.	\u062A\u062D\u062A\u0648\u064A \u0627\u06
 
   // src/words.tsx
   var TOKEN = /([A-Za-z]+(?:'[A-Za-z]+)?)/g;
+  function CheckMark() {
+    return /* @__PURE__ */ jsx("span", { className: "en-sheet-check", "aria-hidden": "true", children: /* @__PURE__ */ jsx("svg", { viewBox: "0 0 16 16", width: "14", height: "14", focusable: "false", children: /* @__PURE__ */ jsx("path", { d: "M3 8.4l3.3 3.3L13 5", stroke: "currentColor", strokeWidth: "2", fill: "none", strokeLinecap: "round", strokeLinejoin: "round" }) }) });
+  }
   function WordSheet({ open, onClose }) {
     const [accent, setLocalAccent] = useState(() => getAccent());
     const [dy, setDy] = useState(0);
@@ -27425,7 +27428,7 @@ zucchini	Zucchini has water and fiber.	\u062A\u062D\u062A\u0648\u064A \u0627\u06
                   children: [
                     /* @__PURE__ */ jsx("span", { className: "en-sheet-flag", children: US_FLAG }),
                     /* @__PURE__ */ jsx("span", { className: "en-sheet-accent-label", children: "\u0623\u0645\u0631\u064A\u0643\u064A" }),
-                    /* @__PURE__ */ jsx("span", { className: "en-sheet-accent-hint", children: accent === "us" ? "\u0645\u062E\u062A\u0627\u0631 \xB7 \u062F\u0648\u0633 \u062A\u0633\u0645\u0639" : "\u062F\u0648\u0633 \u062A\u0633\u0645\u0639" })
+                    accent === "us" ? /* @__PURE__ */ jsx(CheckMark, {}) : null
                   ]
                 }
               ),
@@ -27439,7 +27442,7 @@ zucchini	Zucchini has water and fiber.	\u062A\u062D\u062A\u0648\u064A \u0627\u06
                   children: [
                     /* @__PURE__ */ jsx("span", { className: "en-sheet-flag", children: UK_FLAG }),
                     /* @__PURE__ */ jsx("span", { className: "en-sheet-accent-label", children: "\u0628\u0631\u064A\u0637\u0627\u0646\u064A" }),
-                    /* @__PURE__ */ jsx("span", { className: "en-sheet-accent-hint", children: accent === "uk" ? "\u0645\u062E\u062A\u0627\u0631 \xB7 \u062F\u0648\u0633 \u062A\u0633\u0645\u0639" : "\u062F\u0648\u0633 \u062A\u0633\u0645\u0639" })
+                    accent === "uk" ? /* @__PURE__ */ jsx(CheckMark, {}) : null
                   ]
                 }
               )
@@ -29554,7 +29557,10 @@ Public License instead of this License.`;
     return /* @__PURE__ */ jsxs("section", { className: "en-sec en-sec-video", children: [
       /* @__PURE__ */ jsx("h2", { className: "en-sec-head", children: "\u0641\u064A\u062F\u064A\u0648 \u0627\u0644\u062F\u0631\u0633" }),
       /* @__PURE__ */ jsxs("div", { className: "en-video-wrap", children: [
-        /* @__PURE__ */ jsx("div", { className: large ? "en-video-frame is-large" : "en-video-frame", children: /* @__PURE__ */ jsx("video", { controls: true, playsInline: true, preload: "metadata", src }) }),
+        /* @__PURE__ */ jsxs("div", { className: "en-video-col", children: [
+          /* @__PURE__ */ jsx("div", { className: large ? "en-video-frame is-large" : "en-video-frame", children: /* @__PURE__ */ jsx("video", { controls: true, playsInline: true, preload: "metadata", src }) }),
+          /* @__PURE__ */ jsx("button", { type: "button", className: "en-chip en-video-zoom", onClick: () => setLarge(!large), "aria-pressed": large, children: large ? "\u062A\u0635\u063A\u064A\u0631 \u0627\u0644\u0641\u064A\u062F\u064A\u0648" : "\u062A\u0643\u0628\u064A\u0631 \u0627\u0644\u0641\u064A\u062F\u064A\u0648" })
+        ] }),
         /* @__PURE__ */ jsxs("div", { className: "en-video-side", children: [
           /* @__PURE__ */ jsxs("p", { className: "en-video-lead", children: [
             "\u0628\u064A\u0634\u0631\u062D \u0646\u0641\u0633 \u0627\u0644\u062F\u0631\u0633 \u0628\u0635\u0648\u062A \u0639\u0631\u0628\u064A\u060C \u0648\u0627\u0644\u0643\u0644\u0645\u0627\u062A \u0628\u062A\u062A\u0633\u0645\u0639 \u0648\u0627\u062D\u062F\u0629 \u0648\u0627\u062D\u062F\u0629. \u0645\u062F\u0629 \u0627\u0644\u0641\u064A\u062F\u064A\u0648 ",
@@ -29565,8 +29571,7 @@ Public License instead of this License.`;
             /* @__PURE__ */ jsx("li", { children: "\u0627\u062A\u0641\u0631\u062C \u0645\u0631\u0629 \u0643\u0627\u0645\u0644\u0629 \u0645\u0646 \u063A\u064A\u0631 \u0645\u0627 \u062A\u0648\u0642\u0641." }),
             /* @__PURE__ */ jsx("li", { children: "\u062A\u0627\u0646\u064A \u0645\u0631\u0629 \u0648\u0642\u0651\u0641 \u0639\u0646\u062F \u0643\u0644 \u0643\u0644\u0645\u0629 \u0648\u0631\u062F\u0651\u062F\u0647\u0627 \u0628\u0635\u0648\u062A \u0639\u0627\u0644\u064A." }),
             /* @__PURE__ */ jsx("li", { children: "\u0628\u0639\u062F \u0627\u0644\u0641\u064A\u062F\u064A\u0648 \u0627\u0646\u0632\u0644 \u062A\u062D\u062A\u0647: \u0646\u0641\u0633 \u0627\u0644\u0643\u0644\u0645\u0627\u062A \u0645\u0643\u062A\u0648\u0628\u0629 \u0628\u0627\u0644\u0634\u0631\u062D." })
-          ] }),
-          /* @__PURE__ */ jsx("button", { type: "button", className: "en-chip", onClick: () => setLarge(!large), "aria-pressed": large, children: large ? "\u062A\u0635\u063A\u064A\u0631 \u0627\u0644\u0641\u064A\u062F\u064A\u0648" : "\u062A\u0643\u0628\u064A\u0631 \u0627\u0644\u0641\u064A\u062F\u064A\u0648" })
+          ] })
         ] })
       ] })
     ] });
@@ -29799,19 +29804,21 @@ Public License instead of this License.`;
       }
     };
     return /* @__PURE__ */ jsxs("div", { className: "en-plink", children: [
-      /* @__PURE__ */ jsx(
-        "input",
-        {
-          className: "en-plink-input",
-          dir: "ltr",
-          readOnly: true,
-          value,
-          onFocus: (event) => event.currentTarget.select(),
-          onClick: (event) => event.currentTarget.select(),
-          "aria-label": "\u0644\u064A\u0646\u0643 \u0627\u0644\u062A\u0642\u062F\u0645"
-        }
-      ),
-      /* @__PURE__ */ jsx(FileButton, { variant: "secondary", compact: true, onClick: copy, children: "\u0627\u0646\u0633\u062E" }),
+      /* @__PURE__ */ jsxs("div", { className: "en-plink-field", children: [
+        /* @__PURE__ */ jsx(
+          "input",
+          {
+            className: "en-plink-input",
+            dir: "ltr",
+            readOnly: true,
+            value,
+            onFocus: (event) => event.currentTarget.select(),
+            onClick: (event) => event.currentTarget.select(),
+            "aria-label": "\u0644\u064A\u0646\u0643 \u0627\u0644\u062A\u0642\u062F\u0645"
+          }
+        ),
+        /* @__PURE__ */ jsx(FileButton, { variant: "secondary", compact: true, onClick: copy, children: "\u0627\u0646\u0633\u062E" })
+      ] }),
       note ? /* @__PURE__ */ jsx("p", { className: "en-plink-note", children: note }) : null
     ] });
   }
