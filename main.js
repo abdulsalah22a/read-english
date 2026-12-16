@@ -30391,6 +30391,20 @@ Public License instead of this License.`;
           /* @__PURE__ */ jsx("button", { type: "button", className: accent === "us" ? "en-accent-mini is-on" : "en-accent-mini", "aria-pressed": accent === "us", onClick: () => pickAccent("us"), children: "US" }),
           /* @__PURE__ */ jsx("button", { type: "button", className: accent === "uk" ? "en-accent-mini is-on" : "en-accent-mini", "aria-pressed": accent === "uk", onClick: () => pickAccent("uk"), children: "UK" })
         ] }),
+        /* @__PURE__ */ jsx(
+          "button",
+          {
+            type: "button",
+            className: "en-refresh",
+            onClick: () => {
+              const url = new URL(window.location.href);
+              url.searchParams.set("u", String(Date.now()));
+              window.location.replace(url.toString());
+            },
+            "aria-label": "\u062A\u062D\u062F\u064A\u062B \u0627\u0644\u0635\u0641\u062D\u0629 \u0644\u0623\u062D\u062F\u062B \u0646\u0633\u062E\u0629",
+            children: "\u062A\u062D\u062F\u064A\u062B"
+          }
+        ),
         /* @__PURE__ */ jsxs("div", { className: "en-theme", onClick: (event) => event.stopPropagation(), children: [
           /* @__PURE__ */ jsxs(
             "button",
