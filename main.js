@@ -29927,7 +29927,7 @@ Public License instead of this License.`;
       window.location.replace(url.toString());
     };
     return /* @__PURE__ */ jsxs("div", { className: fresh ? "en-update is-fresh" : "en-update", children: [
-      fresh ? /* @__PURE__ */ jsx("span", { className: "en-update-note", children: "\u0641\u064A\u0647 \u062A\u062D\u062F\u064A\u062B \u062C\u062F\u064A\u062F" }) : null,
+      fresh ? /* @__PURE__ */ jsx("button", { type: "button", className: "en-update-note", onClick: reload, children: "\u0641\u064A\u0647 \u062A\u062D\u062F\u064A\u062B \u062C\u062F\u064A\u062F \u2014 \u062F\u0648\u0633 \u062A\u062D\u062F\u064A\u062B" }) : null,
       /* @__PURE__ */ jsx("button", { type: "button", className: "en-update-btn", onClick: reload, disabled: busy, "aria-label": "\u062A\u062D\u062F\u064A\u062B \u0627\u0644\u0635\u0641\u062D\u0629 \u0644\u0623\u062D\u062F\u062B \u0646\u0633\u062E\u0629", children: busy ? "\u0628\u064A\u062D\u062F\u0651\u062B\u2026" : "\u062A\u062D\u062F\u064A\u062B" })
     ] });
   }

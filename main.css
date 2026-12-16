@@ -9292,3 +9292,33 @@ body {
   width: 108px;
   accent-color: var(--accent);
 }
+.en-update {
+  z-index: 95;
+  pointer-events: none;
+}
+.en-update-note,
+.en-update-btn {
+  pointer-events: auto;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font: inherit;
+  cursor: pointer;
+  position: relative;
+}
+.en-update-note {
+  border: 0;
+  padding: 0 18px;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .18);
+}
+.en-update-btn {
+  padding: 0 18px;
+  font-size: 14px;
+  font-weight: 700;
+}
