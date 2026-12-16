@@ -29888,21 +29888,19 @@ Public License instead of this License.`;
     }, [build]);
     const reload = async () => {
       setBusy(true);
+      let stamp = "";
       try {
-        const response = await fetch(`index.html?u=${Date.now()}`, { cache: "no-store" });
-        if (!response.ok) throw new Error("no index");
-        const html = await response.text();
-        const fresh2 = html.match(/main\.js\?v=(\d+)/);
-        if (!fresh2 || fresh2[1] === build) {
-          window.location.reload();
-          return;
+        const response = await fetch(`index.html?probe=${Date.now()}`, { cache: "no-store" });
+        if (response.ok) {
+          const text = await response.text();
+          const match = text.match(/main\.js\?v=(\d+)/);
+          if (match) stamp = match[1];
         }
-        document.open();
-        document.write(html);
-        document.close();
       } catch {
-        window.location.reload();
       }
+      const url = new URL(window.location.href);
+      url.searchParams.set("u", stamp || String(Date.now()));
+      window.location.replace(url.toString());
     };
     return /* @__PURE__ */ jsxs("div", { className: fresh ? "en-update is-fresh" : "en-update", children: [
       fresh ? /* @__PURE__ */ jsx("span", { className: "en-update-note", children: "\u0641\u064A\u0647 \u062A\u062D\u062F\u064A\u062B \u062C\u062F\u064A\u062F" }) : null,
