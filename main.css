@@ -8744,3 +8744,28 @@ body {
 .en-size-btn.is-on:hover {
   color: var(--surf);
 }
+.en-sec:first-child {
+  padding-top: 18px;
+}
+@media (min-width: 761px) {
+  .en-lesson-main {
+    padding: 10px 24px 0;
+  }
+}
+.en-lesson-bar-top {
+  gap: 18px;
+}
+.en-lesson-unit {
+  margin: 0 0 5px;
+}
+.en-lesson-title {
+  line-height: 1.4;
+}
+.en-sec-head {
+  line-height: 1.5;
+}
+@media (min-width: 1200px) {
+  [data-design] .en-video-wrap {
+    align-items: flex-start;
+  }
+}
