@@ -9556,3 +9556,32 @@ body {
     display: none;
   }
 }
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+.en-card-row:focus-visible,
+.en-letter:focus-visible,
+.en-dash-go:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+::selection {
+  background: var(--accent-wash);
+  color: var(--accent-ink);
+}
+.en-src-link,
+.en-result-link {
+  text-underline-offset: 3px;
+}
+.en-src-link:hover,
+.en-result-link:hover {
+  color: var(--accent-ink);
+}
+.en-src-list li + li {
+  margin-top: 6px;
+}
+.en-sec + .en-sec {
+  margin-top: 8px;
+}
