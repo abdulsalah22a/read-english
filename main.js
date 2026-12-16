@@ -14252,8 +14252,8 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
       lower: "f",
       nameAr: "\u0625\u0641",
       nameEn: "ef",
-      nameIpaUs: "/ef/",
-      nameIpaUk: "/ef/",
+      nameIpaUs: "/\u025Bf/",
+      nameIpaUk: "/\u025Bf/",
       sounds: [{ ipa: "/f/", hint: "\u0641", example: "fish", arabic: "\u0633\u0645\u0643\u0629" }]
     },
     {
@@ -14312,8 +14312,8 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
       lower: "l",
       nameAr: "\u0625\u0644",
       nameEn: "el",
-      nameIpaUs: "/el/",
-      nameIpaUk: "/el/",
+      nameIpaUs: "/\u025Bl/",
+      nameIpaUk: "/\u025Bl/",
       sounds: [{ ipa: "/l/", hint: "\u0644", example: "lion", arabic: "\u0623\u0633\u062F" }]
     },
     {
@@ -14321,8 +14321,8 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
       lower: "m",
       nameAr: "\u0625\u0645",
       nameEn: "em",
-      nameIpaUs: "/em/",
-      nameIpaUk: "/em/",
+      nameIpaUs: "/\u025Bm/",
+      nameIpaUk: "/\u025Bm/",
       sounds: [{ ipa: "/m/", hint: "\u0645", example: "milk", arabic: "\u0644\u0628\u0646" }]
     },
     {
@@ -14330,8 +14330,8 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
       lower: "n",
       nameAr: "\u0625\u0646",
       nameEn: "en",
-      nameIpaUs: "/en/",
-      nameIpaUk: "/en/",
+      nameIpaUs: "/\u025Bn/",
+      nameIpaUk: "/\u025Bn/",
       sounds: [{ ipa: "/n/", hint: "\u0646", example: "notebook", arabic: "\u0643\u0634\u0643\u0648\u0644" }]
     },
     {
@@ -14378,8 +14378,8 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
       lower: "s",
       nameAr: "\u0625\u0633",
       nameEn: "es",
-      nameIpaUs: "/es/",
-      nameIpaUk: "/es/",
+      nameIpaUs: "/\u025Bs/",
+      nameIpaUk: "/\u025Bs/",
       sounds: [
         { ipa: "/s/", hint: "\u0633", example: "sun", arabic: "\u0634\u0645\u0633" },
         { ipa: "/z/", hint: "\u0632 \u0628\u064A\u0646 \u062D\u0631\u0641\u064A\u0646 \u0635\u0648\u062A\u064A\u064A\u0646", example: "rose", arabic: "\u0648\u0631\u062F\u0629" }
@@ -14429,8 +14429,8 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
       lower: "x",
       nameAr: "\u0625\u0643\u0633",
       nameEn: "ex",
-      nameIpaUs: "/eks/",
-      nameIpaUk: "/eks/",
+      nameIpaUs: "/\u025Bks/",
+      nameIpaUk: "/\u025Bks/",
       sounds: [{ ipa: "/ks/", hint: "\u0643\u0633", example: "box", arabic: "\u0635\u0646\u062F\u0648\u0642" }]
     },
     {
