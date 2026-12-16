@@ -14185,6 +14185,9 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
   var react_default = fM;
   var { useState, useEffect, useLayoutEffect, useMemo, useCallback, useRef, useId, useReducer, useContext, createElement, createContext, Fragment, forwardRef, memo, Children, isValidElement, cloneElement, StrictMode } = fM;
 
+  // kit-shim:react-router-dom
+  var { BrowserRouter, HashRouter, MemoryRouter, Link: Link2, NavLink: NavLink2, Navigate, Outlet, Route: Route2, Routes: Routes2, useLocation: useLocation2, useNavigate: useNavigate2, useParams, useSearchParams } = cx;
+
   // src/photos/cover.jpg
   var cover_default = "./assets/G3SW6RCD.jpg";
 
@@ -30401,6 +30404,44 @@ Public License instead of this License.`;
       return false;
     }
   }
+  function BackControl() {
+    const navigate = useNavigate2();
+    const { pathname } = useLocation2();
+    if (pathname === "/" || pathname === "") return null;
+    let to2 = "/";
+    let label = "\u0631\u062C\u0648\u0639 \u0644\u0644\u062E\u0637\u0629";
+    const practice = pathname.match(/^\/practice\/([^/]+)$/);
+    const reading = pathname.match(/^\/reading\/([^/]+)$/);
+    const checkup = pathname.match(/^\/checkup\/([^/]+)$/);
+    if (practice) {
+      to2 = `/lesson/${practice[1]}`;
+      label = "\u0631\u062C\u0648\u0639 \u0644\u0644\u062F\u0631\u0633";
+    } else if (reading) {
+      to2 = "/reading";
+      label = "\u0631\u062C\u0648\u0639 \u0644\u0642\u0627\u064A\u0645\u0629 \u0627\u0644\u0642\u0631\u0627\u0621\u0629";
+    } else if (checkup) {
+      to2 = "/checkup";
+      label = "\u0631\u062C\u0648\u0639 \u0644\u0644\u0641\u062D\u0635";
+    } else if (pathname === "/letters") {
+      label = "\u0631\u062C\u0648\u0639 \u0644\u0644\u062E\u0637\u0629";
+    } else if (pathname === "/reading") {
+      label = "\u0631\u062C\u0648\u0639 \u0644\u0644\u062E\u0637\u0629";
+    } else if (pathname === "/sources") {
+      label = "\u0631\u062C\u0648\u0639 \u0644\u0644\u062E\u0637\u0629";
+    } else if (pathname.startsWith("/lesson/")) {
+      label = "\u0631\u062C\u0648\u0639 \u0644\u0644\u062E\u0637\u0629";
+    } else if (pathname.startsWith("/test/")) {
+      label = "\u0631\u062C\u0648\u0639 \u0644\u0644\u062E\u0637\u0629";
+    } else if (pathname === "/practice") {
+      label = "\u0631\u062C\u0648\u0639 \u0644\u0644\u062E\u0637\u0629";
+    } else if (pathname === "/review") {
+      label = "\u0631\u062C\u0648\u0639 \u0644\u0644\u062E\u0637\u0629";
+    }
+    return /* @__PURE__ */ jsx("div", { className: "en-backbar", children: /* @__PURE__ */ jsxs("button", { type: "button", className: "en-back", onClick: () => navigate(to2), children: [
+      /* @__PURE__ */ jsx("span", { className: "en-back-ic", "aria-hidden": "true" }),
+      label
+    ] }) });
+  }
   function App() {
     const seeded = useMemo(readProgressFromUrl, []);
     const local = useMemo(readStoredProgress, []);
@@ -30571,6 +30612,7 @@ Public License instead of this License.`;
           )) }) : null
         ] })
       ] }),
+      /* @__PURE__ */ jsx(BackControl, {}),
       /* @__PURE__ */ jsxs(Routes, { children: [
         /* @__PURE__ */ jsx(Route, { path: "/", element: /* @__PURE__ */ jsx(Home, { done, opened, progressText, progressLink }) }),
         /* @__PURE__ */ jsx(Route, { path: "/letters", element: /* @__PURE__ */ jsx(LettersPage, {}) }),
