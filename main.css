@@ -9476,3 +9476,52 @@ body {
   object-fit: cover;
   object-position: center;
 }
+.en-letters {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
+  gap: 10px;
+}
+.en-letter {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  padding: 14px 10px;
+  background: var(--surf);
+  border: 1px solid var(--line);
+  border-radius: var(--panel-radius, 14px);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  transition: border-color 140ms ease, background 140ms ease;
+}
+.en-letter:hover {
+  border-color: var(--accent);
+  background: var(--surf-2);
+}
+.en-letter-glyph {
+  font-family: var(--ds-font-display);
+  font-size: 30px;
+  line-height: 1.15;
+  color: var(--ink);
+}
+.en-letter-sound {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent-ink);
+}
+.en-letter-word {
+  font-size: 12px;
+  color: var(--ink-4);
+}
+@media (max-width: 640px) {
+  .en-letters {
+    grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+    gap: 8px;
+  }
+  .en-letter {
+    padding: 12px 6px;
+  }
+  .en-letter-glyph {
+    font-size: 24px;
+  }
+}

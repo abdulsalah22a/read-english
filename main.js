@@ -28954,6 +28954,60 @@ zucchini	Zucchini has water and fiber.	\u062A\u062D\u062A\u0648\u064A \u0627\u06
     ] });
   }
 
+  // src/letters.tsx
+  function letterEntries() {
+    const seen = /* @__PURE__ */ new Map();
+    for (const lesson of lessons) {
+      for (const block of lesson.blocks) {
+        if (block.kind !== "rule") continue;
+        for (const row of block.rows) {
+          if (!row.glyph || seen.has(row.glyph)) continue;
+          seen.set(row.glyph, {
+            glyph: row.glyph,
+            sound: row.sound,
+            example: row.example,
+            examples: row.examples ?? [row.example]
+          });
+        }
+      }
+    }
+    return Array.from(seen.values());
+  }
+  function LettersPage() {
+    const entries = letterEntries();
+    return /* @__PURE__ */ jsxs("div", { className: "en-lesson", children: [
+      /* @__PURE__ */ jsx("header", { className: "en-lesson-bar", children: /* @__PURE__ */ jsxs("div", { className: "en-lesson-bar-top", children: [
+        /* @__PURE__ */ jsx(Link, { to: "/", className: "en-crumb", children: "\u2039 \u0627\u0644\u062E\u0637\u0629" }),
+        /* @__PURE__ */ jsxs("div", { className: "en-lesson-id", children: [
+          /* @__PURE__ */ jsx("p", { className: "en-lesson-unit", children: "\u0645\u0631\u062C\u0639 \u0633\u0631\u064A\u0639" }),
+          /* @__PURE__ */ jsx("h1", { className: "en-lesson-title", children: "\u0627\u0644\u062D\u0631\u0648\u0641 \u0648\u0623\u0635\u0648\u0627\u062A\u0647\u0627" })
+        ] }),
+        /* @__PURE__ */ jsxs("p", { className: "en-lesson-count", children: [
+          entries.length,
+          " \u0635\u0648\u062A"
+        ] })
+      ] }) }),
+      /* @__PURE__ */ jsxs("main", { className: "en-lesson-main", children: [
+        /* @__PURE__ */ jsx("p", { className: "en-lesson-goal", children: "\u0643\u0644 \u0635\u0648\u062A \u0641\u064A \u0627\u0644\u0643\u0648\u0631\u0633 \u0641\u064A \u0635\u0641\u062D\u0629 \u0648\u0627\u062D\u062F\u0629: \u0634\u0643\u0644\u0647\u060C \u0646\u0637\u0642\u0647 \u0628\u0627\u0644\u0639\u0631\u0628\u064A\u060C \u0648\u0643\u0644\u0645\u0629 \u062A\u0633\u0645\u0639\u0647 \u0641\u064A\u0647\u0627. \u062F\u0648\u0633 \u0639\u0644\u0649 \u0623\u064A \u0648\u0627\u062D\u062F \u062A\u0633\u0645\u0639 \u0627\u0644\u0643\u0644\u0645\u0629\u060C \u0648\u0627\u0631\u062C\u0639 \u0644\u0644\u062F\u0631\u0633 \u0627\u0644\u0644\u064A \u0628\u064A\u0634\u0631\u062D\u0647." }),
+        /* @__PURE__ */ jsx("div", { className: "en-letters", children: entries.map((entry) => /* @__PURE__ */ jsxs(
+          "button",
+          {
+            type: "button",
+            className: "en-letter",
+            onClick: () => speak(entry.example, 0.8),
+            "aria-label": `\u0627\u0633\u0645\u0639 ${entry.glyph} \u0641\u064A \u0643\u0644\u0645\u0629 ${entry.example}`,
+            children: [
+              /* @__PURE__ */ jsx("span", { className: "en-letter-glyph", dir: "ltr", children: entry.glyph }),
+              /* @__PURE__ */ jsx("span", { className: "en-letter-sound", children: entry.sound }),
+              /* @__PURE__ */ jsx("span", { className: "en-letter-word", dir: "ltr", children: entry.example })
+            ]
+          },
+          entry.glyph
+        )) })
+      ] })
+    ] });
+  }
+
   // src/data/licenses.ts
   var GPL_2_0_TEXT = `GNU GENERAL PUBLIC LICENSE
                        Version 2, June 1991
@@ -30277,6 +30331,7 @@ Public License instead of this License.`;
           /* @__PURE__ */ jsx(NavLink, { to: "/checkup", children: "\u0627\u0644\u0641\u062D\u0635" }),
           /* @__PURE__ */ jsx(NavLink, { to: "/practice", children: "\u062A\u0645\u0631\u064A\u0646" }),
           /* @__PURE__ */ jsx(NavLink, { to: "/reading", children: "\u0642\u0631\u0627\u0621\u0629" }),
+          /* @__PURE__ */ jsx(NavLink, { to: "/letters", children: "\u0627\u0644\u062D\u0631\u0648\u0641" }),
           /* @__PURE__ */ jsx(NavLink, { to: "/sources", children: "\u0627\u0644\u0645\u0635\u0627\u062F\u0631" })
         ] }),
         /* @__PURE__ */ jsx(SearchBox, {}),
@@ -30326,6 +30381,7 @@ Public License instead of this License.`;
       ] }),
       /* @__PURE__ */ jsxs(Routes, { children: [
         /* @__PURE__ */ jsx(Route, { path: "/", element: /* @__PURE__ */ jsx(Home, { done, opened, progressText, progressLink }) }),
+        /* @__PURE__ */ jsx(Route, { path: "/letters", element: /* @__PURE__ */ jsx(LettersPage, {}) }),
         /* @__PURE__ */ jsx(Route, { path: "/reading", element: /* @__PURE__ */ jsx(ReadingIndex, {}) }),
         /* @__PURE__ */ jsx(Route, { path: "/checkup", element: /* @__PURE__ */ jsx(CheckupPage, { id: checkups[0].id }) }),
         checkupRoutes,
