@@ -9525,3 +9525,34 @@ body {
     font-size: 24px;
   }
 }
+@media (max-width: 640px) {
+  body {
+    padding-bottom: 76px;
+  }
+  .en-update-note,
+  .en-update-btn {
+    min-height: 40px;
+    font-size: 13px;
+    padding: 0 14px;
+  }
+  .en-update {
+    bottom: 8px;
+    inset-inline-start: 8px;
+  }
+}
+@media (max-width: 640px) {
+  .en-dash {
+    margin-bottom: 58px;
+  }
+}
+@media (max-width: 640px) {
+  .en-update {
+    inset-inline-start: auto;
+    inset-inline-end: 10px;
+  }
+}
+@media (max-width: 640px) {
+  .en-update:not(.is-fresh) .en-update-btn {
+    display: none;
+  }
+}
