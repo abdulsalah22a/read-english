@@ -9615,3 +9615,8 @@ body {
     font-size: 13px;
   }
 }
+@media (min-width: 900px) {
+  .en-topnav {
+    max-width: min(1140px, calc(100vw - 32px));
+  }
+}
