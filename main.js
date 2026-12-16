@@ -28560,13 +28560,14 @@ zucchini	Zucchini has water and fiber.	\u062A\u062D\u062A\u0648\u064A \u0627\u06
             level.goal
           ] }),
           /* @__PURE__ */ jsx("p", { className: "en-sec-note", children: level.units }),
-          /* @__PURE__ */ jsx("ul", { className: "en-src-list en-rd-list", children: level.texts.map((text) => /* @__PURE__ */ jsxs("li", { children: [
-            /* @__PURE__ */ jsxs(Link, { to: `/reading/${text.id}`, className: "en-rd-link", children: [
-              /* @__PURE__ */ jsx("span", { className: "en-rd-title", dir: "ltr", children: text.title }),
-              /* @__PURE__ */ jsx("span", { className: "en-rd-title-ar", children: text.titleAr })
+          /* @__PURE__ */ jsx("ul", { className: "en-card-list", children: level.texts.map((text) => /* @__PURE__ */ jsx("li", { children: /* @__PURE__ */ jsxs(Link, { to: `/reading/${text.id}`, className: "en-card-row", children: [
+            /* @__PURE__ */ jsxs("span", { className: "en-card-main", children: [
+              /* @__PURE__ */ jsx("span", { className: "en-card-title", dir: "ltr", children: text.title }),
+              /* @__PURE__ */ jsx("span", { className: "en-card-sub", children: text.titleAr }),
+              /* @__PURE__ */ jsx("span", { className: "en-card-note", children: text.note })
             ] }),
-            /* @__PURE__ */ jsx("span", { className: "en-rd-note", children: text.note })
-          ] }, text.id)) })
+            /* @__PURE__ */ jsx("span", { className: "en-card-go", "aria-hidden": "true", children: "\u2039" })
+          ] }) }, text.id)) })
         ] }, level.level))
       ] })
     ] });
@@ -29304,7 +29305,7 @@ Public License instead of this License.`;
   function Sec({ title, children }) {
     return /* @__PURE__ */ jsxs("section", { className: "en-sec", children: [
       /* @__PURE__ */ jsx("h2", { className: "en-sec-head", children: title }),
-      children
+      /* @__PURE__ */ jsx("div", { className: "en-src-card", children })
     ] });
   }
   function SourcesPage() {
