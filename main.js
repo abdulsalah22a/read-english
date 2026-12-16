@@ -29944,10 +29944,29 @@ Public License instead of this License.`;
     const match = tag && tag.src.match(/[?&]v=(\d+)/);
     return match ? match[1] : "";
   }
+  var PRESS_KEY = "read-english.update-pressed";
+  function updateHref() {
+    try {
+      const url = new URL(window.location.href);
+      url.searchParams.set("u", String(Date.now()));
+      return url.toString();
+    } catch {
+      return window.location.href;
+    }
+  }
   function UpdateControl() {
     const [build] = useState(() => loadedBuild());
     const [fresh, setFresh] = useState(null);
     const [busy, setBusy] = useState(false);
+    const [href, setHref] = useState(() => updateHref());
+    const [pressed, setPressed] = useState(() => {
+      try {
+        const at = Number(window.sessionStorage.getItem(PRESS_KEY) || 0);
+        return Number.isFinite(at) && at > 0 && Date.now() - at < 10 * 60 * 1e3;
+      } catch {
+        return false;
+      }
+    });
     useEffect(() => {
       if (!build) return;
       let alive = true;
@@ -29957,7 +29976,18 @@ Public License instead of this License.`;
           if (!response.ok) return;
           const text = await response.text();
           const match = text.match(/main\.js\?v=(\d+)/);
-          if (alive && match && match[1] !== build) setFresh(match[1]);
+          if (!alive || !match) return;
+          if (match[1] !== build) {
+            setFresh(match[1]);
+            setHref(updateHref());
+          } else {
+            setFresh(null);
+            try {
+              window.sessionStorage.removeItem(PRESS_KEY);
+            } catch {
+            }
+            setPressed(false);
+          }
         } catch {
         }
       };
@@ -29966,7 +29996,7 @@ Public License instead of this License.`;
         if (document.visibilityState === "visible") check();
       };
       document.addEventListener("visibilitychange", onVisible);
-      const first = window.setTimeout(check, 4e3);
+      const first = window.setTimeout(check, 3e3);
       return () => {
         alive = false;
         window.clearInterval(timer);
@@ -29974,25 +30004,33 @@ Public License instead of this License.`;
         document.removeEventListener("visibilitychange", onVisible);
       };
     }, [build]);
-    const reload = async () => {
+    const reload = () => {
       setBusy(true);
-      let stamp = "";
       try {
-        const response = await fetch(`index.html?probe=${Date.now()}`, { cache: "no-store" });
-        if (response.ok) {
-          const text = await response.text();
-          const match = text.match(/main\.js\?v=(\d+)/);
-          if (match) stamp = match[1];
-        }
+        window.sessionStorage.setItem(PRESS_KEY, String(Date.now()));
       } catch {
       }
       const url = new URL(window.location.href);
-      url.searchParams.set("u", stamp || String(Date.now()));
+      url.searchParams.set("u", String(Date.now()));
       window.location.replace(url.toString());
     };
+    const noteText = pressed && fresh ? "\u0644\u0633\u0647 \u0628\u064A\u0646\u0632\u0644 \u0639\u0644\u0649 \u0627\u0644\u0633\u064A\u0631\u0641\u0631 \u2014 \u062C\u0631\u0651\u0628 \u0628\u0639\u062F \u062F\u0642\u064A\u0642\u0629" : "\u0641\u064A\u0647 \u062A\u062D\u062F\u064A\u062B \u062C\u062F\u064A\u062F \u2014 \u062F\u0648\u0633 \u062A\u062D\u062F\u064A\u062B";
+    const press = () => {
+      setBusy(true);
+      try {
+        window.sessionStorage.setItem(PRESS_KEY, String(Date.now()));
+      } catch {
+      }
+    };
     return /* @__PURE__ */ jsxs("div", { className: fresh ? "en-update is-fresh" : "en-update", children: [
-      fresh ? /* @__PURE__ */ jsx("button", { type: "button", className: "en-update-note", onClick: reload, children: "\u0641\u064A\u0647 \u062A\u062D\u062F\u064A\u062B \u062C\u062F\u064A\u062F \u2014 \u062F\u0648\u0633 \u062A\u062D\u062F\u064A\u062B" }) : null,
-      /* @__PURE__ */ jsx("button", { type: "button", className: "en-update-btn", onClick: reload, disabled: busy, "aria-label": "\u062A\u062D\u062F\u064A\u062B \u0627\u0644\u0635\u0641\u062D\u0629 \u0644\u0623\u062D\u062F\u062B \u0646\u0633\u062E\u0629", children: busy ? "\u0628\u064A\u062D\u062F\u0651\u062B\u2026" : "\u062A\u062D\u062F\u064A\u062B" })
+      fresh ? /* @__PURE__ */ jsx("button", { type: "button", className: "en-update-note", onClick: () => {
+        press();
+        window.location.replace(href);
+      }, disabled: busy, children: noteText }) : null,
+      /* @__PURE__ */ jsx("button", { type: "button", className: "en-update-btn", onClick: () => {
+        press();
+        window.location.replace(href);
+      }, disabled: busy, "aria-label": "\u062A\u062D\u062F\u064A\u062B \u0627\u0644\u0635\u0641\u062D\u0629 \u0644\u0623\u062D\u062F\u062B \u0646\u0633\u062E\u0629", children: busy ? "\u0628\u064A\u062D\u062F\u0651\u062B\u2026" : "\u062A\u062D\u062F\u064A\u062B" })
     ] });
   }
   function Home({ done, opened, progressText, progressLink }) {
