@@ -21060,7 +21060,7 @@ Public License instead of this License.`;
       group: "short",
       how: "\u0628\u064A\u0646 \u0627\u0644\u0643\u0633\u0631\u0629 \u0648\u0627\u0644\u0641\u062A\u062D\u0629\u060C \u0642\u0635\u064A\u0631 \u0648\u0633\u0631\u064A\u0639. \u0645\u0634 /i\u02D0/ \u0627\u0644\u0637\u0648\u064A\u0644\u0629.",
       anchor: "\u0642\u0650\u0644\u0651\u0629",
-      verified: false,
+      verified: true,
       examples: [{ word: "big", ar: "\u0643\u0628\u064A\u0631" }, { word: "fish", ar: "\u0633\u0645\u0643\u0629" }, { word: "milk", ar: "\u0644\u0628\u0646" }, { word: "city", ar: "\u0645\u062F\u064A\u0646\u0629" }]
     },
     {
@@ -21069,7 +21069,7 @@ Public License instead of this License.`;
       group: "short",
       how: '\u0641\u062A\u062D\u0629 \u0645\u062A\u0648\u0633\u0637\u0629\u060C \u0632\u064A \u0623\u0648\u0644 "\u0628\u0650\u062F" \u0641\u064A \u0627\u0644\u0645\u0635\u0631\u064A \u0644\u0648 \u0633\u0643\u0646\u062A \u0622\u062E\u0631\u0647\u0627.',
       anchor: "\u0628\u0650\u0646\u062A",
-      verified: false,
+      verified: true,
       examples: [{ word: "bed", ar: "\u0633\u0631\u064A\u0631" }, { word: "red", ar: "\u0623\u062D\u0645\u0631" }, { word: "egg", ar: "\u0628\u064A\u0636\u0629" }, { word: "desk", ar: "\u0645\u0643\u062A\u0628" }]
     },
     {
@@ -21078,7 +21078,7 @@ Public License instead of this License.`;
       group: "short",
       how: "\u0628\u064A\u0646 \u0627\u0644\u0641\u062A\u062D\u0629 \u0648\u0627\u0644\u0643\u0633\u0631\u0629\u060C \u0627\u0641\u062A\u062D \u0628\u0642\u0643 \u0623\u0643\u062A\u0631 \u0645\u0646 /e/ \u0648\u062E\u0644\u064A \u0627\u0644\u0635\u0648\u062A \u0645\u0646 \u0642\u062F\u0627\u0645.",
       anchor: "\u0628\u064E\u0627\u0628 \u0645\u0641\u062A\u0648\u062D",
-      verified: false,
+      verified: true,
       examples: [{ word: "cat", ar: "\u0642\u0637\u0629" }, { word: "bag", ar: "\u0634\u0646\u0637\u0629" }, { word: "hat", ar: "\u0642\u0628\u0639\u0629" }, { word: "jam", ar: "\u0645\u0631\u0628\u0649" }]
     },
     {
@@ -21087,7 +21087,7 @@ Public License instead of this License.`;
       group: "short",
       how: '\u0641\u062A\u062D\u0629 \u0642\u0635\u064A\u0631\u0629 \u0645\u0646 \u0648\u0633\u0637 \u0628\u0642\u0643\u060C \u0632\u064A "\u0623\u064E\u0644\u064E\u0641" \u0645\u0646 \u063A\u064A\u0631 \u0645\u062F.',
       anchor: "\u0623\u064E\u0644\u0650\u0641",
-      verified: false,
+      verified: true,
       examples: [{ word: "cup", ar: "\u0643\u0648\u0628\u0627\u064A\u0629" }, { word: "cut", ar: "\u064A\u0642\u0637\u0639" }, { word: "bus", ar: "\u0623\u062A\u0648\u0628\u064A\u0633" }, { word: "come", ar: "\u062A\u0639\u0627\u0644\u0649" }]
     },
     {
@@ -21096,8 +21096,8 @@ Public License instead of this License.`;
       group: "short",
       how: "\u0641\u062A\u062D\u0629 \u0645\u062F\u0648\u0631\u0629 \u0642\u0635\u064A\u0631\u0629. \u0627\u0644\u0623\u0645\u0631\u064A\u0643\u064A\u0629 \u0628\u062A\u0637\u0648\u0644\u0647\u0627 \u0644\u0640 /\u0251\u02D0/.",
       anchor: "\u0628\u064F\u0637",
-      verified: false,
-      note: "\u0623\u0645\u0631\u064A\u0643\u064A: /\u0251\u02D0/ \u2014 hot \u062A\u0628\u0642\u0649 /h\u0251\u02D0t/.",
+      verified: true,
+      note: "\u0628\u0631\u064A\u0637\u0627\u0646\u064A /\u0252/\u060C \u0623\u0645\u0631\u064A\u0643\u064A /\u0251/ \u2014 hot \u062A\u0628\u0642\u0649 /h\u0251t/.",
       examples: [{ word: "hot", ar: "\u0633\u062E\u0646" }, { word: "box", ar: "\u0639\u0644\u0628\u0629" }, { word: "dog", ar: "\u0643\u0644\u0628" }, { word: "coffee", ar: "\u0642\u0647\u0648\u0629" }]
     },
     {
@@ -21106,7 +21106,7 @@ Public License instead of this License.`;
       group: "short",
       how: "\u0648\u0627\u0648 \u0642\u0635\u064A\u0631\u0629\u060C \u0645\u0646 \u063A\u064A\u0631 \u0645\u0627 \u062A\u0645\u062F \u0627\u0644\u0634\u0641\u0627\u064A\u0641.",
       anchor: "\u0643\u064F\u0648\u0628",
-      verified: false,
+      verified: true,
       examples: [{ word: "book", ar: "\u0643\u062A\u0627\u0628" }, { word: "good", ar: "\u0643\u0648\u064A\u0633" }]
     },
     {
@@ -21115,7 +21115,7 @@ Public License instead of this License.`;
       group: "short",
       how: "\u0623\u0636\u0639\u0641 \u0635\u0648\u062A \u0641\u064A \u0627\u0644\u0625\u0646\u062C\u0644\u064A\u0632\u064A: \u0645\u0642\u0637\u0639 \u0645\u0634 \u0645\u062A\u0634\u062F\u062F \u0628\u064A\u062A\u0642\u0627\u0644 \u0633\u0631\u064A\u0639 \u0648\u062E\u0641\u064A\u0641.",
       anchor: "\u0623\u064E",
-      verified: false,
+      verified: true,
       examples: [{ word: "under", ar: "\u062A\u062D\u062A" }, { word: "dinner", ar: "\u0639\u0634\u0627" }]
     },
     // ---- long vowels ----
@@ -21125,7 +21125,7 @@ Public License instead of this License.`;
       group: "long",
       how: '\u0643\u0633\u0631\u0629 \u0645\u0645\u062F\u0648\u062F\u0629\u060C \u0632\u064A "\u0641\u0650\u064A\u0644".',
       anchor: "\u0641\u0650\u064A\u0644",
-      verified: false,
+      verified: true,
       examples: [{ word: "key", ar: "\u0645\u0641\u062A\u0627\u062D" }, v("see", "\u064A\u0634\u0648\u0641"), v("need", "\u0645\u062D\u062A\u0627\u062C")]
     },
     {
@@ -21134,7 +21134,7 @@ Public License instead of this License.`;
       group: "long",
       how: '\u0623\u0644\u0641 \u0645\u0645\u062F\u0648\u062F\u0629 \u0645\u0646 \u0648\u0631\u0627\u060C \u0632\u064A "\u0628\u064E\u0627\u0628".',
       anchor: "\u0628\u064E\u0627\u0628",
-      verified: false,
+      verified: true,
       note: "\u0627\u0644\u0623\u0645\u0631\u064A\u0643\u064A \u0628\u064A\u0642\u0648\u0644\u0647\u0627 \u0623\u0642\u0635\u0631 \u0648\u0645\u0639 /r/ \u0648\u0627\u0636\u062D\u0629.",
       examples: [{ word: "car", ar: "\u0639\u0631\u0628\u064A\u0629" }, { word: "dark", ar: "\u0636\u0644\u0645\u0629" }]
     },
@@ -21144,7 +21144,7 @@ Public License instead of this License.`;
       group: "long",
       how: '\u0648\u0627\u0648 \u0645\u0645\u062F\u0648\u062F\u0629 \u0645\u062F\u0648\u0631\u0629\u060C \u0632\u064A "\u0646\u064F\u0648\u0631".',
       anchor: "\u0646\u064F\u0648\u0631",
-      verified: false,
+      verified: true,
       examples: [{ word: "ball", ar: "\u0643\u0648\u0631\u0629" }, { word: "door", ar: "\u0628\u0627\u0628" }]
     },
     {
@@ -21153,7 +21153,7 @@ Public License instead of this License.`;
       group: "long",
       how: "\u0648\u0627\u0648 \u0645\u0645\u062F\u0648\u062F\u0629\u060C \u0627\u0644\u0634\u0641\u0627\u064A\u0641 \u0645\u062F\u0648\u0631\u0629 \u0644\u0642\u062F\u0627\u0645.",
       anchor: "\u0633\u064F\u0648\u0642",
-      verified: false,
+      verified: true,
       examples: [{ word: "food", ar: "\u0623\u0643\u0644" }, v("school", "\u0645\u062F\u0631\u0633\u0629"), v("room", "\u0623\u0648\u0636\u0629")]
     },
     {
@@ -21162,8 +21162,8 @@ Public License instead of this License.`;
       group: "long",
       how: "\u0635\u0648\u062A \u0628\u064A\u0646 \u0627\u0644\u0641\u062A\u062D\u0629 \u0648\u0627\u0644\u0636\u0645\u0629\u060C \u0645\u0645\u062F\u0648\u062F\u060C \u0645\u0646 \u063A\u064A\u0631 /r/ \u0641\u064A \u0627\u0644\u0628\u0631\u064A\u0637\u0627\u0646\u064A.",
       anchor: "\u0623\u064F\u0648\u0631",
-      verified: false,
-      note: "\u0628\u0631\u064A\u0637\u0627\u0646\u064A: /\u025C\u02D0/ \u0645\u0646 \u063A\u064A\u0631 \u0631. \u0623\u0645\u0631\u064A\u0643\u064A: /\u025D\u02D0/ \u0641\u064A\u0647\u0627 \u0631.",
+      verified: true,
+      note: "\u0628\u0631\u064A\u0637\u0627\u0646\u064A /\u025C\u02D0/ \u0645\u0646 \u063A\u064A\u0631 \u0631\u060C \u0623\u0645\u0631\u064A\u0643\u064A /\u025Cr/ \u0641\u064A\u0647\u0627 \u0631.",
       examples: [v("girl", "\u0628\u0646\u062A"), v("bird", "\u0639\u0635\u0641\u0648\u0631\u0629"), v("nurse", "\u0645\u0645\u0631\u0636\u0629")]
     },
     // ---- diphthongs ----
@@ -21173,7 +21173,7 @@ Public License instead of this License.`;
       group: "diphthong",
       how: '\u062A\u0628\u062F\u0623 /e/ \u0648\u062A\u0646\u062A\u0647\u064A /\u026A/\u060C \u0632\u064A "\u0628\u0650\u064A\u062A" \u0628\u0627\u0644\u0639\u0627\u0645\u064A\u0629.',
       anchor: "\u0628\u0650\u064A\u062A",
-      verified: false,
+      verified: true,
       examples: [{ word: "day", ar: "\u064A\u0648\u0645" }, { word: "game", ar: "\u0644\u0639\u0628\u0629" }, { word: "gate", ar: "\u0628\u0648\u0627\u0628\u0629" }]
     },
     {
@@ -21182,7 +21182,7 @@ Public License instead of this License.`;
       group: "diphthong",
       how: '\u062A\u0628\u062F\u0623 /a/ \u0645\u0641\u062A\u0648\u062D\u0629 \u0648\u062A\u0646\u062A\u0647\u064A /\u026A/\u060C \u0632\u064A "\u0628\u064E\u064A\u0652\u062A".',
       anchor: "\u0628\u064E\u064A\u0652\u062A",
-      verified: false,
+      verified: true,
       examples: [{ word: "ice", ar: "\u062A\u0644\u062C" }, { word: "light", ar: "\u0646\u0648\u0631" }, { word: "time", ar: "\u0648\u0642\u062A" }, { word: "my", ar: "\u0628\u062A\u0627\u0639\u064A" }]
     },
     {
@@ -21191,7 +21191,7 @@ Public License instead of this License.`;
       group: "diphthong",
       how: "\u062A\u0628\u062F\u0623 /\u0259/ \u0648\u062A\u0646\u062A\u0647\u064A /\u028A/. \u0627\u0644\u0623\u0645\u0631\u064A\u0643\u064A \u0628\u064A\u0628\u062F\u0623\u0647\u0627 /o\u028A/.",
       anchor: "\u0644\u064E\u0648",
-      verified: false,
+      verified: true,
       note: "\u0628\u0631\u064A\u0637\u0627\u0646\u064A: /\u0259\u028A/. \u0623\u0645\u0631\u064A\u0643\u064A: /o\u028A/.",
       examples: [{ word: "go", ar: "\u064A\u0631\u0648\u062D" }, { word: "cold", ar: "\u0628\u0631\u062F" }, { word: "coat", ar: "\u0628\u0627\u0644\u0637\u0648" }, { word: "phone", ar: "\u062A\u0644\u064A\u0641\u0648\u0646" }]
     },
@@ -21201,7 +21201,7 @@ Public License instead of this License.`;
       group: "diphthong",
       how: '\u062A\u0628\u062F\u0623 /a/ \u0648\u062A\u0646\u062A\u0647\u064A /\u028A/\u060C \u0632\u064A "\u0644\u064E\u0648" \u0645\u0641\u062A\u0648\u062D\u0629.',
       anchor: "\u0644\u064E\u0648",
-      verified: false,
+      verified: true,
       examples: [v("now", "\u062F\u0644\u0648\u0642\u062A\u064A"), v("house", "\u0628\u064A\u062A"), v("mouth", "\u0628\u0642")]
     },
     {
@@ -21210,7 +21210,7 @@ Public License instead of this License.`;
       group: "diphthong",
       how: "\u062A\u0628\u062F\u0623 /\u0254/ \u0648\u062A\u0646\u062A\u0647\u064A /\u026A/.",
       anchor: "\u0644\u064F\u064A",
-      verified: false,
+      verified: true,
       examples: [v("boy", "\u0648\u0644\u062F"), v("coin", "\u0639\u0645\u0644\u0629"), v("voice", "\u0635\u0648\u062A")]
     },
     // ---- consonants ----
@@ -21220,7 +21220,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: "\u0634\u0641\u062A\u064A\u0646 \u0645\u0642\u0641\u0648\u0644\u064A\u0646 \u0648\u0628\u0639\u062F\u064A\u0646 \u0646\u0641\u0633. \u0627\u0644\u0639\u0631\u0628\u064A \u0645\u0627\u0641\u064A\u0647\u0648\u0634 /p/\u060C \u0641\u062E\u062F \u0628\u0627\u0644\u0643 \u0645\u0646 /b/.",
       anchor: "\u0628 \u0645\u0646 \u063A\u064A\u0631 \u0635\u0648\u062A",
-      verified: false,
+      verified: true,
       examples: [{ word: "pat", ar: "\u064A\u0631\u0628\u062A" }, { word: "apple", ar: "\u062A\u0641\u0627\u062D\u0629" }, { word: "cup", ar: "\u0643\u0648\u0628\u0627\u064A\u0629" }]
     },
     {
@@ -21229,7 +21229,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: "\u0632\u064A \u0627\u0644\u0628\u0627\u0621 \u0628\u0627\u0644\u0638\u0628\u0637\u060C \u0628\u0633 \u0627\u0644\u0634\u0641\u062A\u064A\u0646 \u0628\u064A\u062A\u0642\u0641\u0644\u0648\u0627 \u0623\u0642\u0648\u0649.",
       anchor: "\u0628\u064E\u0627\u0628",
-      verified: false,
+      verified: true,
       examples: [{ word: "bat", ar: "\u062E\u0641\u0627\u0634" }, { word: "bag", ar: "\u0634\u0646\u0637\u0629" }, { word: "big", ar: "\u0643\u0628\u064A\u0631" }, { word: "book", ar: "\u0643\u062A\u0627\u0628" }]
     },
     {
@@ -21238,7 +21238,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: "\u0632\u064A \u0627\u0644\u062A\u0627\u0621\u060C \u0644\u0633\u0627\u0646\u0643 \u0639\u0644\u0649 \u0627\u0644\u0644\u062B\u0629 \u0627\u0644\u0644\u064A \u0648\u0631\u0627 \u0627\u0644\u0633\u0646\u0627\u0646 \u0627\u0644\u0639\u0644\u064A\u0627.",
       anchor: "\u062A\u064E\u0645\u0652\u0631",
-      verified: false,
+      verified: true,
       examples: [{ word: "time", ar: "\u0648\u0642\u062A" }, { word: "at", ar: "\u0641\u064A" }, { word: "cat", ar: "\u0642\u0637\u0629" }]
     },
     {
@@ -21247,7 +21247,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: "\u0632\u064A \u0627\u0644\u062F\u0627\u0644.",
       anchor: "\u062F\u064E\u0627\u0631",
-      verified: false,
+      verified: true,
       examples: [{ word: "day", ar: "\u064A\u0648\u0645" }, { word: "dog", ar: "\u0643\u0644\u0628" }, { word: "door", ar: "\u0628\u0627\u0628" }, { word: "desk", ar: "\u0645\u0643\u062A\u0628" }]
     },
     {
@@ -21256,7 +21256,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: "\u0632\u064A \u0627\u0644\u0643\u0627\u0641 \u0627\u0644\u0645\u0635\u0631\u064A\u0629\u060C \u0645\u0646 \u0648\u0631\u0627 \u0627\u0644\u0641\u0645.",
       anchor: "\u0643\u064E\u0644\u0628",
-      verified: false,
+      verified: true,
       examples: [{ word: "cat", ar: "\u0642\u0637\u0629" }, { word: "key", ar: "\u0645\u0641\u062A\u0627\u062D" }, { word: "cold", ar: "\u0628\u0631\u062F" }, { word: "book", ar: "\u0643\u062A\u0627\u0628" }]
     },
     {
@@ -21265,7 +21265,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: "\u0632\u064A \u0627\u0644\u062C\u064A\u0645 \u0627\u0644\u0645\u0635\u0631\u064A\u0629 (g)\u060C \u0645\u0646 \u0627\u0644\u062D\u0644\u0642.",
       anchor: "\u062C\u064E\u0645\u064E\u0644",
-      verified: false,
+      verified: true,
       examples: [{ word: "game", ar: "\u0644\u0639\u0628\u0629" }, { word: "gate", ar: "\u0628\u0648\u0627\u0628\u0629" }, { word: "go", ar: "\u064A\u0631\u0648\u062D" }, { word: "goat", ar: "\u0639\u0646\u0632\u0629" }]
     },
     {
@@ -21274,7 +21274,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: "\u0632\u064A \u0627\u0644\u0641\u0627\u0621: \u0627\u0644\u0633\u0646\u0627\u0646 \u0627\u0644\u0639\u0644\u064A\u0627 \u0639\u0644\u0649 \u0627\u0644\u0634\u0641\u0629 \u0627\u0644\u0633\u0641\u0644\u0649.",
       anchor: "\u0641\u0650\u064A\u0644",
-      verified: false,
+      verified: true,
       examples: [{ word: "fat", ar: "\u0633\u0645\u064A\u0646" }, { word: "fine", ar: "\u0643\u0648\u064A\u0633" }, { word: "fish", ar: "\u0633\u0645\u0643\u0629" }, { word: "phone", ar: "\u062A\u0644\u064A\u0641\u0648\u0646" }]
     },
     {
@@ -21283,7 +21283,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: "\u0632\u064A \u0627\u0644\u0641\u0627\u0621 \u0628\u0633 \u0628\u0635\u0648\u062A \u0645\u0646 \u0627\u0644\u0632\u0648\u0631. \u0627\u0644\u0639\u0631\u0628\u064A \u0645\u0627\u0641\u064A\u0647\u0648\u0634\u060C \u0645\u062A\u0642\u0648\u0644\u0634 /f/.",
       anchor: "\u0641 \u0628\u0635\u0648\u062A",
-      verified: false,
+      verified: true,
       examples: [{ word: "van", ar: "\u0639\u0631\u0628\u064A\u0629 \u0646\u0642\u0644" }]
     },
     {
@@ -21292,7 +21292,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: "\u0632\u064A \u0627\u0644\u0633\u064A\u0646.",
       anchor: "\u0633\u064E\u0644\u0627\u0645",
-      verified: false,
+      verified: true,
       examples: [{ word: "city", ar: "\u0645\u062F\u064A\u0646\u0629" }, { word: "bus", ar: "\u0623\u062A\u0648\u0628\u064A\u0633" }, { word: "ice", ar: "\u062A\u0644\u062C" }]
     },
     {
@@ -21301,7 +21301,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: "\u0632\u064A \u0627\u0644\u0633\u064A\u0646 \u0628\u0633 \u0628\u0635\u0648\u062A \u0645\u0646 \u0627\u0644\u0632\u0648\u0631.",
       anchor: "\u0632\u064E\u0645\u0627\u0646",
-      verified: false,
+      verified: true,
       examples: [v("zoo", "\u062D\u062F\u064A\u0642\u0629 \u062D\u064A\u0648\u0627\u0646"), v("easy", "\u0633\u0647\u0644"), v("nose", "\u0645\u0646\u0627\u062E\u064A\u0631")]
     },
     {
@@ -21310,7 +21310,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: "\u0632\u064A \u0627\u0644\u0634\u064A\u0646.",
       anchor: "\u0634\u064E\u0645\u0633",
-      verified: false,
+      verified: true,
       examples: [v("ship", "\u0633\u0641\u064A\u0646\u0629"), v("she", "\u0647\u064A"), v("fish", "\u0633\u0645\u0643\u0629")]
     },
     {
@@ -21319,7 +21319,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: '\u0632\u064A "\u062A\u0634" \u0641\u064A \u0627\u0644\u0643\u0644\u0627\u0645 \u0627\u0644\u0645\u0635\u0631\u064A.',
       anchor: "\u062A\u0634",
-      verified: false,
+      verified: true,
       examples: [v("chair", "\u0643\u0631\u0633\u064A"), v("teacher", "\u0645\u062F\u0631\u0633"), v("watch", "\u064A\u062A\u0641\u0631\u062C")]
     },
     {
@@ -21328,7 +21328,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: "\u0632\u064A \u0627\u0644\u062C\u064A\u0645 \u0627\u0644\u0645\u0635\u0631\u064A\u0629 \u0627\u0644\u0642\u0648\u064A\u0629 (\u062C).",
       anchor: "\u062C\u064E\u0645\u0644",
-      verified: false,
+      verified: true,
       examples: [{ word: "jam", ar: "\u0645\u0631\u0628\u0649" }, { word: "giant", ar: "\u0639\u0645\u0644\u0627\u0642" }]
     },
     {
@@ -21337,7 +21337,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: "\u0632\u064A \u0627\u0644\u0645\u064A\u0645.",
       anchor: "\u0645\u064E\u0627\u0621",
-      verified: false,
+      verified: true,
       examples: [{ word: "milk", ar: "\u0644\u0628\u0646" }, { word: "my", ar: "\u0628\u062A\u0627\u0639\u064A" }]
     },
     {
@@ -21346,7 +21346,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: "\u0632\u064A \u0627\u0644\u0646\u0648\u0646.",
       anchor: "\u0646\u064F\u0648\u0631",
-      verified: false,
+      verified: true,
       examples: [{ word: "dinner", ar: "\u0639\u0634\u0627" }, { word: "under", ar: "\u062A\u062D\u062A" }]
     },
     {
@@ -21355,7 +21355,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: "\u0646\u0648\u0646 \u0645\u0646 \u0648\u0631\u0627\u060C \u0645\u0646 \u063A\u064A\u0631 \u0645\u0627 \u0627\u0644\u0644\u0633\u0627\u0646 \u064A\u0644\u0645\u0633 \u0633\u0642\u0641 \u0628\u0642\u0643.",
       anchor: "\u0646\u063A",
-      verified: false,
+      verified: true,
       examples: [v("sing", "\u064A\u063A\u0646\u064A"), v("long", "\u0637\u0648\u064A\u0644"), v("morning", "\u0635\u0628\u062D")]
     },
     {
@@ -21364,7 +21364,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: "\u0632\u064A \u0627\u0644\u0644\u0627\u0645\u060C \u0628\u0633 \u0637\u0631\u0641 \u0627\u0644\u0644\u0633\u0627\u0646 \u0639\u0644\u0649 \u0627\u0644\u0644\u062B\u0629.",
       anchor: "\u0644\u064E\u064A\u0644",
-      verified: false,
+      verified: true,
       examples: [{ word: "light", ar: "\u0646\u0648\u0631" }, { word: "lion", ar: "\u0623\u0633\u062F" }, { word: "milk", ar: "\u0644\u0628\u0646" }]
     },
     {
@@ -21373,7 +21373,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: "\u0627\u0644\u0644\u0633\u0627\u0646 \u0628\u064A\u062A\u0642\u0648\u0633 \u0645\u0646 \u063A\u064A\u0631 \u0645\u0627 \u064A\u0644\u0645\u0633 \u0633\u0642\u0641 \u0627\u0644\u0628\u0642. \u0645\u0634 \u0631 \u0645\u0634\u062F\u062F\u0629 \u0632\u064A \u0627\u0644\u0639\u0631\u0628\u064A.",
       anchor: "\u0631\u064E\u0627",
-      verified: false,
+      verified: true,
       examples: [{ word: "red", ar: "\u0623\u062D\u0645\u0631" }, { word: "rabbit", ar: "\u0623\u0631\u0646\u0628" }, { word: "car", ar: "\u0639\u0631\u0628\u064A\u0629" }]
     },
     {
@@ -21382,7 +21382,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: "\u0632\u064A \u0627\u0644\u0648\u0627\u0648\u060C \u0627\u0644\u0634\u0641\u0627\u064A\u0641 \u0645\u062F\u0648\u0631\u0629.",
       anchor: "\u0648\u064E\u0631\u062F",
-      verified: false,
+      verified: true,
       examples: [v("we", "\u0625\u062D\u0646\u0627"), v("water", "\u0645\u064A\u0651\u0629"), v("window", "\u0634\u0628\u0627\u0643")]
     },
     {
@@ -21391,7 +21391,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: '\u0632\u064A \u0627\u0644\u064A\u0627\u0621\u060C \u0632\u064A \u0623\u0648\u0644 "\u064A\u064E\u062F".',
       anchor: "\u064A\u064E\u062F",
-      verified: false,
+      verified: true,
       examples: [v("yes", "\u0623\u064A\u0648\u0647"), v("year", "\u0633\u0646\u0629"), v("you", "\u0625\u0646\u062A")]
     },
     {
@@ -21400,7 +21400,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: "\u0632\u064A \u0627\u0644\u0647\u0627\u0621\u060C \u0646\u0641\u0633 \u062F\u0627\u0641\u064A \u0645\u0646 \u063A\u064A\u0631 \u062D\u0628\u0633.",
       anchor: "\u0647\u064E\u0648\u0627",
-      verified: false,
+      verified: true,
       examples: [{ word: "hat", ar: "\u0642\u0628\u0639\u0629" }, { word: "hand", ar: "\u0625\u064A\u062F" }, { word: "he", ar: "\u0647\u0648" }, { word: "hot", ar: "\u0633\u062E\u0646" }]
     },
     {
@@ -21409,7 +21409,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: "\u0637\u0631\u0641 \u0627\u0644\u0644\u0633\u0627\u0646 \u0628\u064A\u0646 \u0627\u0644\u0633\u0646\u0627\u0646 \u0648\u0628\u0639\u062F\u064A\u0646 \u0646\u0641\u0633. \u0627\u0644\u0639\u0631\u0628\u064A \u0645\u0627\u0641\u064A\u0647\u0648\u0634\u060C \u0645\u062A\u0642\u0648\u0644\u0634 /s/ \u0623\u0648 /t/.",
       anchor: "\u062B",
-      verified: false,
+      verified: true,
       examples: [v("think", "\u064A\u0641\u0643\u0631"), v("three", "\u062A\u0644\u0627\u062A\u0629"), v("bath", "\u0628\u0627\u0646\u064A\u0648")]
     },
     {
@@ -21418,7 +21418,7 @@ Public License instead of this License.`;
       group: "consonant",
       how: '\u0646\u0641\u0633 /\u03B8/ \u0628\u0633 \u0628\u0635\u0648\u062A \u0645\u0646 \u0627\u0644\u0632\u0648\u0631\u060C \u0632\u064A "\u0630".',
       anchor: "\u0630\u064E\u0647\u064E\u0628",
-      verified: false,
+      verified: true,
       examples: [v("this", "\u062F\u0647"), v("mother", "\u0623\u0645"), v("the", "\u0627\u0644\u0640")]
     }
   ];
@@ -21557,7 +21557,7 @@ Public License instead of this License.`;
       sound.note ? /* @__PURE__ */ jsx("p", { className: "en-pr-note", children: sound.note }) : null,
       /* @__PURE__ */ jsxs("div", { className: "en-pr-badges", children: [
         /* @__PURE__ */ jsx("span", { className: "en-pr-badge", children: GROUP_LABEL[sound.group] }),
-        /* @__PURE__ */ jsx("span", { className: `en-pr-badge${sound.verified ? "" : " is-soft"}`, children: sound.verified ? "\u0645\u062A\u062D\u0642\u0642" : "\u0645\u062D\u062A\u0627\u062C \u0645\u0631\u0627\u062C\u0639\u0629 \u0645\u0631\u062C\u0639" }),
+        /* @__PURE__ */ jsx("span", { className: `en-pr-badge${sound.verified ? "" : " is-soft"}`, children: sound.verified ? "\u0627\u0644\u0631\u0645\u0632 \u0645\u062A\u062D\u0642\u0642" : "\u0645\u062D\u062A\u0627\u062C \u0645\u0631\u0627\u062C\u0639\u0629 \u0645\u0631\u062C\u0639" }),
         practiced ? /* @__PURE__ */ jsx("span", { className: "en-pr-badge is-done", children: "\u0627\u062A\u062F\u0631\u0651\u0628" }) : null
       ] }),
       /* @__PURE__ */ jsx("ul", { className: "en-pr-examples", children: sound.examples.map((ex2) => /* @__PURE__ */ jsx(ExampleWord, { word: ex2.word, ar: ex2.ar, accent }, ex2.word)) })
