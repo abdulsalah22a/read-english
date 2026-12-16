@@ -8779,3 +8779,8 @@ body {
   font-size: 13.5px;
   color: var(--accent-ink);
 }
+.en-pr-weak .en-src-list li {
+  justify-content: flex-start;
+  gap: 10px;
+  align-items: baseline;
+}
