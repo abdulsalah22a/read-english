@@ -10656,3 +10656,43 @@ html[data-theme=dark] .en-alpha-art figcaption {
     height: 104px;
   }
 }
+.en-alpha-sound-list li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-areas: "ipa hint" "word ar";
+  align-items: center;
+  gap: 6px 10px;
+  padding-bottom: 10px;
+}
+.en-alpha-ipa {
+  grid-area: ipa;
+}
+.en-alpha-hint {
+  grid-area: hint;
+  line-height: 1.6;
+}
+.en-alpha-word {
+  grid-area: word;
+  justify-self: start;
+}
+.en-alpha-ar {
+  grid-area: ar;
+  justify-self: end;
+}
+.en-alpha-tag {
+  grid-area: tag;
+  grid-column: 1 / -1;
+}
+@media (min-width: 1000px) {
+  .en-alpha-stage {
+    grid-template-columns: minmax(280px, 1fr) minmax(240px, 0.9fr);
+  }
+}
+@media (min-width: 1000px) {
+  .en-alpha-stage {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .en-alpha-explorer {
+    grid-template-areas: "grid stage" "grid nav" "grid progress";
+  }
+}
