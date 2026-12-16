@@ -8769,3 +8769,13 @@ body {
     align-items: flex-start;
   }
 }
+.en-sec-practice {
+  max-width: 680px;
+  width: 100%;
+  margin-inline: auto;
+}
+.en-pr-saved {
+  margin: 8px 0 0;
+  font-size: 13.5px;
+  color: var(--accent-ink);
+}

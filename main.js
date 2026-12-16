@@ -27617,7 +27617,7 @@ zucchini	Zucchini has water and fiber.	\u062A\u062D\u062A\u0648\u064A \u0627\u06
       rule.how ? /* @__PURE__ */ jsx("span", { className: "en-pr-how", children: rule.how }) : null
     ] });
   }
-  function PracticePage({ lessonId }) {
+  function PracticePage({ lessonId, done, onDone }) {
     const lesson = lessonById(lessonId);
     const [seed, setSeed] = useState(1);
     const items = useMemo(() => lesson ? itemsFor(lesson) : [], [lesson, seed]);
@@ -27634,6 +27634,13 @@ zucchini	Zucchini has water and fiber.	\u062A\u062D\u062A\u0648\u064A \u0627\u06
     const unit = unitOf(lesson);
     const item = items[index2];
     const finished = index2 >= items.length;
+    const marked = useRef(false);
+    useEffect(() => {
+      if (finished && !marked.current) {
+        marked.current = true;
+        onDone?.();
+      }
+    }, [finished, onDone]);
     const next = lessons[lessons.findIndex((entry) => entry.id === lesson.id) + 1];
     const restart = () => {
       setSeed(seed + 1);
@@ -27695,13 +27702,14 @@ zucchini	Zucchini has water and fiber.	\u062A\u062D\u062A\u0648\u064A \u0627\u06
     if (finished) {
       return /* @__PURE__ */ jsxs("div", { className: "en-lesson", children: [
         header,
-        /* @__PURE__ */ jsx("main", { className: "en-lesson-main", children: /* @__PURE__ */ jsxs("section", { className: "en-sec", children: [
+        /* @__PURE__ */ jsx("main", { className: "en-lesson-main", children: /* @__PURE__ */ jsxs("section", { className: "en-sec en-sec-practice", children: [
           /* @__PURE__ */ jsx("h2", { className: "en-sec-head", children: "\u0627\u0644\u0646\u062A\u064A\u062C\u0629" }),
           /* @__PURE__ */ jsxs("p", { className: "en-pr-score", children: [
             /* @__PURE__ */ jsx("b", { dir: "ltr", children: right }),
             " \u0645\u0646 ",
             /* @__PURE__ */ jsx("b", { dir: "ltr", children: items.length })
           ] }),
+          done ? /* @__PURE__ */ jsx("p", { className: "en-pr-saved", children: "\u0627\u0644\u062F\u0631\u0633 \u062F\u0647 \u0627\u062A\u0633\u062C\u0644 \u0641\u064A \u062A\u0642\u062F\u0645\u0643 \u2713" }) : null,
           /* @__PURE__ */ jsx("p", { className: "en-sec-note", children: right === items.length ? "\u0643\u0644 \u062D\u0627\u062C\u0629 \u0635\u062D. \u062C\u0631\u0651\u0628 \u062F\u0631\u0633 \u062A\u0627\u0646\u064A \u0623\u0648 \u0631\u0627\u062C\u0639 \u0627\u0644\u0623\u0635\u0648\u0627\u062A \u0627\u0644\u0644\u064A \u062A\u062D\u062A." : "\u0627\u0644\u063A\u0644\u0637 \u0645\u0634 \u0645\u0634\u0643\u0644\u0629\u060C \u0627\u0644\u0645\u0647\u0645 \u062A\u0639\u0631\u0641 \u0633\u0628\u0628\u0647. \u0643\u0644 \u063A\u0644\u0637\u0629 \u062A\u062D\u062A \u0645\u0639\u0627\u0647\u0627 \u0627\u0644\u0642\u0627\u0639\u062F\u0629." }),
           missed.length ? /* @__PURE__ */ jsx("div", { className: "en-pr-missed", children: missed.map((miss, position) => /* @__PURE__ */ jsxs("div", { className: "en-pr-miss", children: [
             /* @__PURE__ */ jsxs("p", { className: "en-pr-miss-word", children: [
@@ -27734,7 +27742,7 @@ zucchini	Zucchini has water and fiber.	\u062A\u062D\u062A\u0648\u064A \u0627\u06
     }
     return /* @__PURE__ */ jsxs("div", { className: "en-lesson", children: [
       header,
-      /* @__PURE__ */ jsx("main", { className: "en-lesson-main", children: /* @__PURE__ */ jsxs("section", { className: "en-sec", children: [
+      /* @__PURE__ */ jsx("main", { className: "en-lesson-main", children: /* @__PURE__ */ jsxs("section", { className: "en-sec en-sec-practice", children: [
         item.kind === "listen" ? /* @__PURE__ */ jsxs(Fragment2, { children: [
           /* @__PURE__ */ jsx("h2", { className: "en-sec-head", children: "\u0627\u0633\u0645\u0639 \u0648\u0627\u062E\u062A\u0627\u0631" }),
           /* @__PURE__ */ jsx("p", { className: "en-sec-note", children: "\u062F\u0648\u0633 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631\u0627\u0631 \u062A\u0633\u0645\u0639 \u0627\u0644\u0643\u0644\u0645\u0629\u060C \u0648\u0628\u0639\u062F\u064A\u0646 \u0627\u062E\u062A\u0627\u0631 \u0627\u0644\u0634\u0643\u0644 \u0627\u0644\u0635\u062D." }),
@@ -27893,7 +27901,7 @@ zucchini	Zucchini has water and fiber.	\u062A\u062D\u062A\u0648\u064A \u0627\u06
       const percent = items.length ? Math.round(right / items.length * 100) : 0;
       return /* @__PURE__ */ jsxs("div", { className: "en-lesson", children: [
         header,
-        /* @__PURE__ */ jsx("main", { className: "en-lesson-main", children: /* @__PURE__ */ jsxs("section", { className: "en-sec", children: [
+        /* @__PURE__ */ jsx("main", { className: "en-lesson-main", children: /* @__PURE__ */ jsxs("section", { className: "en-sec en-sec-practice", children: [
           /* @__PURE__ */ jsx("h2", { className: "en-sec-head", children: "\u0627\u0644\u0646\u062A\u064A\u062C\u0629" }),
           /* @__PURE__ */ jsxs("p", { className: "en-pr-score", children: [
             /* @__PURE__ */ jsx("b", { dir: "ltr", children: right }),
@@ -27925,7 +27933,7 @@ zucchini	Zucchini has water and fiber.	\u062A\u062D\u062A\u0648\u064A \u0627\u06
     }
     return /* @__PURE__ */ jsxs("div", { className: "en-lesson", children: [
       header,
-      /* @__PURE__ */ jsx("main", { className: "en-lesson-main", children: /* @__PURE__ */ jsxs("section", { className: "en-sec", children: [
+      /* @__PURE__ */ jsx("main", { className: "en-lesson-main", children: /* @__PURE__ */ jsxs("section", { className: "en-sec en-sec-practice", children: [
         item.kind === "listen" ? /* @__PURE__ */ jsxs(Fragment2, { children: [
           /* @__PURE__ */ jsx("h2", { className: "en-sec-head", children: "\u0627\u0633\u0645\u0639 \u0648\u0627\u062E\u062A\u0627\u0631" }),
           /* @__PURE__ */ jsxs("button", { type: "button", className: "en-pr-play", onClick: () => speak(item.word, 0.8), children: [
@@ -30073,8 +30081,8 @@ Public License instead of this License.`;
         checkupRoutes,
         readingRoutes,
         units.map((unit) => /* @__PURE__ */ jsx(Route, { path: `/test/${unit.n}`, element: /* @__PURE__ */ jsx(UnitTestPage, { unitNumber: unit.n }) }, `test-${unit.n}`)),
-        /* @__PURE__ */ jsx(Route, { path: "/practice", element: /* @__PURE__ */ jsx(PracticePage, { lessonId: (lessons.find((lesson) => !done.includes(lesson.id)) || lessons[0]).id }) }),
-        lessons.map((lesson) => /* @__PURE__ */ jsx(Route, { path: `/practice/${lesson.id}`, element: /* @__PURE__ */ jsx(PracticePage, { lessonId: lesson.id }) }, `practice-${lesson.id}`)),
+        /* @__PURE__ */ jsx(Route, { path: "/practice", element: /* @__PURE__ */ jsx(PracticePage, { lessonId: (lessons.find((lesson) => !done.includes(lesson.id)) || lessons[0]).id, done: done.includes((lessons.find((lesson) => !done.includes(lesson.id)) || lessons[0]).id), onDone: () => markDone((lessons.find((lesson) => !done.includes(lesson.id)) || lessons[0]).id) }) }),
+        lessons.map((lesson) => /* @__PURE__ */ jsx(Route, { path: `/practice/${lesson.id}`, element: /* @__PURE__ */ jsx(PracticePage, { lessonId: lesson.id, done: done.includes(lesson.id), onDone: () => markDone(lesson.id) }) }, `practice-${lesson.id}`)),
         /* @__PURE__ */ jsx(Route, { path: "/review", element: /* @__PURE__ */ jsx(ReviewPage, { done }) }),
         /* @__PURE__ */ jsx(Route, { path: "/sources", element: /* @__PURE__ */ jsx(SourcesPage, {}) }),
         lessons.map((lesson) => /* @__PURE__ */ jsx(
