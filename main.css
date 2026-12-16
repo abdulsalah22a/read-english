@@ -10145,6 +10145,34 @@ html[data-theme=dark] .en-alpha {
   flex-direction: column;
   gap: 14px;
 }
+@media (min-width: 1000px) {
+  .en-alpha-explorer {
+    display: grid;
+    grid-template-columns: 150px minmax(0, 1fr);
+    grid-template-areas: "grid stage" "grid nav" "grid progress";
+    align-content: start;
+    column-gap: 14px;
+    row-gap: 12px;
+  }
+  .en-alpha-grid {
+    grid-area: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-content: start;
+  }
+  .en-alpha-stage {
+    grid-area: stage;
+  }
+  .en-alpha-nav {
+    grid-area: nav;
+  }
+  .en-alpha-progress {
+    grid-area: progress;
+  }
+  .en-alpha-cell {
+    min-height: 34px;
+    font-size: 14px;
+  }
+}
 .en-alpha-grid {
   display: grid;
   grid-template-columns: repeat(13, minmax(0, 1fr));
@@ -10555,5 +10583,10 @@ html[data-theme=dark] .en-alpha-note {
   }
   .en-alpha-title {
     font-size: 17px;
+  }
+}
+@media (min-width: 1000px) {
+  .en-alpha-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
