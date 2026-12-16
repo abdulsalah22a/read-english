@@ -1915,7 +1915,7 @@
         e: {
           var f = S1.get(e10);
           if (f !== void 0) {
-            var p10 = vh, v = e10;
+            var p10 = vh, v10 = e10;
             switch (e10) {
               case "keypress":
                 if (Gs(r10) === 0) break e;
@@ -1924,10 +1924,10 @@
                 p10 = o6;
                 break;
               case "focusin":
-                v = "focus", p10 = Qd;
+                v10 = "focus", p10 = Qd;
                 break;
               case "focusout":
-                v = "blur", p10 = Qd;
+                v10 = "blur", p10 = Qd;
                 break;
               case "beforeblur":
               case "afterblur":
@@ -1998,15 +1998,15 @@
               if (w4.tag === 5 && b !== null && (w4 = b, m !== null && (b = Ko(h, m), b != null && y.push(rl(h, b, w4)))), g) break;
               h = h.return;
             }
-            0 < y.length && (f = new p10(f, v, null, r10, c), d.push({ event: f, listeners: y }));
+            0 < y.length && (f = new p10(f, v10, null, r10, c), d.push({ event: f, listeners: y }));
           }
         }
         if ((t & 7) === 0) {
           e: {
-            if (f = e10 === "mouseover" || e10 === "pointerover", p10 = e10 === "mouseout" || e10 === "pointerout", f && r10 !== Sf && (v = r10.relatedTarget || r10.fromElement) && (Ca(v) || v[fn])) break e;
-            if ((p10 || f) && (f = c.window === c ? c : (f = c.ownerDocument) ? f.defaultView || f.parentWindow : window, p10 ? (v = r10.relatedTarget || r10.toElement, p10 = u, v = v ? Ca(v) : null, v !== null && (g = za(v), v !== g || v.tag !== 5 && v.tag !== 6) && (v = null)) : (p10 = null, v = u), p10 !== v)) {
-              if (y = Ug, b = "onMouseLeave", m = "onMouseEnter", h = "mouse", (e10 === "pointerout" || e10 === "pointerover") && (y = Bg, b = "onPointerLeave", m = "onPointerEnter", h = "pointer"), g = p10 == null ? f : vi(p10), w4 = v == null ? f : vi(v), f = new y(b, h + "leave", p10, r10, c), f.target = g, f.relatedTarget = w4, b = null, Ca(c) === u && (y = new y(m, h + "enter", v, r10, c), y.target = w4, y.relatedTarget = g, b = y), g = b, p10 && v) t: {
-                for (y = p10, m = v, h = 0, w4 = y; w4; w4 = di(w4)) h++;
+            if (f = e10 === "mouseover" || e10 === "pointerover", p10 = e10 === "mouseout" || e10 === "pointerout", f && r10 !== Sf && (v10 = r10.relatedTarget || r10.fromElement) && (Ca(v10) || v10[fn])) break e;
+            if ((p10 || f) && (f = c.window === c ? c : (f = c.ownerDocument) ? f.defaultView || f.parentWindow : window, p10 ? (v10 = r10.relatedTarget || r10.toElement, p10 = u, v10 = v10 ? Ca(v10) : null, v10 !== null && (g = za(v10), v10 !== g || v10.tag !== 5 && v10.tag !== 6) && (v10 = null)) : (p10 = null, v10 = u), p10 !== v10)) {
+              if (y = Ug, b = "onMouseLeave", m = "onMouseEnter", h = "mouse", (e10 === "pointerout" || e10 === "pointerover") && (y = Bg, b = "onPointerLeave", m = "onPointerEnter", h = "pointer"), g = p10 == null ? f : vi(p10), w4 = v10 == null ? f : vi(v10), f = new y(b, h + "leave", p10, r10, c), f.target = g, f.relatedTarget = w4, b = null, Ca(c) === u && (y = new y(m, h + "enter", v10, r10, c), y.target = w4, y.relatedTarget = g, b = y), g = b, p10 && v10) t: {
+                for (y = p10, m = v10, h = 0, w4 = y; w4; w4 = di(w4)) h++;
                 for (w4 = 0, b = m; b; b = di(b)) w4++;
                 for (; 0 < h - w4; ) y = di(y), h--;
                 for (; 0 < w4 - h; ) m = di(m), w4--;
@@ -2017,7 +2017,7 @@
                 y = null;
               }
               else y = null;
-              p10 !== null && tv(d, f, p10, y, false), v !== null && g !== null && tv(d, g, v, y, true);
+              p10 !== null && tv(d, f, p10, y, false), v10 !== null && g !== null && tv(d, g, v10, y, true);
             }
           }
           e: {
@@ -2481,7 +2481,7 @@
         }
         return null;
       }
-      function v(m, h, w4, b) {
+      function v10(m, h, w4, b) {
         for (var k = null, L = null, D = h, x = h = 0, S = null; D !== null && x < w4.length; x++) {
           D.index > x ? (S = D, D = null) : S = D.sibling;
           var N = f(m, D, w4[x], b);
@@ -2567,7 +2567,7 @@
             case $n:
               return L = w4._init, g(m, h, L(w4._payload), b);
           }
-          if (Fo(w4)) return v(m, h, w4, b);
+          if (Fo(w4)) return v10(m, h, w4, b);
           if (Co(w4)) return y(m, h, w4, b);
           Hs(m, w4);
         }
@@ -2675,19 +2675,19 @@
           if ((n & f) === f) {
             c !== null && (c = c.next = { eventTime: p10, lane: 0, tag: l.tag, payload: l.payload, callback: l.callback, next: null });
             e: {
-              var v = e10, y = l;
+              var v10 = e10, y = l;
               switch (f = t, p10 = r10, y.tag) {
                 case 1:
-                  if (v = y.payload, typeof v == "function") {
-                    d = v.call(p10, d, f);
+                  if (v10 = y.payload, typeof v10 == "function") {
+                    d = v10.call(p10, d, f);
                     break e;
                   }
-                  d = v;
+                  d = v10;
                   break e;
                 case 3:
-                  v.flags = v.flags & -65537 | 128;
+                  v10.flags = v10.flags & -65537 | 128;
                 case 0:
-                  if (v = y.payload, f = typeof v == "function" ? v.call(p10, d, f) : v, f == null) break e;
+                  if (v10 = y.payload, f = typeof v10 == "function" ? v10.call(p10, d, f) : v10, f == null) break e;
                   d = je({}, d, f);
                   break e;
                 case 2:
@@ -3259,8 +3259,8 @@ Error generating stack: ` + i.message + `
         o = t.stateNode, $1(e10, t), l = t.memoizedProps, u = t.type === t.elementType ? l : Dr(t.type, l), o.props = u, d = t.pendingProps, f = o.context, s10 = r10.contextType, typeof s10 == "object" && s10 !== null ? s10 = fr(s10) : (s10 = qt(r10) ? Pa : Rt.current, s10 = Pi(t, s10));
         var p10 = r10.getDerivedStateFromProps;
         (c = typeof p10 == "function" || typeof o.getSnapshotBeforeUpdate == "function") || typeof o.UNSAFE_componentWillReceiveProps != "function" && typeof o.componentWillReceiveProps != "function" || (l !== d || f !== s10) && mv(t, o, n, s10), zn = false, f = t.memoizedState, o.state = f, vu(t, n, o, a);
-        var v = t.memoizedState;
-        l !== d || f !== v || Yt.current || zn ? (typeof p10 == "function" && (Bf(t, r10, p10, n), v = t.memoizedState), (u = zn || pv(t, r10, u, n, f, v, s10) || false) ? (c || typeof o.UNSAFE_componentWillUpdate != "function" && typeof o.componentWillUpdate != "function" || (typeof o.componentWillUpdate == "function" && o.componentWillUpdate(n, v, s10), typeof o.UNSAFE_componentWillUpdate == "function" && o.UNSAFE_componentWillUpdate(n, v, s10)), typeof o.componentDidUpdate == "function" && (t.flags |= 4), typeof o.getSnapshotBeforeUpdate == "function" && (t.flags |= 1024)) : (typeof o.componentDidUpdate != "function" || l === e10.memoizedProps && f === e10.memoizedState || (t.flags |= 4), typeof o.getSnapshotBeforeUpdate != "function" || l === e10.memoizedProps && f === e10.memoizedState || (t.flags |= 1024), t.memoizedProps = n, t.memoizedState = v), o.props = n, o.state = v, o.context = s10, n = u) : (typeof o.componentDidUpdate != "function" || l === e10.memoizedProps && f === e10.memoizedState || (t.flags |= 4), typeof o.getSnapshotBeforeUpdate != "function" || l === e10.memoizedProps && f === e10.memoizedState || (t.flags |= 1024), n = false);
+        var v10 = t.memoizedState;
+        l !== d || f !== v10 || Yt.current || zn ? (typeof p10 == "function" && (Bf(t, r10, p10, n), v10 = t.memoizedState), (u = zn || pv(t, r10, u, n, f, v10, s10) || false) ? (c || typeof o.UNSAFE_componentWillUpdate != "function" && typeof o.componentWillUpdate != "function" || (typeof o.componentWillUpdate == "function" && o.componentWillUpdate(n, v10, s10), typeof o.UNSAFE_componentWillUpdate == "function" && o.UNSAFE_componentWillUpdate(n, v10, s10)), typeof o.componentDidUpdate == "function" && (t.flags |= 4), typeof o.getSnapshotBeforeUpdate == "function" && (t.flags |= 1024)) : (typeof o.componentDidUpdate != "function" || l === e10.memoizedProps && f === e10.memoizedState || (t.flags |= 4), typeof o.getSnapshotBeforeUpdate != "function" || l === e10.memoizedProps && f === e10.memoizedState || (t.flags |= 1024), t.memoizedProps = n, t.memoizedState = v10), o.props = n, o.state = v10, o.context = s10, n = u) : (typeof o.componentDidUpdate != "function" || l === e10.memoizedProps && f === e10.memoizedState || (t.flags |= 4), typeof o.getSnapshotBeforeUpdate != "function" || l === e10.memoizedProps && f === e10.memoizedState || (t.flags |= 1024), n = false);
       }
       return qf(e10, t, r10, n, i, a);
     }
@@ -3842,15 +3842,15 @@ Error generating stack: ` + i.message + `
       else for (; W !== null; ) {
         t = W;
         try {
-          var v = t.alternate;
+          var v10 = t.alternate;
           if ((t.flags & 1024) !== 0) switch (t.tag) {
             case 0:
             case 11:
             case 15:
               break;
             case 1:
-              if (v !== null) {
-                var y = v.memoizedProps, g = v.memoizedState, m = t.stateNode, h = m.getSnapshotBeforeUpdate(t.elementType === t.type ? y : Dr(t.type, y), g);
+              if (v10 !== null) {
+                var y = v10.memoizedProps, g = v10.memoizedState, m = t.stateNode, h = m.getSnapshotBeforeUpdate(t.elementType === t.type ? y : Dr(t.type, y), g);
                 m.__reactInternalSnapshotBeforeUpdate = h;
               }
               break;
@@ -3875,7 +3875,7 @@ Error generating stack: ` + i.message + `
         }
         W = t.return;
       }
-      return v = Rv, Rv = false, v;
+      return v10 = Rv, Rv = false, v10;
     }
     function Vo(e10, t, r10) {
       var n = t.updateQueue;
@@ -4137,11 +4137,11 @@ Error generating stack: ` + i.message + `
                     break;
                   case 1:
                     ki(f, f.return);
-                    var v = f.stateNode;
-                    if (typeof v.componentWillUnmount == "function") {
+                    var v10 = f.stateNode;
+                    if (typeof v10.componentWillUnmount == "function") {
                       n = f, r10 = f.return;
                       try {
-                        t = n, v.props = t.memoizedProps, v.state = t.memoizedState, v.componentWillUnmount();
+                        t = n, v10.props = t.memoizedProps, v10.state = t.memoizedState, v10.componentWillUnmount();
                       } catch (y) {
                         Ue(n, r10, y);
                       }
@@ -4680,11 +4680,11 @@ Error generating stack: ` + i.message + `
               var p10 = vv(o);
               if (p10 !== null) {
                 p10.flags &= -257, yv(p10, o, l, i, t), p10.mode & 1 && gv(i, u, t), t = p10, s10 = u;
-                var v = t.updateQueue;
-                if (v === null) {
+                var v10 = t.updateQueue;
+                if (v10 === null) {
                   var y = /* @__PURE__ */ new Set();
                   y.add(s10), t.updateQueue = y;
-                } else v.add(s10);
+                } else v10.add(s10);
                 break e;
               } else {
                 if ((t & 1) === 0) {
@@ -4863,11 +4863,11 @@ Error generating stack: ` + i.message + `
                       }
                     }
                   }
-                  var v = i.alternate;
-                  if (v !== null) {
-                    var y = v.child;
+                  var v10 = i.alternate;
+                  if (v10 !== null) {
+                    var y = v10.child;
                     if (y !== null) {
-                      v.child = null;
+                      v10.child = null;
                       do {
                         var g = y.sibling;
                         y.sibling = null, y = g;
@@ -5625,8 +5625,8 @@ Error generating stack: ` + i.message + `
             break;
           case "samesite":
             if (!d) break;
-            let v = d.toLowerCase();
-            (v === "lax" || v === "strict" || v === "none") && (o.sameSite = v);
+            let v6 = d.toLowerCase();
+            (v6 === "lax" || v6 === "strict" || v6 === "none") && (o.sameSite = v6);
             break;
         }
         l = s6 + 1;
@@ -5784,7 +5784,7 @@ Error generating stack: ` + i.message + `
   }
   function rc(e6 = {}) {
     let { initialEntries: t = ["/"], initialIndex: r6, v5Compat: n = false } = e6, a;
-    a = t.map((p6, v) => c(p6, typeof p6 == "string" ? null : p6.state, v === 0 ? "default" : void 0, typeof p6 == "string" ? void 0 : p6.mask));
+    a = t.map((p6, v6) => c(p6, typeof p6 == "string" ? null : p6.state, v6 === 0 ? "default" : void 0, typeof p6 == "string" ? void 0 : p6.mask));
     let i = s6(r6 ?? a.length - 1), o = "POP", l = null;
     function s6(p6) {
       return Math.min(Math.max(p6, 0), a.length - 1);
@@ -5792,8 +5792,8 @@ Error generating stack: ` + i.message + `
     function u() {
       return a[i];
     }
-    function c(p6, v = null, y, g) {
-      let m = wn(a ? u().pathname : "/", p6, v, y, g);
+    function c(p6, v6 = null, y, g) {
+      let m = wn(a ? u().pathname : "/", p6, v6, y, g);
       return Re(m.pathname.charAt(0) === "/", `relative pathnames are not supported in memory history: ${JSON.stringify(p6)}`), m;
     }
     function d(p6) {
@@ -5808,20 +5808,20 @@ Error generating stack: ` + i.message + `
     }, createHref: d, createURL(p6) {
       return new URL(d(p6), "http://localhost");
     }, encodeLocation(p6) {
-      let v = typeof p6 == "string" ? Dt(p6) : p6;
-      return { pathname: v.pathname || "", search: v.search || "", hash: v.hash || "" };
-    }, push(p6, v) {
+      let v6 = typeof p6 == "string" ? Dt(p6) : p6;
+      return { pathname: v6.pathname || "", search: v6.search || "", hash: v6.hash || "" };
+    }, push(p6, v6) {
       o = "PUSH";
-      let y = Qu(p6) ? p6 : c(p6, v);
+      let y = Qu(p6) ? p6 : c(p6, v6);
       i += 1, a.splice(i, a.length, y), n && l && l({ action: o, location: y, delta: 1 });
-    }, replace(p6, v) {
+    }, replace(p6, v6) {
       o = "REPLACE";
-      let y = Qu(p6) ? p6 : c(p6, v);
+      let y = Qu(p6) ? p6 : c(p6, v6);
       a[i] = y, n && l && l({ action: o, location: y, delta: 0 });
     }, go(p6) {
       o = "POP";
-      let v = s6(i + p6), y = a[v];
-      i = v, l && l({ action: o, location: y, delta: p6 });
+      let v6 = s6(i + p6), y = a[v6];
+      i = v6, l && l({ action: o, location: y, delta: p6 });
     }, listen(p6) {
       return l = p6, () => {
         l = null;
@@ -5921,7 +5921,7 @@ Error generating stack: ` + i.message + `
       let w4 = zy(h, u), b = y.createHref(h.mask || h);
       o.replaceState(w4, "", b), i && s6 && s6({ action: l, location: y.location, delta: 0 });
     }
-    function v(g) {
+    function v6(g) {
       return xw(a, g);
     }
     let y = { get action() {
@@ -5935,8 +5935,8 @@ Error generating stack: ` + i.message + `
       };
     }, createHref(g) {
       return t(a, g);
-    }, createURL: v, encodeLocation(g) {
-      let m = v(g);
+    }, createURL: v6, encodeLocation(g) {
+      let m = v6(g);
       return { pathname: m.pathname, search: m.search, hash: m.hash };
     }, push: f, replace: p6, go(g) {
       return o.go(g);
@@ -6019,8 +6019,8 @@ Error generating stack: ` + i.message + `
         G(c.relativePath.startsWith(n), `Absolute route path "${c.relativePath}" nested under path "${n}" is not valid. An absolute child route path must start with the combined path of all its parent routes.`), c.relativePath = c.relativePath.slice(n.length);
       }
       let d = nr([n, c.relativePath]), f = r6.concat(c);
-      o.children && o.children.length > 0 && (G(o.index !== true, `Index routes must not have child routes. Please remove all child routes from route path "${d}".`), kw(o.children, t, f, d, s6)), !(o.path == null && !o.index) && t.push({ path: d, score: LE(d, o.index), routesMeta: f.map((p6, v) => {
-        let [y, g] = yp(p6.relativePath, p6.caseSensitive, v === f.length - 1);
+      o.children && o.children.length > 0 && (G(o.index !== true, `Index routes must not have child routes. Please remove all child routes from route path "${d}".`), kw(o.children, t, f, d, s6)), !(o.path == null && !o.index) && t.push({ path: d, score: LE(d, o.index), routesMeta: f.map((p6, v6) => {
+        let [y, g] = yp(p6.relativePath, p6.caseSensitive, v6 === f.length - 1);
         return { ...p6, matcher: y, compiledParams: g };
       }) });
     };
@@ -6070,8 +6070,8 @@ Error generating stack: ` + i.message + `
       if (l === s6.length - 1 && o === "*") return a(t["*"]);
       let c = o.match(/^:([\w-]+)(\??)(.*)/);
       if (c) {
-        let [, d, f, p6] = c, v = t[d];
-        return G(f === "?" || v != null, `Missing ":${d}" param`), encodeURIComponent(a(v)) + p6;
+        let [, d, f, p6] = c, v6 = t[d];
+        return G(f === "?" || v6 != null, `Missing ":${d}" param`), encodeURIComponent(a(v6)) + p6;
       }
       return o.replace(/\?$/g, "");
     }).filter((o) => !!o);
@@ -6088,8 +6088,8 @@ Error generating stack: ` + i.message + `
     let i = a[0], o = qi(i, 1), l = a.slice(1);
     return { params: n.reduce((u, { paramName: c, isOptional: d }, f) => {
       if (c === "*") {
-        let v = l[f] || "";
-        o = qi(i.slice(0, i.length - v.length), 1);
+        let v6 = l[f] || "";
+        o = qi(i.slice(0, i.length - v6.length), 1);
       }
       let p6 = l[f];
       return d && !p6 ? u[c] = void 0 : u[c] = (p6 || "").replace(/%2F/g, "/"), u;
@@ -6416,7 +6416,7 @@ Error generating stack: ` + i.message + `
     }
     let o = {}, l = new WE(xn(e6.routes, i, void 0, o)), s6 = e6.basename || "/";
     s6.startsWith("/") || (s6 = `/${s6}`);
-    let u = e6.dataStrategy || QE, c = { ...e6.future }, d = null, f = /* @__PURE__ */ new Set(), p6 = null, v = null, y = null, g = null, m = e6.hydrationData != null, h = St(l.activeRoutes, e6.history.location, s6, false, l.branches), w4 = false, b = null, k, L;
+    let u = e6.dataStrategy || QE, c = { ...e6.future }, d = null, f = /* @__PURE__ */ new Set(), p6 = null, v6 = null, y = null, g = null, m = e6.hydrationData != null, h = St(l.activeRoutes, e6.history.location, s6, false, l.branches), w4 = false, b = null, k, L;
     if (h == null && !e6.patchRoutesOnNavigation) {
       let E = Qe(404, { pathname: e6.history.location.pathname }), { matches: C, route: M } = Hi(l.activeRoutes);
       k = true, L = !k, h = C, b = { [M.id]: E };
@@ -6951,27 +6951,27 @@ Error generating stack: ` + i.message + `
       return { notFoundMatches: F, route: $, error: C };
     }
     function $3(E, C, M) {
-      if (v = E, g = C, y = M || null, !m && x.navigation === Bi) {
+      if (v6 = E, g = C, y = M || null, !m && x.navigation === Bi) {
         m = true;
         let F = Km(x.location, x.matches);
         F != null && wt({ restoreScrollPosition: F });
       }
       return () => {
-        v = null, g = null, y = null;
+        v6 = null, g = null, y = null;
       };
     }
     function Gm(E, C) {
       return y && y(E, C.map((F) => bw(F, x.loaderData))) || E.key;
     }
     function z3(E, C) {
-      if (v && g) {
+      if (v6 && g) {
         let M = Gm(E, C);
-        v[M] = g();
+        v6[M] = g();
       }
     }
     function Km(E, C) {
-      if (v) {
-        let M = Gm(E, C), F = v[M];
+      if (v6) {
+        let M = Gm(E, C), F = v6[M];
         if (typeof F == "number") return F;
       }
       return null;
@@ -7131,7 +7131,7 @@ Error generating stack: ` + i.message + `
         S = { type: "error", error: P };
       } else {
         let P = ia(i, r6, y, g, m, h, [], w4);
-        S = (await v(y, g, P, L, w4, b))[h.route.id], y.signal.aborted && Vy(y, L);
+        S = (await v6(y, g, P, L, w4, b))[h.route.id], y.signal.aborted && Vy(y, L);
       }
       if (aa(S)) throw new Response(null, { status: S.response.status, headers: { Location: S.response.headers.get("Location") } });
       if (L) {
@@ -7159,10 +7159,10 @@ Error generating stack: ` + i.message + `
         S = m.map((I, re) => P != null && re > P ? bl(i, r6, y, g, _, I, [], h, false) : bl(i, r6, y, g, _, I, [], h, (I.route.loader || I.route.lazy) != null && (!L || L(I))));
       }
       if (!w4 && !S.some((P) => P.shouldLoad)) return { matches: m, loaderData: {}, errors: D && ot(D[1]) ? { [D[0]]: D[1].error } : null, statusCode: 200, loaderHeaders: {} };
-      let N = await v(y, g, S, x, h, w4);
+      let N = await v6(y, g, S, x, h, w4);
       return y.signal.aborted && Vy(y, x), { ...Xw(m, N, D, true, b), matches: m };
     }
-    async function v(y, g, m, h, w4, b) {
+    async function v6(y, g, m, h, w4, b) {
       let k = await Yw(b || ip, y, g, m, null, w4, true), L = {};
       return await Promise.all(m.map(async (D) => {
         if (!(D.route.id in k)) return;
@@ -7225,7 +7225,7 @@ Error generating stack: ` + i.message + `
     if (r6.body !== void 0) {
       if (r6.formEncType === "text/plain") {
         if (!Ge(i)) return n();
-        let d = typeof r6.body == "string" ? r6.body : r6.body instanceof FormData || r6.body instanceof URLSearchParams ? Array.from(r6.body.entries()).reduce((f, [p6, v]) => `${f}${p6}=${v}
+        let d = typeof r6.body == "string" ? r6.body : r6.body instanceof FormData || r6.body instanceof URLSearchParams ? Array.from(r6.body.entries()).reduce((f, [p6, v6]) => `${f}${p6}=${v6}
 `, "") : String(r6.body);
         return { path: t, submission: { formMethod: i, formAction: o, formEncType: r6.formEncType, formData: void 0, json: void 0, text: d } };
       } else if (r6.formEncType === "application/json") {
@@ -7254,7 +7254,7 @@ Error generating stack: ` + i.message + `
     let c = Dt(t);
     return e6 && c.search && Np(c.search) && l.append("index", ""), c.search = `?${l}`, { path: He(c), submission: u };
   }
-  function qy(e6, t, r6, n, a, i, o, l, s6, u, c, d, f, p6, v, y, g, m, h, w4, b, k) {
+  function qy(e6, t, r6, n, a, i, o, l, s6, u, c, d, f, p6, v6, y, g, m, h, w4, b, k) {
     let L = b ? ot(b[1]) ? b[1].error : b[1].data : void 0, D = a.createURL(i.location), x = a.createURL(s6), S;
     if (c && i.errors) {
       let Q = Object.keys(i.errors)[0];
@@ -7278,7 +7278,7 @@ Error generating stack: ` + i.message + `
       let Ae = { ...P, defaultShouldRevalidate: Ye }, Er = xl(Q, Ae);
       return bl(r6, n, e6, s6, _, Q, u, t, Er, Ae, k);
     }), re = [];
-    return v.forEach((Q, oe) => {
+    return v6.forEach((Q, oe) => {
       if (c || !o.some((or) => or.route.id === Q.routeId) || p6.has(oe)) return;
       let _e = i.fetchers.get(oe), le = _e && _e.state !== "idle" && _e.data === void 0, Ye = St(g, Q.path, m ?? "/", false, w4);
       if (!Ye) {
@@ -7381,11 +7381,11 @@ Error generating stack: ` + i.message + `
       let d = (async () => {
         G(typeof e6.lazy == "function", "No lazy route function found");
         let f = await e6.lazy(), p6 = {};
-        for (let v in f) {
-          let y = f[v];
+        for (let v6 in f) {
+          let y = f[v6];
           if (y === void 0) continue;
-          let g = xE(v), h = i[v] !== void 0 && v !== "hasErrorBoundary";
-          g ? Re(!g, "Route property " + v + " is not a supported property to be returned from a lazy route function. This property will be ignored.") : h ? Re(!h, `Route "${i.id}" has a static property "${v}" defined but its lazy function is also returning a value for this property. The lazy route property "${v}" will be ignored.`) : p6[v] = y;
+          let g = xE(v6), h = i[v6] !== void 0 && v6 !== "hasErrorBoundary";
+          g ? Re(!g, "Route property " + v6 + " is not a supported property to be returned from a lazy route function. This property will be ignored.") : h ? Re(!h, `Route "${i.id}" has a static property "${v6}" defined but its lazy function is also returning a value for this property. The lazy route property "${v6}" will be ignored.`) : p6[v6] = y;
         }
         Object.assign(i, p6), Object.assign(i, { ...n(i), lazy: void 0 });
       })();
@@ -7459,8 +7459,8 @@ Error generating stack: ` + i.message + `
       }
     };
     try {
-      let p6 = await c(e6, f), v = p6 != null ? n(p6) : void 0;
-      return a(v) ? v : d ? v ?? d.value : (d = { value: await f() }, d.value);
+      let p6 = await c(e6, f), v6 = p6 != null ? n(p6) : void 0;
+      return a(v6) ? v6 : d ? v6 ?? d.value : (d = { value: await f() }, d.value);
     } catch (p6) {
       return await i(p6, u, d);
     }
@@ -7474,7 +7474,7 @@ Error generating stack: ` + i.message + `
     return { ...i, _lazyPromises: f, shouldLoad: s6, shouldRevalidateArgs: u, shouldCallHandler(p6) {
       return d = true, u ? typeof c == "boolean" ? xl(i, { ...u, defaultShouldRevalidate: c }) : typeof p6 == "boolean" ? xl(i, { ...u, defaultShouldRevalidate: p6 }) : xl(i, u) : s6;
     }, resolve(p6) {
-      let { lazy: v, loader: y, middleware: g } = i.route, m = d || s6 || p6 && !Ge(r6.method) && (v || y), h = g && g.length > 0 && !y && !v;
+      let { lazy: v6, loader: y, middleware: g } = i.route, m = d || s6 || p6 && !Ge(r6.method) && (v6 || y), h = g && g.length > 0 && !y && !v6;
       return m && (Ge(r6.method) || !h) ? ZE({ request: r6, path: n, pattern: a, match: i, lazyHandlerPromise: f?.handler, lazyRoutePromise: f?.route, handlerOverride: p6, scopedContext: l }) : Promise.resolve({ type: "data", result: void 0 });
     } };
   }
@@ -7499,8 +7499,8 @@ Error generating stack: ` + i.message + `
   }
   async function ZE({ request: e6, path: t, pattern: r6, match: n, lazyHandlerPromise: a, lazyRoutePromise: i, handlerOverride: o, scopedContext: l }) {
     let s6, u, c = Ge(e6.method), d = c ? "action" : "loader", f = (p6) => {
-      let v, y = new Promise((h, w4) => v = w4);
-      u = () => v(), e6.signal.addEventListener("abort", u);
+      let v6, y = new Promise((h, w4) => v6 = w4);
+      u = () => v6(), e6.signal.addEventListener("abort", u);
       let g = (h) => typeof p6 != "function" ? Promise.reject(new Error(`You cannot call the handler for a route which defines a boolean "${d}" [routeId: ${n.route.id}]`)) : p6({ request: e6, url: Zu(e6, t), pattern: r6, params: n.params, context: l }, ...h !== void 0 ? [h] : []), m = (async () => {
         try {
           return { type: "data", result: await (o ? o((w4) => g(w4)) : g()) };
@@ -7513,15 +7513,15 @@ Error generating stack: ` + i.message + `
     try {
       let p6 = c ? n.route.action : n.route.loader;
       if (a || i) if (p6) {
-        let v, [y] = await Promise.all([f(p6).catch((g) => {
-          v = g;
+        let v6, [y] = await Promise.all([f(p6).catch((g) => {
+          v6 = g;
         }), a, i]);
-        if (v !== void 0) throw v;
+        if (v6 !== void 0) throw v6;
         s6 = y;
       } else {
         await a;
-        let v = c ? n.route.action : n.route.loader;
-        if (v) [s6] = await Promise.all([f(v), i]);
+        let v6 = c ? n.route.action : n.route.loader;
+        if (v6) [s6] = await Promise.all([f(v6), i]);
         else if (d === "action") {
           let y = new URL(e6.url), g = y.pathname + y.search;
           throw Qe(405, { method: e6.method, pathname: g, routeId: n.route.id });
@@ -7529,7 +7529,7 @@ Error generating stack: ` + i.message + `
       }
       else if (p6) s6 = await f(p6);
       else {
-        let v = new URL(e6.url), y = v.pathname + v.search;
+        let v6 = new URL(e6.url), y = v6.pathname + v6.search;
         throw Qe(404, { pathname: y });
       }
     } catch (p6) {
@@ -7620,11 +7620,11 @@ Error generating stack: ` + i.message + `
       if (!(d.route.id in t)) return;
       let f = d.route.id, p6 = t[f];
       if (G(!aa(p6), "Cannot handle redirect results in processLoaderData"), ot(p6)) {
-        let v = p6.error;
-        if (c !== void 0 && (v = c, c = void 0), o = o || {}, a) o[f] = v;
+        let v6 = p6.error;
+        if (c !== void 0 && (v6 = c, c = void 0), o = o || {}, a) o[f] = v6;
         else {
           let y = vr(e6, f);
-          o[y.route.id] == null && (o[y.route.id] = v);
+          o[y.route.id] == null && (o[y.route.id] = v6);
         }
         n || (i[f] = Iw), s6 || (s6 = true, l = Be(p6.error) ? p6.error.status : 500), p6.headers && (u[f] = p6.headers);
       } else i[f] = p6.data, p6.statusCode && p6.statusCode !== 200 && !s6 && (l = p6.statusCode), p6.headers && (u[f] = p6.headers);
@@ -7637,12 +7637,12 @@ Error generating stack: ` + i.message + `
       if (f && f.signal.aborted) return;
       let p6 = i[c];
       if (G(p6, "Did not find corresponding fetcher result"), ot(p6)) {
-        let v = vr(e6.matches, d?.route.id);
-        s6 && s6[v.route.id] || (s6 = { ...s6, [v.route.id]: p6.error }), o.delete(c);
+        let v6 = vr(e6.matches, d?.route.id);
+        s6 && s6[v6.route.id] || (s6 = { ...s6, [v6.route.id]: p6.error }), o.delete(c);
       } else if (aa(p6)) G(false, "Unhandled fetcher revalidation redirect");
       else {
-        let v = qr(p6.data);
-        o.set(c, v);
+        let v6 = qr(p6.data);
+        o.set(c, v6);
       }
     }), { loaderData: l, errors: s6 };
   }
@@ -7913,9 +7913,9 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
       let g = s6.replace(/^\//, "").split("/");
       p6 = "/" + f.replace(/^\//, "").split("/").slice(g.length).join("/");
     }
-    let v = r6 && r6.state.matches.length ? r6.state.matches.map((g) => Object.assign(g, { route: r6.manifest[g.route.id] || g.route })) : Ji(e6, { pathname: p6 });
-    Gr && (Re(u || v != null, `No routes matched location "${d.pathname}${d.search}${d.hash}" `), Re(v == null || v[v.length - 1].route.element !== void 0 || v[v.length - 1].route.Component !== void 0 || v[v.length - 1].route.lazy !== void 0, `Matched leaf route at location "${d.pathname}${d.search}${d.hash}" does not have an element or Component. This means it will render an <Outlet /> with a null value by default resulting in an "empty" page.`));
-    let y = d2(v && v.map((g) => Object.assign({}, g, { params: Object.assign({}, o, g.params), pathname: nr([s6, n.encodeLocation ? n.encodeLocation(g.pathname.replace(/%/g, "%25").replace(/\?/g, "%3F").replace(/#/g, "%23")).pathname : g.pathname]), pathnameBase: g.pathnameBase === "/" ? s6 : nr([s6, n.encodeLocation ? n.encodeLocation(g.pathnameBase.replace(/%/g, "%25").replace(/\?/g, "%3F").replace(/#/g, "%23")).pathname : g.pathnameBase]) })), a, r6);
+    let v6 = r6 && r6.state.matches.length ? r6.state.matches.map((g) => Object.assign(g, { route: r6.manifest[g.route.id] || g.route })) : Ji(e6, { pathname: p6 });
+    Gr && (Re(u || v6 != null, `No routes matched location "${d.pathname}${d.search}${d.hash}" `), Re(v6 == null || v6[v6.length - 1].route.element !== void 0 || v6[v6.length - 1].route.Component !== void 0 || v6[v6.length - 1].route.lazy !== void 0, `Matched leaf route at location "${d.pathname}${d.search}${d.hash}" does not have an element or Component. This means it will render an <Outlet /> with a null value by default resulting in an "empty" page.`));
+    let y = d2(v6 && v6.map((g) => Object.assign({}, g, { params: Object.assign({}, o, g.params), pathname: nr([s6, n.encodeLocation ? n.encodeLocation(g.pathname.replace(/%/g, "%25").replace(/\?/g, "%3F").replace(/#/g, "%23")).pathname : g.pathname]), pathnameBase: g.pathnameBase === "/" ? s6 : nr([s6, n.encodeLocation ? n.encodeLocation(g.pathnameBase.replace(/%/g, "%25").replace(/\?/g, "%3F").replace(/#/g, "%23")).pathname : g.pathnameBase]) })), a, r6);
     return t && y ? B.createElement(oa.Provider, { value: { location: { pathname: "/", search: "", hash: "", state: null, key: "default", mask: void 0, ...d }, navigationType: "POP" } }, y) : y;
   }
   function uR() {
@@ -7990,8 +7990,8 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
       for (let c = 0; c < a.length; c++) {
         let d = a[c];
         if ((d.route.HydrateFallback || d.route.hydrateFallbackElement) && (l = c), d.route.id) {
-          let { loaderData: f, errors: p6 } = n, v = d.route.loader && !f.hasOwnProperty(d.route.id) && (!p6 || p6[d.route.id] === void 0);
-          if (d.route.lazy || v) {
+          let { loaderData: f, errors: p6 } = n, v6 = d.route.loader && !f.hasOwnProperty(d.route.id) && (!p6 || p6[d.route.id] === void 0);
+          if (d.route.lazy || v6) {
             r6.isStatic && (o = true), l >= 0 ? a = a.slice(0, l + 1) : a = [a[0]];
             break;
           }
@@ -8002,11 +8002,11 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
       s6(c, { location: n.location, params: n.matches?.[0]?.params ?? {}, pattern: vn(n.matches), errorInfo: d });
     } : void 0;
     return a.reduceRight((c, d, f) => {
-      let p6, v = false, y = null, g = null;
-      n && (p6 = i && d.route.id ? i[d.route.id] : void 0, y = d.route.errorElement || cR, o && (l < 0 && f === 0 ? (m2("route-fallback", false, "No `HydrateFallback` element provided to render during initial hydration"), v = true, g = null) : l === f && (v = true, g = d.route.hydrateFallbackElement || null)));
+      let p6, v6 = false, y = null, g = null;
+      n && (p6 = i && d.route.id ? i[d.route.id] : void 0, y = d.route.errorElement || cR, o && (l < 0 && f === 0 ? (m2("route-fallback", false, "No `HydrateFallback` element provided to render during initial hydration"), v6 = true, g = null) : l === f && (v6 = true, g = d.route.hydrateFallbackElement || null)));
       let m = t.concat(a.slice(0, f + 1)), h = () => {
         let w4;
-        return p6 ? w4 = y : v ? w4 = g : d.route.Component ? w4 = B.createElement(d.route.Component, null) : d.route.element ? w4 = d.route.element : w4 = c, B.createElement(fR, { match: d, routeContext: { outlet: c, matches: m, isDataRoute: n != null }, children: w4 });
+        return p6 ? w4 = y : v6 ? w4 = g : d.route.Component ? w4 = B.createElement(d.route.Component, null) : d.route.element ? w4 = d.route.element : w4 = c, B.createElement(fR, { match: d, routeContext: { outlet: c, matches: m, isDataRoute: n != null }, children: w4 });
       };
       return n && (d.route.ErrorBoundary || d.route.errorElement || f === 0) ? B.createElement(c2, { location: n.location, revalidation: n.revalidation, component: y, error: p6, children: h(), routeContext: { outlet: null, matches: m, isDataRoute: true }, onError: u }) : h();
     }, null);
@@ -8145,7 +8145,7 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
   };
   function Tl({ router: e6, flushSync: t, onError: r6, useTransitions: n }) {
     n = Lp() || n;
-    let [i, o] = V.useState(e6.state), [l, s6] = wR(i), [u, c] = V.useState(), [d, f] = V.useState({ isTransitioning: false }), [p6, v] = V.useState(), [y, g] = V.useState(), [m, h] = V.useState(), w4 = V.useRef(/* @__PURE__ */ new Map()), b = V.useCallback((x, { deletedFetchers: S, newErrors: N, flushSync: A, viewTransitionOpts: P }) => {
+    let [i, o] = V.useState(e6.state), [l, s6] = wR(i), [u, c] = V.useState(), [d, f] = V.useState({ isTransitioning: false }), [p6, v6] = V.useState(), [y, g] = V.useState(), [m, h] = V.useState(), w4 = V.useRef(/* @__PURE__ */ new Map()), b = V.useCallback((x, { deletedFetchers: S, newErrors: N, flushSync: A, viewTransitionOpts: P }) => {
       N && r6 && Object.values(N).forEach((I) => r6(I, { location: x.location, params: x.matches[0]?.params ?? {}, pattern: vn(x.matches) })), x.fetchers.forEach((I, re) => {
         I.data !== void 0 && w4.current.set(re, I.data);
       }), S.forEach((I) => w4.current.delete(I)), Xi(A === false || t != null, 'You provided the `flushSync` option to a router update, but you are not using the `<RouterProvider>` from `react-router/dom` so `ReactDOM.flushSync()` is unavailable.  Please update your app to `import { RouterProvider } from "react-router/dom"` and ensure you have `react-dom` installed as a dependency to use the `flushSync` option.');
@@ -8165,7 +8165,7 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
         });
         I.finished.finally(() => {
           t(() => {
-            v(void 0), g(void 0), c(void 0), f({ isTransitioning: false });
+            v6(void 0), g(void 0), c(void 0), f({ isTransitioning: false });
           });
         }), t(() => g(I));
         return;
@@ -8173,7 +8173,7 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
       y ? (p6?.resolve(), y.skipTransition(), h({ state: x, currentLocation: P.currentLocation, nextLocation: P.nextLocation })) : (c(x), f({ isTransitioning: true, flushSync: false, currentLocation: P.currentLocation, nextLocation: P.nextLocation }));
     }, [e6.window, t, y, p6, n, s6, r6]);
     V.useLayoutEffect(() => e6.subscribe(b), [e6, b]), V.useEffect(() => {
-      d.isTransitioning && !d.flushSync && v(new xR());
+      d.isTransitioning && !d.flushSync && v6(new xR());
     }, [d]), V.useEffect(() => {
       if (p6 && u && e6.window) {
         let x = u, S = p6.promise, N = e6.window.document.startViewTransition(async () => {
@@ -8182,7 +8182,7 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
           }), await S;
         });
         N.finished.finally(() => {
-          v(void 0), g(void 0), c(void 0), f({ isTransitioning: false });
+          v6(void 0), g(void 0), c(void 0), f({ isTransitioning: false });
         }), g(N);
       }
     }, [u, p6, e6.window, n, s6]), V.useEffect(() => {
@@ -8229,10 +8229,10 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
     G(!kn(), "You cannot render a <Router> inside another <Router>. You should never have more than one in your app.");
     let l = e6.replace(/^\/*/, "/"), s6 = V.useMemo(() => ({ basename: l, navigator: a, static: i, useTransitions: o, future: {} }), [l, a, i, o]);
     typeof r6 == "string" && (r6 = Dt(r6));
-    let { pathname: u = "/", search: c = "", hash: d = "", state: f = null, key: p6 = "default", mask: v } = r6, y = V.useMemo(() => {
+    let { pathname: u = "/", search: c = "", hash: d = "", state: f = null, key: p6 = "default", mask: v6 } = r6, y = V.useMemo(() => {
       let g = Ze(u, l);
-      return g == null ? null : { location: { pathname: g, search: c, hash: d, state: f, key: p6, mask: v }, navigationType: n };
-    }, [l, u, c, d, f, p6, n, v]);
+      return g == null ? null : { location: { pathname: g, search: c, hash: d, state: f, key: p6, mask: v6 }, navigationType: n };
+    }, [l, u, c, d, f, p6, n, v6]);
     return Re(y != null, `<Router basename="${l}"> is not able to match the URL "${u}${c}${d}" because it does not start with the basename, so the <Router> won't render anything.`), y == null ? null : V.createElement(mt.Provider, { value: s6 }, V.createElement(oa.Provider, { children: t, value: y }));
   }
   function pc({ children: e6, location: t }) {
@@ -8470,7 +8470,7 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
     for (; e6.length > 0; ) {
       let u = tp();
       ++s6 % 6e3 === 0 && u - o >= TR && (await FR(), o = tp());
-      let [c, d] = e6.pop(), f = (v) => Object.keys(v).map((y) => `"_${l(y)}":${l(v[y])}`).join(","), p6 = null;
+      let [c, d] = e6.pop(), f = (v6) => Object.keys(v6).map((y) => `"_${l(y)}":${l(v6[y])}`).join(","), p6 = null;
       switch (typeof c) {
         case "boolean":
         case "number":
@@ -8481,8 +8481,8 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
           i[d] = `["${M2}","${c}"]`;
           break;
         case "symbol": {
-          let v = Symbol.keyFor(c);
-          v ? i[d] = `["${T2}",${JSON.stringify(v)}]` : p6 = new Error("Cannot encode symbol unless created with Symbol.for()");
+          let v6 = Symbol.keyFor(c);
+          v6 ? i[d] = `["${T2}",${JSON.stringify(v6)}]` : p6 = new Error("Cannot encode symbol unless created with Symbol.for()");
           break;
         }
         case "object": {
@@ -8490,8 +8490,8 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
             i[d] = `${Ju}`;
             break;
           }
-          let v = Array.isArray(c), y = false;
-          if (!v && n) for (let g of n) {
+          let v6 = Array.isArray(c), y = false;
+          if (!v6 && n) for (let g of n) {
             let m = g(c);
             if (Array.isArray(m)) {
               y = true;
@@ -8501,8 +8501,8 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
             }
           }
           if (!y) {
-            let g = v ? "[" : "{";
-            if (v) {
+            let g = v6 ? "[" : "{";
+            if (v6) {
               for (let m = 0; m < c.length; m++) g += (m ? "," : "") + (m in c ? l(c[m]) : L2);
               i[d] = `${g}]`;
             } else if (c instanceof Date) {
@@ -8513,8 +8513,8 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
           break;
         }
         default: {
-          let v = Array.isArray(c), y = false;
-          if (!v && n) for (let g of n) {
+          let v6 = Array.isArray(c), y = false;
+          if (!v6 && n) for (let g of n) {
             let m = g(c);
             if (Array.isArray(m)) {
               y = true;
@@ -8527,17 +8527,17 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
         }
       }
       if (p6) {
-        let v = false;
+        let v6 = false;
         if (a) for (let y of a) {
           let g = y(c);
           if (Array.isArray(g)) {
-            v = true;
+            v6 = true;
             let [m, ...h] = g;
             i[d] = `[${JSON.stringify(m)}`, h.length > 0 && (i[d] += `,${h.map((w4) => l(w4)).join(",")}`), i[d] += "]";
             break;
           }
         }
-        if (!v) throw p6;
+        if (!v6) throw p6;
       }
     }
   }
@@ -8609,12 +8609,12 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
             u(t[s6] = Symbol.for(f));
             continue;
           case cp:
-            let v = /* @__PURE__ */ new Set();
-            t[s6] = v;
+            let v6 = /* @__PURE__ */ new Set();
+            t[s6] = v6;
             for (let b = c.length - 1; b > 0; b--) o.push([c[b], (k) => {
-              v.add(k);
+              v6.add(k);
             }]);
-            u(v);
+            u(v6);
             continue;
           case up:
             let y = /* @__PURE__ */ new Map();
@@ -8688,8 +8688,8 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
         t[s6] = d;
         for (let f = 0; f < c.length; f++) {
           let p6 = c[f];
-          p6 !== L2 && o.push([p6, (v) => {
-            d[f] = v;
+          p6 !== L2 && o.push([p6, (v6) => {
+            d[f] = v6;
           }]);
         }
         u(d);
@@ -8700,10 +8700,10 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
         t[s6] = d;
         for (let f of Object.keys(c).reverse()) {
           let p6 = [];
-          o.push([c[f], (v) => {
-            p6[1] = v;
-          }]), o.push([Number(f.slice(1)), (v) => {
-            p6[0] = v;
+          o.push([c[f], (v6) => {
+            p6[1] = v6;
+          }]), o.push([Number(f.slice(1)), (v6) => {
+            p6[0] = v6;
           }]), l.push(() => {
             d[p6[0]] = p6[1];
           });
@@ -8781,8 +8781,8 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
 `)), s6 = o.stringified.length - 1);
       let f = /* @__PURE__ */ new WeakSet(), p6 = Promise.resolve();
       if (Object.keys(o.deferred).length) {
-        let v, y = new Promise((g, m) => {
-          if (v = g, i) {
+        let v6, y = new Promise((g, m) => {
+          if (v6 = g, i) {
             let h = () => m(i.reason || new Error("Signal was aborted."));
             i.aborted ? h() : i.addEventListener("abort", (w4) => {
               h();
@@ -8818,7 +8818,7 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
           }));
           await Promise.race(Object.values(o.deferred));
         }
-        v();
+        v6();
       }
       await Promise.all(Object.values(o.deferred)), await p6, c.close(), r6?.();
     } });
@@ -8870,8 +8870,8 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
       let { request: s6, matches: u, fetcherKey: c } = l, d = e6();
       if (s6.method !== "GET") return VR(l, r6, a, i);
       let f = u.some((p6) => {
-        let { hasLoader: v, hasClientLoader: y } = t(p6);
-        return p6.shouldCallHandler() && v && !y;
+        let { hasLoader: v6, hasClientLoader: y } = t(p6);
+        return p6.shouldCallHandler() && v6 && !y;
       });
       return !n && !f ? WR(l, t, r6, a, i) : c ? GR(l, r6, a, i) : YR(l, d, t, r6, n, a, i, o);
     };
@@ -9223,7 +9223,7 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
       function p6(h) {
         import(h);
       }
-      function v(h) {
+      function v6(h) {
         h.clientActionModule && p6(h.clientActionModule), h.clientLoaderModule && p6(h.clientLoaderModule);
       }
       async function y(h) {
@@ -9266,7 +9266,7 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
           return h ? await h : (h = (async () => {
             (s6.clientLoaderModule || s6.clientActionModule) && await new Promise((k) => setTimeout(k, 0));
             let b = iS(s6, t);
-            return v(s6), await b;
+            return v6(s6), await b;
           })(), await h);
         }
         g.lazy = { loader: s6.hasClientLoader ? async () => {
@@ -9276,7 +9276,7 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
           } });
         } : void 0, action: s6.hasClientAction ? async () => {
           let b = s6.clientActionModule ? import(s6.clientActionModule) : w4();
-          v(s6);
+          v6(s6);
           let { clientAction: k } = await b;
           return Ct(k, "No `clientAction` export found"), (L, D) => k({ ...L, async serverAction() {
             return Wu("action", s6), f(D);
@@ -9419,12 +9419,12 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
       if (u?.aborted) return;
       throw g;
     }
-    let p6 = new Set(Object.keys(r6.routes)), v = Object.values(f).reduce((g, m) => (m && !p6.has(m.id) && (g[m.id] = m), g), {});
-    Object.assign(r6.routes, v), e6.forEach((g) => sS(g, ec));
+    let p6 = new Set(Object.keys(r6.routes)), v6 = Object.values(f).reduce((g, m) => (m && !p6.has(m.id) && (g[m.id] = m), g), {});
+    Object.assign(r6.routes, v6), e6.forEach((g) => sS(g, ec));
     let y = /* @__PURE__ */ new Set();
-    Object.values(v).forEach((g) => {
-      g && (!g.parentId || !v[g.parentId]) && y.add(g.parentId);
-    }), y.forEach((g) => s6(g || null, Ga(v, n, null, a, i, g)));
+    Object.values(v6).forEach((g) => {
+      g && (!g.parentId || !v6[g.parentId]) && y.add(g.parentId);
+    }), y.forEach((g) => s6(g || null, Ga(v6, n, null, a, i, g)));
   }
   function sS(e6, t) {
     if (t.size >= oS) {
@@ -9478,10 +9478,10 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
     }, [n]);
     let p6 = () => {
       a(true);
-    }, v = () => {
+    }, v6 = () => {
       a(false), o(false);
     };
-    return r6 ? e6 !== "intent" ? [i, f, {}] : [i, f, { onFocus: gl(l, p6), onBlur: gl(s6, v), onMouseEnter: gl(u, p6), onMouseLeave: gl(c, v), onTouchStart: gl(d, p6) }] : [false, f, {}];
+    return r6 ? e6 !== "intent" ? [i, f, {}] : [i, f, { onFocus: gl(l, p6), onBlur: gl(s6, v6), onMouseEnter: gl(u, p6), onMouseLeave: gl(c, v6), onTouchStart: gl(d, p6) }] : [false, f, {}];
   }
   function gl(e6, t) {
     return (r6) => {
@@ -9535,16 +9535,16 @@ Please change the parent <Route path="${g}"> to <Route path="${g === "/" ? "*" :
       }), y.size === 0) return [];
       let m = bc(e6, l, a.v8_trailingSlashAwareDataRequests, "data");
       return g && y.size > 0 && m.searchParams.set("_routes", t.filter((h) => y.has(h.route.id)).map((h) => h.route.id).join(",")), [m.pathname + m.search];
-    }, [l, a.v8_trailingSlashAwareDataRequests, s6, n, i, c, t, e6, o]), p6 = K.useMemo(() => qp(d, i), [d, i]), v = dS(d);
-    return K.createElement(K.Fragment, null, f.map((y) => K.createElement("link", { key: y, rel: "prefetch", as: "fetch", href: y, ...r6 })), p6.map((y) => K.createElement("link", { key: y, rel: "modulepreload", href: y, ...r6 })), v.map(({ key: y, link: g }) => K.createElement("link", { key: y, nonce: r6.nonce, ...g, crossOrigin: g.crossOrigin ?? r6.crossOrigin })));
+    }, [l, a.v8_trailingSlashAwareDataRequests, s6, n, i, c, t, e6, o]), p6 = K.useMemo(() => qp(d, i), [d, i]), v6 = dS(d);
+    return K.createElement(K.Fragment, null, f.map((y) => K.createElement("link", { key: y, rel: "prefetch", as: "fetch", href: y, ...r6 })), p6.map((y) => K.createElement("link", { key: y, rel: "modulepreload", href: y, ...r6 })), v6.map(({ key: y, link: g }) => K.createElement("link", { key: y, nonce: r6.nonce, ...g, crossOrigin: g.crossOrigin ?? r6.crossOrigin })));
   }
   function J2() {
     let { isSpaMode: e6, routeModules: t } = Qr(), { errors: r6, matches: n, loaderData: a } = Dc(), i = Ke(), o = Zp(n, r6, e6), l = null;
     r6 && (l = r6[o[o.length - 1].route.id]);
     let s6 = [], u = null, c = [];
     for (let d = 0; d < o.length; d++) {
-      let f = o[d], p6 = f.route.id, v = a[p6], y = f.params, g = t[p6], m = [], h = { id: p6, data: v, loaderData: v, meta: [], params: f.params, pathname: f.pathname, handle: f.route.handle, error: l };
-      if (c[d] = h, g?.meta ? m = typeof g.meta == "function" ? g.meta({ data: v, loaderData: v, params: y, location: i, matches: c, error: l }) : Array.isArray(g.meta) ? [...g.meta] : g.meta : u && (m = [...u]), m = m || [], !Array.isArray(m)) throw new Error("The route at " + f.route.path + ` returns an invalid value. All route meta functions must return an array of meta objects.
+      let f = o[d], p6 = f.route.id, v6 = a[p6], y = f.params, g = t[p6], m = [], h = { id: p6, data: v6, loaderData: v6, meta: [], params: f.params, pathname: f.pathname, handle: f.route.handle, error: l };
+      if (c[d] = h, g?.meta ? m = typeof g.meta == "function" ? g.meta({ data: v6, loaderData: v6, params: y, location: i, matches: c, error: l }) : Array.isArray(g.meta) ? [...g.meta] : g.meta : u && (m = [...u]), m = m || [], !Array.isArray(m)) throw new Error("The route at " + f.route.path + ` returns an invalid value. All route meta functions must return an array of meta objects.
 
 To reference the meta function API, see https://reactrouter.com/start/framework/route-module#meta`);
       h.meta = m, c[d] = h, s6 = [...m], u = s6;
@@ -9576,14 +9576,14 @@ To reference the meta function API, see https://reactrouter.com/start/framework/
   function Jp(e6) {
     let { manifest: t, serverHandoffString: r6, isSpaMode: n, renderMeta: a, routeDiscovery: i, ssr: o, nonce: l } = Qr(), { router: s6, static: u, staticContext: c } = Cc(), { matches: d } = Dc(), f = Lp(), p6 = Xp(i, o);
     e6.nonce == null && l && (e6 = { ...e6, nonce: l }), a && (a.didRenderScripts = true);
-    let v = Zp(d, null, n);
+    let v6 = Zp(d, null, n);
     K.useEffect(() => {
       e4();
     }, []);
     let y = K.useMemo(() => {
       if (f) return null;
       let w4 = c ? `window.__reactRouterContext = ${r6};window.__reactRouterContext.stream = new ReadableStream({start(controller){window.__reactRouterContext.streamController = controller;}}).pipeThrough(new TextEncoderStream());` : " ", b = u ? `${t.hmr?.runtime ? `import ${JSON.stringify(t.hmr.runtime)};` : ""}${p6 ? "" : `import ${JSON.stringify(t.url)}`};
-${v.map((k, L) => {
+${v6.map((k, L) => {
         let D = `route${L}`, x = t.routes[k.route.id];
         Ct(x, `Route ${k.route.id} not found in manifest`);
         let { clientActionModule: S, clientLoaderModule: N, clientMiddlewareModule: A, hydrateFallbackModule: P, module: _ } = x, I = [...S ? [{ module: S, varName: `${D}_clientAction` }] : [], ...N ? [{ module: N, varName: `${D}_clientLoader` }] : [], ...A ? [{ module: A, varName: `${D}_clientMiddleware` }] : [], ...P ? [{ module: P, varName: `${D}_HydrateFallback` }] : [], { module: _, varName: `${D}_main` }];
@@ -9595,11 +9595,11 @@ ${v.map((k, L) => {
       }).join(`
 `)}
   ${p6 ? `window.__reactRouterManifest = ${JSON.stringify(lS(t, s6), null, 2)};` : ""}
-  window.__reactRouterRouteModules = {${v.map((k, L) => `${JSON.stringify(k.route.id)}:route${L}`).join(",")}};
+  window.__reactRouterRouteModules = {${v6.map((k, L) => `${JSON.stringify(k.route.id)}:route${L}`).join(",")}};
 
 import(${JSON.stringify(t.entry.module)});` : " ";
       return K.createElement(K.Fragment, null, K.createElement("script", { ...e6, suppressHydrationWarning: true, dangerouslySetInnerHTML: { __html: w4 }, type: void 0 }), K.createElement("script", { ...e6, suppressHydrationWarning: true, dangerouslySetInnerHTML: { __html: b }, type: "module", async: true }));
-    }, []), g = tc || f ? [] : [...new Set(t.entry.imports.concat(qp(v, t, { includeHydrateFallback: true })))], m = typeof t.sri == "object" ? t.sri : {};
+    }, []), g = tc || f ? [] : [...new Set(t.entry.imports.concat(qp(v6, t, { includeHydrateFallback: true })))], m = typeof t.sri == "object" ? t.sri : {};
     return Xi(!f, "The <Scripts /> element is a no-op when using RSC and can be safely removed."), tc || f ? null : K.createElement(K.Fragment, null, typeof t.sri == "object" ? K.createElement("script", { ...e6, "rr-importmap": "", type: "importmap", suppressHydrationWarning: true, dangerouslySetInnerHTML: { __html: JSON.stringify({ integrity: m }) } }) : null, p6 ? null : K.createElement("link", { rel: "modulepreload", href: t.url, crossOrigin: e6.crossOrigin, integrity: m[t.url], nonce: e6.nonce, suppressHydrationWarning: true }), K.createElement("link", { rel: "modulepreload", href: t.entry.module, crossOrigin: e6.crossOrigin, integrity: m[t.entry.module], nonce: e6.nonce, suppressHydrationWarning: true }), g.map((h) => K.createElement("link", { key: h, rel: "modulepreload", href: h, crossOrigin: e6.crossOrigin, integrity: m[h], nonce: e6.nonce, suppressHydrationWarning: true })), y);
   }
   function mS(...e6) {
@@ -9702,7 +9702,7 @@ import(${JSON.stringify(t.entry.module)});` : " ";
     return U.useLayoutEffect(() => r6.listen(o), [r6, o]), U.createElement(Sn, { basename: e6, children: t, location: a.location, navigationType: a.action, navigator: r6, useTransitions: n });
   }
   e0.displayName = "unstable_HistoryRouter";
-  var ao = U.forwardRef(function({ onClick: t, discover: r6 = "render", prefetch: n = "none", relative: a, reloadDocument: i, replace: o, mask: l, state: s6, target: u, to: c, preventScrollReset: d, viewTransition: f, defaultShouldRevalidate: p6, ...v }, y) {
+  var ao = U.forwardRef(function({ onClick: t, discover: r6 = "render", prefetch: n = "none", relative: a, reloadDocument: i, replace: o, mask: l, state: s6, target: u, to: c, preventScrollReset: d, viewTransition: f, defaultShouldRevalidate: p6, ...v6 }, y) {
     let { basename: g, navigator: m, useTransitions: h } = U.useContext(mt), w4 = typeof c == "string" && Rl.test(c), b = Lw(c, g);
     c = b.to;
     let k = Pp(c, { relative: a }), L = Ke(), D = null;
@@ -9710,16 +9710,16 @@ import(${JSON.stringify(t.entry.module)});` : " ";
       let re = Cl(l, [], L.mask ? L.mask.pathname : "/", true);
       g !== "/" && (re.pathname = re.pathname === "/" ? g : nr([g, re.pathname])), D = m.createHref(re);
     }
-    let [x, S, N] = cS(n, v), A = n0(c, { replace: o, mask: l, state: s6, target: u, preventScrollReset: d, relative: a, viewTransition: f, defaultShouldRevalidate: p6, useTransitions: h });
+    let [x, S, N] = cS(n, v6), A = n0(c, { replace: o, mask: l, state: s6, target: u, preventScrollReset: d, relative: a, viewTransition: f, defaultShouldRevalidate: p6, useTransitions: h });
     function P(re) {
       t && t(re), re.defaultPrevented || A(re);
     }
-    let _ = !(b.isExternal || i), I = U.createElement("a", { ...v, ...N, href: (_ ? D : void 0) || b.absoluteURL || k, onClick: _ ? P : t, ref: mS(y, S), target: u, "data-discover": !w4 && r6 === "render" ? "true" : void 0 });
+    let _ = !(b.isExternal || i), I = U.createElement("a", { ...v6, ...N, href: (_ ? D : void 0) || b.absoluteURL || k, onClick: _ ? P : t, ref: mS(y, S), target: u, "data-discover": !w4 && r6 === "render" ? "true" : void 0 });
     return x && !w4 ? U.createElement(U.Fragment, null, I, U.createElement(Nc, { page: k })) : I;
   });
   ao.displayName = "Link";
   var $l = U.forwardRef(function({ "aria-current": t = "page", caseSensitive: r6 = false, className: n = "", end: a = false, style: i, to: o, viewTransition: l, children: s6, ...u }, c) {
-    let d = Va(o, { relative: u.relative }), f = Ke(), p6 = U.useContext(Kr), { navigator: v, basename: y } = U.useContext(mt), g = p6 != null && o0(d) && l === true, m = v.encodeLocation ? v.encodeLocation(d).pathname : d.pathname, h = f.pathname, w4 = p6 && p6.navigation && p6.navigation.location ? p6.navigation.location.pathname : null;
+    let d = Va(o, { relative: u.relative }), f = Ke(), p6 = U.useContext(Kr), { navigator: v6, basename: y } = U.useContext(mt), g = p6 != null && o0(d) && l === true, m = v6.encodeLocation ? v6.encodeLocation(d).pathname : d.pathname, h = f.pathname, w4 = p6 && p6.navigation && p6.navigation.location ? p6.navigation.location.pathname : null;
     r6 || (h = h.toLowerCase(), w4 = w4 ? w4.toLowerCase() : null, m = m.toLowerCase()), w4 && y && (w4 = Ze(w4, y) || w4);
     let b = m !== "/" && m.endsWith("/") ? m.length - 1 : m.length, k = h === m || !a && h.startsWith(m) && h.charAt(b) === "/", L = w4 != null && (w4 === m || !a && w4.startsWith(m) && w4.charAt(m.length) === "/"), D = { isActive: k, isPending: L, isTransitioning: g }, x = k ? t : void 0, S;
     typeof n == "function" ? S = n(D) : S = [n, k ? "active" : null, L ? "pending" : null, g ? "transitioning" : null].filter(Boolean).join(" ");
@@ -9727,9 +9727,9 @@ import(${JSON.stringify(t.entry.module)});` : " ";
     return U.createElement(ao, { ...u, "aria-current": x, className: S, ref: c, style: N, to: o, viewTransition: l }, typeof s6 == "function" ? s6(D) : s6);
   });
   $l.displayName = "NavLink";
-  var Lc = U.forwardRef(({ discover: e6 = "render", fetcherKey: t, navigate: r6, reloadDocument: n, replace: a, state: i, method: o = qu, action: l, onSubmit: s6, relative: u, preventScrollReset: c, viewTransition: d, defaultShouldRevalidate: f, ...p6 }, v) => {
+  var Lc = U.forwardRef(({ discover: e6 = "render", fetcherKey: t, navigate: r6, reloadDocument: n, replace: a, state: i, method: o = qu, action: l, onSubmit: s6, relative: u, preventScrollReset: c, viewTransition: d, defaultShouldRevalidate: f, ...p6 }, v6) => {
     let { useTransitions: y } = U.useContext(mt), g = Pc(), m = a0(l, { relative: u }), h = o.toLowerCase() === "get" ? "get" : "post", w4 = typeof l == "string" && Rl.test(l);
-    return U.createElement("form", { ref: v, method: h, action: m, onSubmit: n ? s6 : (k) => {
+    return U.createElement("form", { ref: v6, method: h, action: m, onSubmit: n ? s6 : (k) => {
       if (s6 && s6(k), k.defaultPrevented) return;
       k.preventDefault();
       let L = k.nativeEvent.submitter, D = L?.getAttribute("formmethod") || o, x = () => g(L || k.currentTarget, { fetcherKey: t, method: D, navigate: r6, replace: a, state: i, relative: u, preventScrollReset: c, viewTransition: d, defaultShouldRevalidate: f });
@@ -9777,7 +9777,7 @@ import(${JSON.stringify(t.entry.module)});` : " ";
     return U.useCallback((p6) => {
       if (NR(p6, t)) {
         p6.preventDefault();
-        let v = r6 !== void 0 ? r6 : He(d) === He(f), y = () => c(e6, { replace: v, mask: n, state: a, preventScrollReset: i, relative: o, viewTransition: l, defaultShouldRevalidate: s6 });
+        let v6 = r6 !== void 0 ? r6 : He(d) === He(f), y = () => c(e6, { replace: v6, mask: n, state: a, preventScrollReset: i, relative: o, viewTransition: l, defaultShouldRevalidate: s6 });
         u ? U.startTransition(() => y()) : y();
       }
     }, [d, c, f, r6, n, a, t, e6, i, o, l, s6, u]);
@@ -9826,9 +9826,9 @@ import(${JSON.stringify(t.entry.module)});` : " ";
     U.useEffect(() => (c(l), () => u(l)), [u, c, l]);
     let p6 = U.useCallback(async (k, L) => {
       G(i, "No routeId available for fetcher.load()"), await f(l, i, k, L);
-    }, [l, i, f]), v = Pc(), y = U.useCallback(async (k, L) => {
-      await v(k, { ...L, navigate: false, fetcherKey: l });
-    }, [l, v]), g = U.useCallback((k) => d(l, k), [d, l]), m = U.useMemo(() => {
+    }, [l, i, f]), v6 = Pc(), y = U.useCallback(async (k, L) => {
+      await v6(k, { ...L, navigate: false, fetcherKey: l });
+    }, [l, v6]), g = U.useCallback((k) => d(l, k), [d, l]), m = U.useMemo(() => {
       let k = U.forwardRef((L, D) => U.createElement(Lc, { ...L, navigate: false, fetcherKey: l, ref: D }));
       return k.displayName = "fetcher.Form", k;
     }, [l]), h = r6.fetchers.get(l) || Dl, w4 = n.get(l);
@@ -10233,16 +10233,16 @@ import(${JSON.stringify(t.entry.module)});` : " ";
         if (l != null) {
           let u = l && decodeURI(l);
           jl(u, "Missing prerendered data for route");
-          let c = new TextEncoder().encode(u), d = new ReadableStream({ start(v) {
-            v.enqueue(c), v.close();
+          let c = new TextEncoder().encode(u), d = new ReadableStream({ start(v6) {
+            v6.enqueue(c), v6.close();
           } }), p6 = (await qa(d, global)).value;
           if (p6 && Ar in p6) {
-            let v = p6[Ar], y = { status: v.status };
-            throw v.reload ? lc(v.redirect, y) : v.replace ? sc(v.redirect, y) : Ha(v.redirect, y);
+            let v6 = p6[Ar], y = { status: v6.status };
+            throw v6.reload ? lc(v6.redirect, y) : v6.replace ? sc(v6.redirect, y) : Ha(v6.redirect, y);
           } else {
             jl(p6 && a.id in p6, "Unable to decode prerendered data");
-            let v = p6[a.id];
-            return jl("data" in v, "Unable to process prerendered data"), v.data;
+            let v6 = p6[a.id];
+            return jl("data" in v6, "Unable to process prerendered data"), v6.data;
           }
         }
         return await D4(a.module.loader, o, t);
@@ -10270,13 +10270,13 @@ import(${JSON.stringify(t.entry.module)});` : " ";
     }
     let o = new Headers(r6);
     return a.reduce((l, s6, u) => {
-      let { id: c } = s6.route, d = e6.loaderHeaders[c] || new Headers(), f = e6.actionHeaders[c] || new Headers(), p6 = i != null && u === a.length - 1, v = p6 && i !== d && i !== f, y = t(s6);
+      let { id: c } = s6.route, d = e6.loaderHeaders[c] || new Headers(), f = e6.actionHeaders[c] || new Headers(), p6 = i != null && u === a.length - 1, v6 = p6 && i !== d && i !== f, y = t(s6);
       if (y == null) {
         let m = new Headers(l);
-        return v && Ka(i, m), Ka(f, m), Ka(d, m), m;
+        return v6 && Ka(i, m), Ka(f, m), Ka(d, m), m;
       }
       let g = new Headers(typeof y == "function" ? y({ loaderHeaders: d, parentHeaders: l, actionHeaders: f, errorHeaders: p6 ? i : void 0 }) : y);
-      return v && Ka(i, g), Ka(f, g), Ka(d, g), Ka(l, g), g;
+      return v6 && Ka(i, g), Ka(f, g), Ka(d, g), Ka(l, g), g;
     }, new Headers(o));
   }
   function Ka(e6, t) {
@@ -10370,14 +10370,14 @@ import(${JSON.stringify(t.entry.module)});` : " ";
   async function XS(e6, t, r6, n, a, i, o) {
     let l = new URL(n.url).searchParams.get("_routes"), s6 = l ? new Set(l.split(",")) : null;
     try {
-      let f = e6.future.v8_passThroughRequests ? n : new Request(a, { headers: n.headers, signal: n.signal }), p6 = await r6.query(f, { requestContext: i, filterMatchesToLoad: (v) => !s6 || s6.has(v.route.id), skipLoaderErrorBubbling: true, generateMiddlewareResponse: e6.future.v8_middleware ? async (v) => {
+      let f = e6.future.v8_passThroughRequests ? n : new Request(a, { headers: n.headers, signal: n.signal }), p6 = await r6.query(f, { requestContext: i, filterMatchesToLoad: (v6) => !s6 || s6.has(v6.route.id), skipLoaderErrorBubbling: true, generateMiddlewareResponse: e6.future.v8_middleware ? async (v6) => {
         try {
-          let y = await v(f);
+          let y = await v6(f);
           return u(y);
         } catch (y) {
           return c(y);
         }
-      } : void 0, normalizePath: (v) => Hl(v, e6.basename, e6.future) });
+      } : void 0, normalizePath: (v6) => Hl(v6, e6.basename, e6.future) });
       return u(p6);
     } catch (f) {
       return c(f);
@@ -10394,10 +10394,10 @@ import(${JSON.stringify(t.entry.module)});` : " ";
       f.errors && (Object.values(f.errors).forEach((g) => {
         (!Be(g) || g.error) && o(g);
       }), f.errors = Tc(f.errors, t));
-      let v = {}, y = new Set(f.matches.filter((g) => s6 ? s6.has(g.route.id) : g.route.loader != null).map((g) => g.route.id));
-      if (f.errors) for (let [g, m] of Object.entries(f.errors)) v[g] = { error: m };
-      for (let [g, m] of Object.entries(f.loaderData)) !(g in v) && y.has(g) && (v[g] = { data: m });
-      return Ul(n, e6, t, { result: v, headers: p6, status: f.statusCode });
+      let v6 = {}, y = new Set(f.matches.filter((g) => s6 ? s6.has(g.route.id) : g.route.loader != null).map((g) => g.route.id));
+      if (f.errors) for (let [g, m] of Object.entries(f.errors)) v6[g] = { error: m };
+      for (let [g, m] of Object.entries(f.loaderData)) !(g in v6) && y.has(g) && (v6[g] = { data: m });
+      return Ul(n, e6, t, { result: v6, headers: p6, status: f.statusCode });
     }
   }
   function Ul(e6, t, r6, { result: n, headers: a, status: i }) {
@@ -10450,7 +10450,7 @@ import(${JSON.stringify(t.entry.module)});` : " ";
         }
         c = s6 || new yr();
       } else c = s6 || {};
-      let f = new URL(l.url), p6 = Hl(l, e6.basename, e6.future).pathname, v = V4(l, "X-React-Router-SPA-Mode") === "yes";
+      let f = new URL(l.url), p6 = Hl(l, e6.basename, e6.future).pathname, v6 = V4(l, "X-React-Router-SPA-Mode") === "yes";
       if (!e6.ssr) {
         let h = decodeURI(p6);
         if (e6.basename && e6.basename !== "/") {
@@ -10458,10 +10458,10 @@ import(${JSON.stringify(t.entry.module)});` : " ";
           if (w4 == null) return i(new lt(404, "Not Found", `Refusing to prerender the \`${h}\` path because it does not start with the basename \`${e6.basename}\``), { context: c, params: u, request: l }), new Response("Not Found", { status: 404, statusText: "Not Found" });
           h = w4;
         }
-        if (e6.prerender.length === 0) v = true;
+        if (e6.prerender.length === 0) v6 = true;
         else if (!e6.prerender.includes(h.replace(/\/$/, "")) && !e6.prerender.includes(h.replace(/[^/]$/, "/"))) {
           if (f.pathname.endsWith(".data")) return i(new lt(404, "Not Found", `Refusing to SSR the path \`${h}\` because \`ssr:false\` is set and the path is not included in the \`prerender\` config, so in production the path will be a 404.`), { context: c, params: u, request: l }), new Response("Not Found", { status: 404, statusText: "Not Found" });
-          v = true;
+          v6 = true;
         }
       }
       let y = Qp(e6.routeDiscovery.manifestPath, e6.basename);
@@ -10474,10 +10474,10 @@ import(${JSON.stringify(t.entry.module)});` : " ";
       g && g.length > 0 && Object.assign(u, g[0].params);
       let m;
       if (f.pathname.endsWith(".data")) m = await JS(n, e6, a, l, p6, c, d), Gi(m) && (m = L4(m, l, e6, n)), e6.entry.module.handleDataRequest && (m = await e6.entry.module.handleDataRequest(m, { context: c, params: g ? g[0].params : {}, request: l }), Gi(m) && (m = L4(m, l, e6, n)));
-      else if (!v && g && g[g.length - 1].route.module.default == null && g[g.length - 1].route.module.ErrorBoundary == null) m = await tC(n, e6, a, g.slice(-1)[0].route.id, l, c, d);
+      else if (!v6 && g && g[g.length - 1].route.module.default == null && g[g.length - 1].route.module.ErrorBoundary == null) m = await tC(n, e6, a, g.slice(-1)[0].route.id, l, c, d);
       else {
         let { pathname: h } = f, w4;
-        e6.unstable_getCriticalCss ? w4 = await e6.unstable_getCriticalCss({ pathname: h }) : t === "development" && h0()?.getCriticalCss && (w4 = await h0()?.getCriticalCss?.(h)), m = await eC(n, e6, a, l, c, d, v, w4);
+        e6.unstable_getCriticalCss ? w4 = await e6.unstable_getCriticalCss({ pathname: h }) : t === "development" && h0()?.getCriticalCss && (w4 = await h0()?.getCriticalCss?.(h)), m = await eC(n, e6, a, l, c, d, v6, w4);
       }
       return l.method === "HEAD" ? new Response(null, { headers: m.headers, status: m.status, statusText: m.statusText }) : m;
     };
@@ -10543,9 +10543,9 @@ import(${JSON.stringify(t.entry.module)});` : " ";
       u.errors && (Object.values(u.errors).forEach((g) => {
         (!Be(g) || g.error) && i(g);
       }), u.errors = Tc(u.errors, e6));
-      let f = { loaderData: u.loaderData, actionData: u.actionData, errors: u.errors }, p6 = { basename: t.basename, future: t.future, routeDiscovery: t.routeDiscovery, ssr: t.ssr, isSpaMode: c }, v = { manifest: t.assets, branches: r6._internalRouteBranches, routeModules: US(t.routes), staticHandlerContext: u, criticalCss: l, serverHandoffString: N4({ ...p6, criticalCss: l }), serverHandoffStream: g0(f, n.signal, t.entry.module.streamTimeout, e6), renderMeta: {}, future: t.future, ssr: t.ssr, routeDiscovery: t.routeDiscovery, isSpaMode: c, serializeError: (g) => j4(g, e6) }, y = t.entry.module.default;
+      let f = { loaderData: u.loaderData, actionData: u.actionData, errors: u.errors }, p6 = { basename: t.basename, future: t.future, routeDiscovery: t.routeDiscovery, ssr: t.ssr, isSpaMode: c }, v6 = { manifest: t.assets, branches: r6._internalRouteBranches, routeModules: US(t.routes), staticHandlerContext: u, criticalCss: l, serverHandoffString: N4({ ...p6, criticalCss: l }), serverHandoffStream: g0(f, n.signal, t.entry.module.streamTimeout, e6), renderMeta: {}, future: t.future, ssr: t.ssr, routeDiscovery: t.routeDiscovery, isSpaMode: c, serializeError: (g) => j4(g, e6) }, y = t.entry.module.default;
       try {
-        return await y(n, u.statusCode, d, v, a);
+        return await y(n, u.statusCode, d, v6, a);
       } catch (g) {
         i(g);
         let m = g;
@@ -10556,9 +10556,9 @@ import(${JSON.stringify(t.entry.module)});` : " ";
         }
         u = Sp(r6.dataRoutes, u, m), u.errors && (u.errors = Tc(u.errors, e6));
         let h = { loaderData: u.loaderData, actionData: u.actionData, errors: u.errors };
-        v = { ...v, staticHandlerContext: u, serverHandoffString: N4(p6), serverHandoffStream: g0(h, n.signal, t.entry.module.streamTimeout, e6), renderMeta: {} };
+        v6 = { ...v6, staticHandlerContext: u, serverHandoffString: N4(p6), serverHandoffStream: g0(h, n.signal, t.entry.module.streamTimeout, e6), renderMeta: {} };
         try {
-          return await y(n, u.statusCode, d, v, a);
+          return await y(n, u.statusCode, d, v6, a);
         } catch (w4) {
           return i(w4), Fc(w4, e6);
         }
@@ -10806,12 +10806,12 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
       d.push(h), w4.enqueue(h), f.forEach((b) => b.enqueue(h));
     }, flush() {
       f.forEach((h) => h.close()), f = [];
-    } }))), v = null, y = () => {
+    } }))), v6 = null, y = () => {
       let h = Promise.resolve(r6(p6()));
       return Object.defineProperties(h, { _deepestRenderedBoundaryId: { get() {
-        return v;
+        return v6;
       }, set(w4) {
-        v = w4;
+        v6 = w4;
       } }, formState: { get() {
         return h.then((w4) => w4.type === "render" ? w4.formState : void 0);
       } } });
@@ -10856,11 +10856,11 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
       }
       try {
         let w4 = m ?? h, [b, k] = Be(w4) ? [w4.status, w4.statusText] : [500, ""], L, D = new Headers(), x = await n(() => {
-          let _ = Promise.resolve(r6(p6())).then((I) => Object.assign(I, { status: b, errors: v ? { [v]: w4 } : {} }));
+          let _ = Promise.resolve(r6(p6())).then((I) => Object.assign(I, { status: b, errors: v6 ? { [v6]: w4 } : {} }));
           return Object.defineProperties(_, { _deepestRenderedBoundaryId: { get() {
-            return v;
+            return v6;
           }, set(I) {
-            v = I;
+            v6 = I;
           } }, formState: { get() {
             return _.then((I) => I.type === "render" ? I.formState : void 0);
           } } });
@@ -11101,8 +11101,8 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
         }
         m === "[" ? u++ : m === "]" && u--;
       }
-      let f = s6.length === 0 ? l : l.substring(c), p6 = f.startsWith("!"), v = p6 ? f.substring(1) : f, y = d && d > c ? d - c : void 0;
-      return { modifiers: s6, hasImportantModifier: p6, baseClassName: v, maybePostfixModifierPosition: y };
+      let f = s6.length === 0 ? l : l.substring(c), p6 = f.startsWith("!"), v6 = p6 ? f.substring(1) : f, y = d && d > c ? d - c : void 0;
+      return { modifiers: s6, hasImportantModifier: p6, baseClassName: v6, maybePostfixModifierPosition: y };
     };
     return r6 ? (l) => r6({ className: l, parseClassName: o }) : o;
   };
@@ -11118,9 +11118,9 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
   var CC = (e6, t) => {
     let { parseClassName: r6, getClassGroupId: n, getConflictingClassGroupIds: a } = t, i = [], o = e6.trim().split(SC), l = "";
     for (let s6 = o.length - 1; s6 >= 0; s6 -= 1) {
-      let u = o[s6], { modifiers: c, hasImportantModifier: d, baseClassName: f, maybePostfixModifierPosition: p6 } = r6(u), v = !!p6, y = n(v ? f.substring(0, p6) : f);
+      let u = o[s6], { modifiers: c, hasImportantModifier: d, baseClassName: f, maybePostfixModifierPosition: p6 } = r6(u), v6 = !!p6, y = n(v6 ? f.substring(0, p6) : f);
       if (!y) {
-        if (!v) {
+        if (!v6) {
           l = u + (l.length > 0 ? " " + l : l);
           continue;
         }
@@ -11128,12 +11128,12 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
           l = u + (l.length > 0 ? " " + l : l);
           continue;
         }
-        v = false;
+        v6 = false;
       }
       let g = EC(c).join(":"), m = d ? g + "!" : g, h = m + y;
       if (i.includes(h)) continue;
       i.push(h);
-      let w4 = a(y, v);
+      let w4 = a(y, v6);
       for (let b = 0; b < w4.length; ++b) {
         let k = w4[b];
         i.push(m + k);
@@ -11205,8 +11205,8 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
   var BC = (e6) => AC.test(e6);
   var VC = (e6) => TC.test(e6);
   var px = () => {
-    let e6 = Pe("colors"), t = Pe("spacing"), r6 = Pe("blur"), n = Pe("brightness"), a = Pe("borderColor"), i = Pe("borderRadius"), o = Pe("borderSpacing"), l = Pe("borderWidth"), s6 = Pe("contrast"), u = Pe("grayscale"), c = Pe("hueRotate"), d = Pe("invert"), f = Pe("gap"), p6 = Pe("gradientColorStops"), v = Pe("gradientColorStopPositions"), y = Pe("inset"), g = Pe("margin"), m = Pe("opacity"), h = Pe("padding"), w4 = Pe("saturate"), b = Pe("scale"), k = Pe("sepia"), L = Pe("skew"), D = Pe("space"), x = Pe("translate"), S = () => ["auto", "contain", "none"], N = () => ["auto", "hidden", "clip", "visible", "scroll"], A = () => ["auto", ue, t], P = () => [ue, t], _ = () => ["", Cn, ua], I = () => ["auto", so, ue], re = () => ["bottom", "center", "left", "left-bottom", "left-top", "right", "right-bottom", "right-top", "top"], Q = () => ["solid", "dashed", "dotted", "double", "none"], oe = () => ["normal", "multiply", "screen", "overlay", "darken", "lighten", "color-dodge", "color-burn", "hard-light", "soft-light", "difference", "exclusion", "hue", "saturation", "color", "luminosity"], _e = () => ["start", "end", "center", "between", "around", "evenly", "stretch"], le = () => ["", "0", ue], Ye = () => ["auto", "avoid", "all", "avoid-page", "page", "left", "right", "column"], Ae = () => [so, ue];
-    return { cacheSize: 500, separator: ":", theme: { colors: [Wl], spacing: [Cn, ua], blur: ["none", "", ca, ue], brightness: Ae(), borderColor: [e6], borderRadius: ["none", "", "full", ca, ue], borderSpacing: P(), borderWidth: _(), contrast: Ae(), grayscale: le(), hueRotate: Ae(), invert: le(), gap: P(), gradientColorStops: [e6], gradientColorStopPositions: [FC, ua], inset: A(), margin: A(), opacity: Ae(), padding: P(), saturate: Ae(), scale: Ae(), sepia: le(), skew: Ae(), space: P(), translate: P() }, classGroups: { aspect: [{ aspect: ["auto", "square", "video", ue] }], container: ["container"], columns: [{ columns: [ca] }], "break-after": [{ "break-after": Ye() }], "break-before": [{ "break-before": Ye() }], "break-inside": [{ "break-inside": ["auto", "avoid", "avoid-page", "avoid-column"] }], "box-decoration": [{ "box-decoration": ["slice", "clone"] }], box: [{ box: ["border", "content"] }], display: ["block", "inline-block", "inline", "flex", "inline-flex", "table", "inline-table", "table-caption", "table-cell", "table-column", "table-column-group", "table-footer-group", "table-header-group", "table-row-group", "table-row", "flow-root", "grid", "inline-grid", "contents", "list-item", "hidden"], float: [{ float: ["right", "left", "none", "start", "end"] }], clear: [{ clear: ["left", "right", "both", "none", "start", "end"] }], isolation: ["isolate", "isolation-auto"], "object-fit": [{ object: ["contain", "cover", "fill", "none", "scale-down"] }], "object-position": [{ object: [...re(), ue] }], overflow: [{ overflow: N() }], "overflow-x": [{ "overflow-x": N() }], "overflow-y": [{ "overflow-y": N() }], overscroll: [{ overscroll: S() }], "overscroll-x": [{ "overscroll-x": S() }], "overscroll-y": [{ "overscroll-y": S() }], position: ["static", "fixed", "absolute", "relative", "sticky"], inset: [{ inset: [y] }], "inset-x": [{ "inset-x": [y] }], "inset-y": [{ "inset-y": [y] }], start: [{ start: [y] }], end: [{ end: [y] }], top: [{ top: [y] }], right: [{ right: [y] }], bottom: [{ bottom: [y] }], left: [{ left: [y] }], visibility: ["visible", "invisible", "collapse"], z: [{ z: ["auto", Vl, ue] }], basis: [{ basis: A() }], "flex-direction": [{ flex: ["row", "row-reverse", "col", "col-reverse"] }], "flex-wrap": [{ flex: ["wrap", "wrap-reverse", "nowrap"] }], flex: [{ flex: ["1", "auto", "initial", "none", ue] }], grow: [{ grow: le() }], shrink: [{ shrink: le() }], order: [{ order: ["first", "last", "none", Vl, ue] }], "grid-cols": [{ "grid-cols": [Wl] }], "col-start-end": [{ col: ["auto", { span: ["full", Vl, ue] }, ue] }], "col-start": [{ "col-start": I() }], "col-end": [{ "col-end": I() }], "grid-rows": [{ "grid-rows": [Wl] }], "row-start-end": [{ row: ["auto", { span: [Vl, ue] }, ue] }], "row-start": [{ "row-start": I() }], "row-end": [{ "row-end": I() }], "grid-flow": [{ "grid-flow": ["row", "col", "dense", "row-dense", "col-dense"] }], "auto-cols": [{ "auto-cols": ["auto", "min", "max", "fr", ue] }], "auto-rows": [{ "auto-rows": ["auto", "min", "max", "fr", ue] }], gap: [{ gap: [f] }], "gap-x": [{ "gap-x": [f] }], "gap-y": [{ "gap-y": [f] }], "justify-content": [{ justify: ["normal", ..._e()] }], "justify-items": [{ "justify-items": ["start", "end", "center", "stretch"] }], "justify-self": [{ "justify-self": ["auto", "start", "end", "center", "stretch"] }], "align-content": [{ content: ["normal", ..._e(), "baseline"] }], "align-items": [{ items: ["start", "end", "center", "baseline", "stretch"] }], "align-self": [{ self: ["auto", "start", "end", "center", "stretch", "baseline"] }], "place-content": [{ "place-content": [..._e(), "baseline"] }], "place-items": [{ "place-items": ["start", "end", "center", "baseline", "stretch"] }], "place-self": [{ "place-self": ["auto", "start", "end", "center", "stretch"] }], p: [{ p: [h] }], px: [{ px: [h] }], py: [{ py: [h] }], ps: [{ ps: [h] }], pe: [{ pe: [h] }], pt: [{ pt: [h] }], pr: [{ pr: [h] }], pb: [{ pb: [h] }], pl: [{ pl: [h] }], m: [{ m: [g] }], mx: [{ mx: [g] }], my: [{ my: [g] }], ms: [{ ms: [g] }], me: [{ me: [g] }], mt: [{ mt: [g] }], mr: [{ mr: [g] }], mb: [{ mb: [g] }], ml: [{ ml: [g] }], "space-x": [{ "space-x": [D] }], "space-x-reverse": ["space-x-reverse"], "space-y": [{ "space-y": [D] }], "space-y-reverse": ["space-y-reverse"], w: [{ w: ["auto", "min", "max", "fit", "svw", "lvw", "dvw", ue, t] }], "min-w": [{ "min-w": [ue, t, "min", "max", "fit"] }], "max-w": [{ "max-w": [ue, t, "none", "full", "min", "max", "fit", "prose", { screen: [ca] }, ca] }], h: [{ h: [ue, t, "auto", "min", "max", "fit", "svh", "lvh", "dvh"] }], "min-h": [{ "min-h": [ue, t, "min", "max", "fit", "svh", "lvh", "dvh"] }], "max-h": [{ "max-h": [ue, t, "min", "max", "fit", "svh", "lvh", "dvh"] }], size: [{ size: [ue, t, "auto", "min", "max", "fit"] }], "font-size": [{ text: ["base", ca, ua] }], "font-smoothing": ["antialiased", "subpixel-antialiased"], "font-style": ["italic", "not-italic"], "font-weight": [{ font: ["thin", "extralight", "light", "normal", "medium", "semibold", "bold", "extrabold", "black", R0] }], "font-family": [{ font: [Wl] }], "fvn-normal": ["normal-nums"], "fvn-ordinal": ["ordinal"], "fvn-slashed-zero": ["slashed-zero"], "fvn-figure": ["lining-nums", "oldstyle-nums"], "fvn-spacing": ["proportional-nums", "tabular-nums"], "fvn-fraction": ["diagonal-fractions", "stacked-fractions"], tracking: [{ tracking: ["tighter", "tight", "normal", "wide", "wider", "widest", ue] }], "line-clamp": [{ "line-clamp": ["none", so, R0] }], leading: [{ leading: ["none", "tight", "snug", "normal", "relaxed", "loose", Cn, ue] }], "list-image": [{ "list-image": ["none", ue] }], "list-style-type": [{ list: ["none", "disc", "decimal", ue] }], "list-style-position": [{ list: ["inside", "outside"] }], "placeholder-color": [{ placeholder: [e6] }], "placeholder-opacity": [{ "placeholder-opacity": [m] }], "text-alignment": [{ text: ["left", "center", "right", "justify", "start", "end"] }], "text-color": [{ text: [e6] }], "text-opacity": [{ "text-opacity": [m] }], "text-decoration": ["underline", "overline", "line-through", "no-underline"], "text-decoration-style": [{ decoration: [...Q(), "wavy"] }], "text-decoration-thickness": [{ decoration: ["auto", "from-font", Cn, ua] }], "underline-offset": [{ "underline-offset": ["auto", Cn, ue] }], "text-decoration-color": [{ decoration: [e6] }], "text-transform": ["uppercase", "lowercase", "capitalize", "normal-case"], "text-overflow": ["truncate", "text-ellipsis", "text-clip"], "text-wrap": [{ text: ["wrap", "nowrap", "balance", "pretty"] }], indent: [{ indent: P() }], "vertical-align": [{ align: ["baseline", "top", "middle", "bottom", "text-top", "text-bottom", "sub", "super", ue] }], whitespace: [{ whitespace: ["normal", "nowrap", "pre", "pre-line", "pre-wrap", "break-spaces"] }], break: [{ break: ["normal", "words", "all", "keep"] }], hyphens: [{ hyphens: ["none", "manual", "auto"] }], content: [{ content: ["none", ue] }], "bg-attachment": [{ bg: ["fixed", "local", "scroll"] }], "bg-clip": [{ "bg-clip": ["border", "padding", "content", "text"] }], "bg-opacity": [{ "bg-opacity": [m] }], "bg-origin": [{ "bg-origin": ["border", "padding", "content"] }], "bg-position": [{ bg: [...re(), OC] }], "bg-repeat": [{ bg: ["no-repeat", { repeat: ["", "x", "y", "round", "space"] }] }], "bg-size": [{ bg: ["auto", "cover", "contain", zC] }], "bg-image": [{ bg: ["none", { "gradient-to": ["t", "tr", "r", "br", "b", "bl", "l", "tl"] }, jC] }], "bg-color": [{ bg: [e6] }], "gradient-from-pos": [{ from: [v] }], "gradient-via-pos": [{ via: [v] }], "gradient-to-pos": [{ to: [v] }], "gradient-from": [{ from: [p6] }], "gradient-via": [{ via: [p6] }], "gradient-to": [{ to: [p6] }], rounded: [{ rounded: [i] }], "rounded-s": [{ "rounded-s": [i] }], "rounded-e": [{ "rounded-e": [i] }], "rounded-t": [{ "rounded-t": [i] }], "rounded-r": [{ "rounded-r": [i] }], "rounded-b": [{ "rounded-b": [i] }], "rounded-l": [{ "rounded-l": [i] }], "rounded-ss": [{ "rounded-ss": [i] }], "rounded-se": [{ "rounded-se": [i] }], "rounded-ee": [{ "rounded-ee": [i] }], "rounded-es": [{ "rounded-es": [i] }], "rounded-tl": [{ "rounded-tl": [i] }], "rounded-tr": [{ "rounded-tr": [i] }], "rounded-br": [{ "rounded-br": [i] }], "rounded-bl": [{ "rounded-bl": [i] }], "border-w": [{ border: [l] }], "border-w-x": [{ "border-x": [l] }], "border-w-y": [{ "border-y": [l] }], "border-w-s": [{ "border-s": [l] }], "border-w-e": [{ "border-e": [l] }], "border-w-t": [{ "border-t": [l] }], "border-w-r": [{ "border-r": [l] }], "border-w-b": [{ "border-b": [l] }], "border-w-l": [{ "border-l": [l] }], "border-opacity": [{ "border-opacity": [m] }], "border-style": [{ border: [...Q(), "hidden"] }], "divide-x": [{ "divide-x": [l] }], "divide-x-reverse": ["divide-x-reverse"], "divide-y": [{ "divide-y": [l] }], "divide-y-reverse": ["divide-y-reverse"], "divide-opacity": [{ "divide-opacity": [m] }], "divide-style": [{ divide: Q() }], "border-color": [{ border: [a] }], "border-color-x": [{ "border-x": [a] }], "border-color-y": [{ "border-y": [a] }], "border-color-s": [{ "border-s": [a] }], "border-color-e": [{ "border-e": [a] }], "border-color-t": [{ "border-t": [a] }], "border-color-r": [{ "border-r": [a] }], "border-color-b": [{ "border-b": [a] }], "border-color-l": [{ "border-l": [a] }], "divide-color": [{ divide: [a] }], "outline-style": [{ outline: ["", ...Q()] }], "outline-offset": [{ "outline-offset": [Cn, ue] }], "outline-w": [{ outline: [Cn, ua] }], "outline-color": [{ outline: [e6] }], "ring-w": [{ ring: _() }], "ring-w-inset": ["ring-inset"], "ring-color": [{ ring: [e6] }], "ring-opacity": [{ "ring-opacity": [m] }], "ring-offset-w": [{ "ring-offset": [Cn, ua] }], "ring-offset-color": [{ "ring-offset": [e6] }], shadow: [{ shadow: ["", "inner", "none", ca, UC] }], "shadow-color": [{ shadow: [Wl] }], opacity: [{ opacity: [m] }], "mix-blend": [{ "mix-blend": [...oe(), "plus-lighter", "plus-darker"] }], "bg-blend": [{ "bg-blend": oe() }], filter: [{ filter: ["", "none"] }], blur: [{ blur: [r6] }], brightness: [{ brightness: [n] }], contrast: [{ contrast: [s6] }], "drop-shadow": [{ "drop-shadow": ["", "none", ca, ue] }], grayscale: [{ grayscale: [u] }], "hue-rotate": [{ "hue-rotate": [c] }], invert: [{ invert: [d] }], saturate: [{ saturate: [w4] }], sepia: [{ sepia: [k] }], "backdrop-filter": [{ "backdrop-filter": ["", "none"] }], "backdrop-blur": [{ "backdrop-blur": [r6] }], "backdrop-brightness": [{ "backdrop-brightness": [n] }], "backdrop-contrast": [{ "backdrop-contrast": [s6] }], "backdrop-grayscale": [{ "backdrop-grayscale": [u] }], "backdrop-hue-rotate": [{ "backdrop-hue-rotate": [c] }], "backdrop-invert": [{ "backdrop-invert": [d] }], "backdrop-opacity": [{ "backdrop-opacity": [m] }], "backdrop-saturate": [{ "backdrop-saturate": [w4] }], "backdrop-sepia": [{ "backdrop-sepia": [k] }], "border-collapse": [{ border: ["collapse", "separate"] }], "border-spacing": [{ "border-spacing": [o] }], "border-spacing-x": [{ "border-spacing-x": [o] }], "border-spacing-y": [{ "border-spacing-y": [o] }], "table-layout": [{ table: ["auto", "fixed"] }], caption: [{ caption: ["top", "bottom"] }], transition: [{ transition: ["none", "all", "", "colors", "opacity", "shadow", "transform", ue] }], duration: [{ duration: Ae() }], ease: [{ ease: ["linear", "in", "out", "in-out", ue] }], delay: [{ delay: Ae() }], animate: [{ animate: ["none", "spin", "ping", "pulse", "bounce", ue] }], transform: [{ transform: ["", "gpu", "none"] }], scale: [{ scale: [b] }], "scale-x": [{ "scale-x": [b] }], "scale-y": [{ "scale-y": [b] }], rotate: [{ rotate: [Vl, ue] }], "translate-x": [{ "translate-x": [x] }], "translate-y": [{ "translate-y": [x] }], "skew-x": [{ "skew-x": [L] }], "skew-y": [{ "skew-y": [L] }], "transform-origin": [{ origin: ["center", "top", "top-right", "right", "bottom-right", "bottom", "bottom-left", "left", "top-left", ue] }], accent: [{ accent: ["auto", e6] }], appearance: [{ appearance: ["none", "auto"] }], cursor: [{ cursor: ["auto", "default", "pointer", "wait", "text", "move", "help", "not-allowed", "none", "context-menu", "progress", "cell", "crosshair", "vertical-text", "alias", "copy", "no-drop", "grab", "grabbing", "all-scroll", "col-resize", "row-resize", "n-resize", "e-resize", "s-resize", "w-resize", "ne-resize", "nw-resize", "se-resize", "sw-resize", "ew-resize", "ns-resize", "nesw-resize", "nwse-resize", "zoom-in", "zoom-out", ue] }], "caret-color": [{ caret: [e6] }], "pointer-events": [{ "pointer-events": ["none", "auto"] }], resize: [{ resize: ["none", "y", "x", ""] }], "scroll-behavior": [{ scroll: ["auto", "smooth"] }], "scroll-m": [{ "scroll-m": P() }], "scroll-mx": [{ "scroll-mx": P() }], "scroll-my": [{ "scroll-my": P() }], "scroll-ms": [{ "scroll-ms": P() }], "scroll-me": [{ "scroll-me": P() }], "scroll-mt": [{ "scroll-mt": P() }], "scroll-mr": [{ "scroll-mr": P() }], "scroll-mb": [{ "scroll-mb": P() }], "scroll-ml": [{ "scroll-ml": P() }], "scroll-p": [{ "scroll-p": P() }], "scroll-px": [{ "scroll-px": P() }], "scroll-py": [{ "scroll-py": P() }], "scroll-ps": [{ "scroll-ps": P() }], "scroll-pe": [{ "scroll-pe": P() }], "scroll-pt": [{ "scroll-pt": P() }], "scroll-pr": [{ "scroll-pr": P() }], "scroll-pb": [{ "scroll-pb": P() }], "scroll-pl": [{ "scroll-pl": P() }], "snap-align": [{ snap: ["start", "end", "center", "align-none"] }], "snap-stop": [{ snap: ["normal", "always"] }], "snap-type": [{ snap: ["none", "x", "y", "both"] }], "snap-strictness": [{ snap: ["mandatory", "proximity"] }], touch: [{ touch: ["auto", "none", "manipulation"] }], "touch-x": [{ "touch-pan": ["x", "left", "right"] }], "touch-y": [{ "touch-pan": ["y", "up", "down"] }], "touch-pz": ["touch-pinch-zoom"], select: [{ select: ["none", "text", "all", "auto"] }], "will-change": [{ "will-change": ["auto", "scroll", "contents", "transform", ue] }], fill: [{ fill: [e6, "none"] }], "stroke-w": [{ stroke: [Cn, ua, R0] }], stroke: [{ stroke: [e6, "none"] }], sr: ["sr-only", "not-sr-only"], "forced-color-adjust": [{ "forced-color-adjust": ["auto", "none"] }] }, conflictingClassGroups: { overflow: ["overflow-x", "overflow-y"], overscroll: ["overscroll-x", "overscroll-y"], inset: ["inset-x", "inset-y", "start", "end", "top", "right", "bottom", "left"], "inset-x": ["right", "left"], "inset-y": ["top", "bottom"], flex: ["basis", "grow", "shrink"], gap: ["gap-x", "gap-y"], p: ["px", "py", "ps", "pe", "pt", "pr", "pb", "pl"], px: ["pr", "pl"], py: ["pt", "pb"], m: ["mx", "my", "ms", "me", "mt", "mr", "mb", "ml"], mx: ["mr", "ml"], my: ["mt", "mb"], size: ["w", "h"], "font-size": ["leading"], "fvn-normal": ["fvn-ordinal", "fvn-slashed-zero", "fvn-figure", "fvn-spacing", "fvn-fraction"], "fvn-ordinal": ["fvn-normal"], "fvn-slashed-zero": ["fvn-normal"], "fvn-figure": ["fvn-normal"], "fvn-spacing": ["fvn-normal"], "fvn-fraction": ["fvn-normal"], "line-clamp": ["display", "overflow"], rounded: ["rounded-s", "rounded-e", "rounded-t", "rounded-r", "rounded-b", "rounded-l", "rounded-ss", "rounded-se", "rounded-ee", "rounded-es", "rounded-tl", "rounded-tr", "rounded-br", "rounded-bl"], "rounded-s": ["rounded-ss", "rounded-es"], "rounded-e": ["rounded-se", "rounded-ee"], "rounded-t": ["rounded-tl", "rounded-tr"], "rounded-r": ["rounded-tr", "rounded-br"], "rounded-b": ["rounded-br", "rounded-bl"], "rounded-l": ["rounded-tl", "rounded-bl"], "border-spacing": ["border-spacing-x", "border-spacing-y"], "border-w": ["border-w-s", "border-w-e", "border-w-t", "border-w-r", "border-w-b", "border-w-l"], "border-w-x": ["border-w-r", "border-w-l"], "border-w-y": ["border-w-t", "border-w-b"], "border-color": ["border-color-s", "border-color-e", "border-color-t", "border-color-r", "border-color-b", "border-color-l"], "border-color-x": ["border-color-r", "border-color-l"], "border-color-y": ["border-color-t", "border-color-b"], "scroll-m": ["scroll-mx", "scroll-my", "scroll-ms", "scroll-me", "scroll-mt", "scroll-mr", "scroll-mb", "scroll-ml"], "scroll-mx": ["scroll-mr", "scroll-ml"], "scroll-my": ["scroll-mt", "scroll-mb"], "scroll-p": ["scroll-px", "scroll-py", "scroll-ps", "scroll-pe", "scroll-pt", "scroll-pr", "scroll-pb", "scroll-pl"], "scroll-px": ["scroll-pr", "scroll-pl"], "scroll-py": ["scroll-pt", "scroll-pb"], touch: ["touch-x", "touch-y", "touch-pz"], "touch-x": ["touch"], "touch-y": ["touch"], "touch-pz": ["touch"] }, conflictingClassGroupModifiers: { "font-size": ["leading"] } };
+    let e6 = Pe("colors"), t = Pe("spacing"), r6 = Pe("blur"), n = Pe("brightness"), a = Pe("borderColor"), i = Pe("borderRadius"), o = Pe("borderSpacing"), l = Pe("borderWidth"), s6 = Pe("contrast"), u = Pe("grayscale"), c = Pe("hueRotate"), d = Pe("invert"), f = Pe("gap"), p6 = Pe("gradientColorStops"), v6 = Pe("gradientColorStopPositions"), y = Pe("inset"), g = Pe("margin"), m = Pe("opacity"), h = Pe("padding"), w4 = Pe("saturate"), b = Pe("scale"), k = Pe("sepia"), L = Pe("skew"), D = Pe("space"), x = Pe("translate"), S = () => ["auto", "contain", "none"], N = () => ["auto", "hidden", "clip", "visible", "scroll"], A = () => ["auto", ue, t], P = () => [ue, t], _ = () => ["", Cn, ua], I = () => ["auto", so, ue], re = () => ["bottom", "center", "left", "left-bottom", "left-top", "right", "right-bottom", "right-top", "top"], Q = () => ["solid", "dashed", "dotted", "double", "none"], oe = () => ["normal", "multiply", "screen", "overlay", "darken", "lighten", "color-dodge", "color-burn", "hard-light", "soft-light", "difference", "exclusion", "hue", "saturation", "color", "luminosity"], _e = () => ["start", "end", "center", "between", "around", "evenly", "stretch"], le = () => ["", "0", ue], Ye = () => ["auto", "avoid", "all", "avoid-page", "page", "left", "right", "column"], Ae = () => [so, ue];
+    return { cacheSize: 500, separator: ":", theme: { colors: [Wl], spacing: [Cn, ua], blur: ["none", "", ca, ue], brightness: Ae(), borderColor: [e6], borderRadius: ["none", "", "full", ca, ue], borderSpacing: P(), borderWidth: _(), contrast: Ae(), grayscale: le(), hueRotate: Ae(), invert: le(), gap: P(), gradientColorStops: [e6], gradientColorStopPositions: [FC, ua], inset: A(), margin: A(), opacity: Ae(), padding: P(), saturate: Ae(), scale: Ae(), sepia: le(), skew: Ae(), space: P(), translate: P() }, classGroups: { aspect: [{ aspect: ["auto", "square", "video", ue] }], container: ["container"], columns: [{ columns: [ca] }], "break-after": [{ "break-after": Ye() }], "break-before": [{ "break-before": Ye() }], "break-inside": [{ "break-inside": ["auto", "avoid", "avoid-page", "avoid-column"] }], "box-decoration": [{ "box-decoration": ["slice", "clone"] }], box: [{ box: ["border", "content"] }], display: ["block", "inline-block", "inline", "flex", "inline-flex", "table", "inline-table", "table-caption", "table-cell", "table-column", "table-column-group", "table-footer-group", "table-header-group", "table-row-group", "table-row", "flow-root", "grid", "inline-grid", "contents", "list-item", "hidden"], float: [{ float: ["right", "left", "none", "start", "end"] }], clear: [{ clear: ["left", "right", "both", "none", "start", "end"] }], isolation: ["isolate", "isolation-auto"], "object-fit": [{ object: ["contain", "cover", "fill", "none", "scale-down"] }], "object-position": [{ object: [...re(), ue] }], overflow: [{ overflow: N() }], "overflow-x": [{ "overflow-x": N() }], "overflow-y": [{ "overflow-y": N() }], overscroll: [{ overscroll: S() }], "overscroll-x": [{ "overscroll-x": S() }], "overscroll-y": [{ "overscroll-y": S() }], position: ["static", "fixed", "absolute", "relative", "sticky"], inset: [{ inset: [y] }], "inset-x": [{ "inset-x": [y] }], "inset-y": [{ "inset-y": [y] }], start: [{ start: [y] }], end: [{ end: [y] }], top: [{ top: [y] }], right: [{ right: [y] }], bottom: [{ bottom: [y] }], left: [{ left: [y] }], visibility: ["visible", "invisible", "collapse"], z: [{ z: ["auto", Vl, ue] }], basis: [{ basis: A() }], "flex-direction": [{ flex: ["row", "row-reverse", "col", "col-reverse"] }], "flex-wrap": [{ flex: ["wrap", "wrap-reverse", "nowrap"] }], flex: [{ flex: ["1", "auto", "initial", "none", ue] }], grow: [{ grow: le() }], shrink: [{ shrink: le() }], order: [{ order: ["first", "last", "none", Vl, ue] }], "grid-cols": [{ "grid-cols": [Wl] }], "col-start-end": [{ col: ["auto", { span: ["full", Vl, ue] }, ue] }], "col-start": [{ "col-start": I() }], "col-end": [{ "col-end": I() }], "grid-rows": [{ "grid-rows": [Wl] }], "row-start-end": [{ row: ["auto", { span: [Vl, ue] }, ue] }], "row-start": [{ "row-start": I() }], "row-end": [{ "row-end": I() }], "grid-flow": [{ "grid-flow": ["row", "col", "dense", "row-dense", "col-dense"] }], "auto-cols": [{ "auto-cols": ["auto", "min", "max", "fr", ue] }], "auto-rows": [{ "auto-rows": ["auto", "min", "max", "fr", ue] }], gap: [{ gap: [f] }], "gap-x": [{ "gap-x": [f] }], "gap-y": [{ "gap-y": [f] }], "justify-content": [{ justify: ["normal", ..._e()] }], "justify-items": [{ "justify-items": ["start", "end", "center", "stretch"] }], "justify-self": [{ "justify-self": ["auto", "start", "end", "center", "stretch"] }], "align-content": [{ content: ["normal", ..._e(), "baseline"] }], "align-items": [{ items: ["start", "end", "center", "baseline", "stretch"] }], "align-self": [{ self: ["auto", "start", "end", "center", "stretch", "baseline"] }], "place-content": [{ "place-content": [..._e(), "baseline"] }], "place-items": [{ "place-items": ["start", "end", "center", "baseline", "stretch"] }], "place-self": [{ "place-self": ["auto", "start", "end", "center", "stretch"] }], p: [{ p: [h] }], px: [{ px: [h] }], py: [{ py: [h] }], ps: [{ ps: [h] }], pe: [{ pe: [h] }], pt: [{ pt: [h] }], pr: [{ pr: [h] }], pb: [{ pb: [h] }], pl: [{ pl: [h] }], m: [{ m: [g] }], mx: [{ mx: [g] }], my: [{ my: [g] }], ms: [{ ms: [g] }], me: [{ me: [g] }], mt: [{ mt: [g] }], mr: [{ mr: [g] }], mb: [{ mb: [g] }], ml: [{ ml: [g] }], "space-x": [{ "space-x": [D] }], "space-x-reverse": ["space-x-reverse"], "space-y": [{ "space-y": [D] }], "space-y-reverse": ["space-y-reverse"], w: [{ w: ["auto", "min", "max", "fit", "svw", "lvw", "dvw", ue, t] }], "min-w": [{ "min-w": [ue, t, "min", "max", "fit"] }], "max-w": [{ "max-w": [ue, t, "none", "full", "min", "max", "fit", "prose", { screen: [ca] }, ca] }], h: [{ h: [ue, t, "auto", "min", "max", "fit", "svh", "lvh", "dvh"] }], "min-h": [{ "min-h": [ue, t, "min", "max", "fit", "svh", "lvh", "dvh"] }], "max-h": [{ "max-h": [ue, t, "min", "max", "fit", "svh", "lvh", "dvh"] }], size: [{ size: [ue, t, "auto", "min", "max", "fit"] }], "font-size": [{ text: ["base", ca, ua] }], "font-smoothing": ["antialiased", "subpixel-antialiased"], "font-style": ["italic", "not-italic"], "font-weight": [{ font: ["thin", "extralight", "light", "normal", "medium", "semibold", "bold", "extrabold", "black", R0] }], "font-family": [{ font: [Wl] }], "fvn-normal": ["normal-nums"], "fvn-ordinal": ["ordinal"], "fvn-slashed-zero": ["slashed-zero"], "fvn-figure": ["lining-nums", "oldstyle-nums"], "fvn-spacing": ["proportional-nums", "tabular-nums"], "fvn-fraction": ["diagonal-fractions", "stacked-fractions"], tracking: [{ tracking: ["tighter", "tight", "normal", "wide", "wider", "widest", ue] }], "line-clamp": [{ "line-clamp": ["none", so, R0] }], leading: [{ leading: ["none", "tight", "snug", "normal", "relaxed", "loose", Cn, ue] }], "list-image": [{ "list-image": ["none", ue] }], "list-style-type": [{ list: ["none", "disc", "decimal", ue] }], "list-style-position": [{ list: ["inside", "outside"] }], "placeholder-color": [{ placeholder: [e6] }], "placeholder-opacity": [{ "placeholder-opacity": [m] }], "text-alignment": [{ text: ["left", "center", "right", "justify", "start", "end"] }], "text-color": [{ text: [e6] }], "text-opacity": [{ "text-opacity": [m] }], "text-decoration": ["underline", "overline", "line-through", "no-underline"], "text-decoration-style": [{ decoration: [...Q(), "wavy"] }], "text-decoration-thickness": [{ decoration: ["auto", "from-font", Cn, ua] }], "underline-offset": [{ "underline-offset": ["auto", Cn, ue] }], "text-decoration-color": [{ decoration: [e6] }], "text-transform": ["uppercase", "lowercase", "capitalize", "normal-case"], "text-overflow": ["truncate", "text-ellipsis", "text-clip"], "text-wrap": [{ text: ["wrap", "nowrap", "balance", "pretty"] }], indent: [{ indent: P() }], "vertical-align": [{ align: ["baseline", "top", "middle", "bottom", "text-top", "text-bottom", "sub", "super", ue] }], whitespace: [{ whitespace: ["normal", "nowrap", "pre", "pre-line", "pre-wrap", "break-spaces"] }], break: [{ break: ["normal", "words", "all", "keep"] }], hyphens: [{ hyphens: ["none", "manual", "auto"] }], content: [{ content: ["none", ue] }], "bg-attachment": [{ bg: ["fixed", "local", "scroll"] }], "bg-clip": [{ "bg-clip": ["border", "padding", "content", "text"] }], "bg-opacity": [{ "bg-opacity": [m] }], "bg-origin": [{ "bg-origin": ["border", "padding", "content"] }], "bg-position": [{ bg: [...re(), OC] }], "bg-repeat": [{ bg: ["no-repeat", { repeat: ["", "x", "y", "round", "space"] }] }], "bg-size": [{ bg: ["auto", "cover", "contain", zC] }], "bg-image": [{ bg: ["none", { "gradient-to": ["t", "tr", "r", "br", "b", "bl", "l", "tl"] }, jC] }], "bg-color": [{ bg: [e6] }], "gradient-from-pos": [{ from: [v6] }], "gradient-via-pos": [{ via: [v6] }], "gradient-to-pos": [{ to: [v6] }], "gradient-from": [{ from: [p6] }], "gradient-via": [{ via: [p6] }], "gradient-to": [{ to: [p6] }], rounded: [{ rounded: [i] }], "rounded-s": [{ "rounded-s": [i] }], "rounded-e": [{ "rounded-e": [i] }], "rounded-t": [{ "rounded-t": [i] }], "rounded-r": [{ "rounded-r": [i] }], "rounded-b": [{ "rounded-b": [i] }], "rounded-l": [{ "rounded-l": [i] }], "rounded-ss": [{ "rounded-ss": [i] }], "rounded-se": [{ "rounded-se": [i] }], "rounded-ee": [{ "rounded-ee": [i] }], "rounded-es": [{ "rounded-es": [i] }], "rounded-tl": [{ "rounded-tl": [i] }], "rounded-tr": [{ "rounded-tr": [i] }], "rounded-br": [{ "rounded-br": [i] }], "rounded-bl": [{ "rounded-bl": [i] }], "border-w": [{ border: [l] }], "border-w-x": [{ "border-x": [l] }], "border-w-y": [{ "border-y": [l] }], "border-w-s": [{ "border-s": [l] }], "border-w-e": [{ "border-e": [l] }], "border-w-t": [{ "border-t": [l] }], "border-w-r": [{ "border-r": [l] }], "border-w-b": [{ "border-b": [l] }], "border-w-l": [{ "border-l": [l] }], "border-opacity": [{ "border-opacity": [m] }], "border-style": [{ border: [...Q(), "hidden"] }], "divide-x": [{ "divide-x": [l] }], "divide-x-reverse": ["divide-x-reverse"], "divide-y": [{ "divide-y": [l] }], "divide-y-reverse": ["divide-y-reverse"], "divide-opacity": [{ "divide-opacity": [m] }], "divide-style": [{ divide: Q() }], "border-color": [{ border: [a] }], "border-color-x": [{ "border-x": [a] }], "border-color-y": [{ "border-y": [a] }], "border-color-s": [{ "border-s": [a] }], "border-color-e": [{ "border-e": [a] }], "border-color-t": [{ "border-t": [a] }], "border-color-r": [{ "border-r": [a] }], "border-color-b": [{ "border-b": [a] }], "border-color-l": [{ "border-l": [a] }], "divide-color": [{ divide: [a] }], "outline-style": [{ outline: ["", ...Q()] }], "outline-offset": [{ "outline-offset": [Cn, ue] }], "outline-w": [{ outline: [Cn, ua] }], "outline-color": [{ outline: [e6] }], "ring-w": [{ ring: _() }], "ring-w-inset": ["ring-inset"], "ring-color": [{ ring: [e6] }], "ring-opacity": [{ "ring-opacity": [m] }], "ring-offset-w": [{ "ring-offset": [Cn, ua] }], "ring-offset-color": [{ "ring-offset": [e6] }], shadow: [{ shadow: ["", "inner", "none", ca, UC] }], "shadow-color": [{ shadow: [Wl] }], opacity: [{ opacity: [m] }], "mix-blend": [{ "mix-blend": [...oe(), "plus-lighter", "plus-darker"] }], "bg-blend": [{ "bg-blend": oe() }], filter: [{ filter: ["", "none"] }], blur: [{ blur: [r6] }], brightness: [{ brightness: [n] }], contrast: [{ contrast: [s6] }], "drop-shadow": [{ "drop-shadow": ["", "none", ca, ue] }], grayscale: [{ grayscale: [u] }], "hue-rotate": [{ "hue-rotate": [c] }], invert: [{ invert: [d] }], saturate: [{ saturate: [w4] }], sepia: [{ sepia: [k] }], "backdrop-filter": [{ "backdrop-filter": ["", "none"] }], "backdrop-blur": [{ "backdrop-blur": [r6] }], "backdrop-brightness": [{ "backdrop-brightness": [n] }], "backdrop-contrast": [{ "backdrop-contrast": [s6] }], "backdrop-grayscale": [{ "backdrop-grayscale": [u] }], "backdrop-hue-rotate": [{ "backdrop-hue-rotate": [c] }], "backdrop-invert": [{ "backdrop-invert": [d] }], "backdrop-opacity": [{ "backdrop-opacity": [m] }], "backdrop-saturate": [{ "backdrop-saturate": [w4] }], "backdrop-sepia": [{ "backdrop-sepia": [k] }], "border-collapse": [{ border: ["collapse", "separate"] }], "border-spacing": [{ "border-spacing": [o] }], "border-spacing-x": [{ "border-spacing-x": [o] }], "border-spacing-y": [{ "border-spacing-y": [o] }], "table-layout": [{ table: ["auto", "fixed"] }], caption: [{ caption: ["top", "bottom"] }], transition: [{ transition: ["none", "all", "", "colors", "opacity", "shadow", "transform", ue] }], duration: [{ duration: Ae() }], ease: [{ ease: ["linear", "in", "out", "in-out", ue] }], delay: [{ delay: Ae() }], animate: [{ animate: ["none", "spin", "ping", "pulse", "bounce", ue] }], transform: [{ transform: ["", "gpu", "none"] }], scale: [{ scale: [b] }], "scale-x": [{ "scale-x": [b] }], "scale-y": [{ "scale-y": [b] }], rotate: [{ rotate: [Vl, ue] }], "translate-x": [{ "translate-x": [x] }], "translate-y": [{ "translate-y": [x] }], "skew-x": [{ "skew-x": [L] }], "skew-y": [{ "skew-y": [L] }], "transform-origin": [{ origin: ["center", "top", "top-right", "right", "bottom-right", "bottom", "bottom-left", "left", "top-left", ue] }], accent: [{ accent: ["auto", e6] }], appearance: [{ appearance: ["none", "auto"] }], cursor: [{ cursor: ["auto", "default", "pointer", "wait", "text", "move", "help", "not-allowed", "none", "context-menu", "progress", "cell", "crosshair", "vertical-text", "alias", "copy", "no-drop", "grab", "grabbing", "all-scroll", "col-resize", "row-resize", "n-resize", "e-resize", "s-resize", "w-resize", "ne-resize", "nw-resize", "se-resize", "sw-resize", "ew-resize", "ns-resize", "nesw-resize", "nwse-resize", "zoom-in", "zoom-out", ue] }], "caret-color": [{ caret: [e6] }], "pointer-events": [{ "pointer-events": ["none", "auto"] }], resize: [{ resize: ["none", "y", "x", ""] }], "scroll-behavior": [{ scroll: ["auto", "smooth"] }], "scroll-m": [{ "scroll-m": P() }], "scroll-mx": [{ "scroll-mx": P() }], "scroll-my": [{ "scroll-my": P() }], "scroll-ms": [{ "scroll-ms": P() }], "scroll-me": [{ "scroll-me": P() }], "scroll-mt": [{ "scroll-mt": P() }], "scroll-mr": [{ "scroll-mr": P() }], "scroll-mb": [{ "scroll-mb": P() }], "scroll-ml": [{ "scroll-ml": P() }], "scroll-p": [{ "scroll-p": P() }], "scroll-px": [{ "scroll-px": P() }], "scroll-py": [{ "scroll-py": P() }], "scroll-ps": [{ "scroll-ps": P() }], "scroll-pe": [{ "scroll-pe": P() }], "scroll-pt": [{ "scroll-pt": P() }], "scroll-pr": [{ "scroll-pr": P() }], "scroll-pb": [{ "scroll-pb": P() }], "scroll-pl": [{ "scroll-pl": P() }], "snap-align": [{ snap: ["start", "end", "center", "align-none"] }], "snap-stop": [{ snap: ["normal", "always"] }], "snap-type": [{ snap: ["none", "x", "y", "both"] }], "snap-strictness": [{ snap: ["mandatory", "proximity"] }], touch: [{ touch: ["auto", "none", "manipulation"] }], "touch-x": [{ "touch-pan": ["x", "left", "right"] }], "touch-y": [{ "touch-pan": ["y", "up", "down"] }], "touch-pz": ["touch-pinch-zoom"], select: [{ select: ["none", "text", "all", "auto"] }], "will-change": [{ "will-change": ["auto", "scroll", "contents", "transform", ue] }], fill: [{ fill: [e6, "none"] }], "stroke-w": [{ stroke: [Cn, ua, R0] }], stroke: [{ stroke: [e6, "none"] }], sr: ["sr-only", "not-sr-only"], "forced-color-adjust": [{ "forced-color-adjust": ["auto", "none"] }] }, conflictingClassGroups: { overflow: ["overflow-x", "overflow-y"], overscroll: ["overscroll-x", "overscroll-y"], inset: ["inset-x", "inset-y", "start", "end", "top", "right", "bottom", "left"], "inset-x": ["right", "left"], "inset-y": ["top", "bottom"], flex: ["basis", "grow", "shrink"], gap: ["gap-x", "gap-y"], p: ["px", "py", "ps", "pe", "pt", "pr", "pb", "pl"], px: ["pr", "pl"], py: ["pt", "pb"], m: ["mx", "my", "ms", "me", "mt", "mr", "mb", "ml"], mx: ["mr", "ml"], my: ["mt", "mb"], size: ["w", "h"], "font-size": ["leading"], "fvn-normal": ["fvn-ordinal", "fvn-slashed-zero", "fvn-figure", "fvn-spacing", "fvn-fraction"], "fvn-ordinal": ["fvn-normal"], "fvn-slashed-zero": ["fvn-normal"], "fvn-figure": ["fvn-normal"], "fvn-spacing": ["fvn-normal"], "fvn-fraction": ["fvn-normal"], "line-clamp": ["display", "overflow"], rounded: ["rounded-s", "rounded-e", "rounded-t", "rounded-r", "rounded-b", "rounded-l", "rounded-ss", "rounded-se", "rounded-ee", "rounded-es", "rounded-tl", "rounded-tr", "rounded-br", "rounded-bl"], "rounded-s": ["rounded-ss", "rounded-es"], "rounded-e": ["rounded-se", "rounded-ee"], "rounded-t": ["rounded-tl", "rounded-tr"], "rounded-r": ["rounded-tr", "rounded-br"], "rounded-b": ["rounded-br", "rounded-bl"], "rounded-l": ["rounded-tl", "rounded-bl"], "border-spacing": ["border-spacing-x", "border-spacing-y"], "border-w": ["border-w-s", "border-w-e", "border-w-t", "border-w-r", "border-w-b", "border-w-l"], "border-w-x": ["border-w-r", "border-w-l"], "border-w-y": ["border-w-t", "border-w-b"], "border-color": ["border-color-s", "border-color-e", "border-color-t", "border-color-r", "border-color-b", "border-color-l"], "border-color-x": ["border-color-r", "border-color-l"], "border-color-y": ["border-color-t", "border-color-b"], "scroll-m": ["scroll-mx", "scroll-my", "scroll-ms", "scroll-me", "scroll-mt", "scroll-mr", "scroll-mb", "scroll-ml"], "scroll-mx": ["scroll-mr", "scroll-ml"], "scroll-my": ["scroll-mt", "scroll-mb"], "scroll-p": ["scroll-px", "scroll-py", "scroll-ps", "scroll-pe", "scroll-pt", "scroll-pr", "scroll-pb", "scroll-pl"], "scroll-px": ["scroll-pr", "scroll-pl"], "scroll-py": ["scroll-pt", "scroll-pb"], touch: ["touch-x", "touch-y", "touch-pz"], "touch-x": ["touch"], "touch-y": ["touch"], "touch-pz": ["touch"] }, conflictingClassGroupModifiers: { "font-size": ["leading"] } };
   };
   var WC = (e6, { cacheSize: t, prefix: r6, separator: n, experimentalParseClassName: a, extend: i = {}, override: o = {} }) => {
     Yl(e6, "cacheSize", t), Yl(e6, "prefix", r6), Yl(e6, "separator", n), Yl(e6, "experimentalParseClassName", a);
@@ -11318,8 +11318,8 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
       return f === void 0 || (u[d] = f), u;
     }, {}), s6 = t == null || (n = t.compoundVariants) === null || n === void 0 ? void 0 : n.reduce((u, c) => {
       let { class: d, className: f, ...p6 } = c;
-      return Object.entries(p6).every((v) => {
-        let [y, g] = v;
+      return Object.entries(p6).every((v6) => {
+        let [y, g] = v6;
         return Array.isArray(g) ? g.includes({ ...i, ...l }[y]) : { ...i, ...l }[y] === g;
       }) ? [...u, d, f] : u;
     }, []);
@@ -11477,12 +11477,12 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
     let r6 = he(), [n, a] = (0, Ve.useState)({ scope: { key: e6, initialValue: t }, value: t, status: "loading", ready: false });
     n.scope.key !== e6 && a({ scope: { key: e6, initialValue: t }, value: t, status: "loading", ready: false });
     let { scope: i, value: o, status: l, ready: s6 } = n, u = (0, Ve.useRef)(null), c = (0, Ve.useCallback)((p6) => {
-      a((v) => v.scope === i ? { ...v, ...p6 } : v);
+      a((v6) => v6.scope === i ? { ...v6, ...p6 } : v6);
     }, [i]);
     (0, Ve.useEffect)(() => {
       let p6 = { scope: i, value: i.initialValue, hydrated: false, sequence: 0 };
       u.current = p6;
-      let v = Zc(), y = (g) => {
+      let v6 = Zc(), y = (g) => {
         if (u.current !== p6) return;
         let m = i.initialValue;
         try {
@@ -11492,16 +11492,16 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
         }
         p6.value = m, p6.hydrated = g.status === "saved" || g.status === "memory", c({ value: m, status: g.status ?? "memory", ready: true });
       };
-      return v?.request ? v.request("local.read", { key: i.key }).then(y) : y({ status: "memory" }), () => {
+      return v6?.request ? v6.request("local.read", { key: i.key }).then(y) : y({ status: "memory" }), () => {
         u.current === p6 && (u.current = null);
       };
     }, [i, c]);
     let d = (0, Ve.useCallback)((p6) => {
-      let v = u.current;
-      if (!s6 || v?.scope !== i) return;
-      let y = typeof p6 == "function" ? p6(v.value) : p6;
-      v.value = y;
-      let g = ++v.sequence, m;
+      let v6 = u.current;
+      if (!s6 || v6?.scope !== i) return;
+      let y = typeof p6 == "function" ? p6(v6.value) : p6;
+      v6.value = y;
+      let g = ++v6.sequence, m;
       try {
         if (m = JSON.stringify(y), m === void 0) throw new Error("Invalid local state");
       } catch {
@@ -11509,12 +11509,12 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
         return;
       }
       let h = Zc();
-      if (!h?.request || !v.hydrated) {
+      if (!h?.request || !v6.hydrated) {
         c({ value: y, status: "memory" });
         return;
       }
       c({ value: y, status: "saving" }), h.request("local.write", { key: i.key, value: m }).then((w4) => {
-        u.current === v && v.sequence === g && c({ status: w4.status ?? "unknown" });
+        u.current === v6 && v6.sequence === g && c({ status: w4.status ?? "unknown" });
       });
     }, [i, s6, c]), f = l === "loading" ? r6.loadingState : l === "saving" ? r6.savingState : l === "saved" ? r6.savedState : r6.unsavedState;
     return [o, d, { ready: s6, status: l, message: f }];
@@ -11531,10 +11531,10 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
     let u = (0, Ve.useCallback)((p6) => {
       if (o.current) return o.current;
       if (Date.now() < l.current) return Promise.resolve({ status: "rate_limited", retryAfterMs: l.current - Date.now() });
-      let v = Zc();
-      if (!v?.request) return i.current = null, r6("unavailable"), Promise.resolve({ status: "unavailable" });
+      let v6 = Zc();
+      if (!v6?.request) return i.current = null, r6("unavailable"), Promise.resolve({ status: "unavailable" });
       r6("sending");
-      let y = v.request("wake", p6).then((g) => {
+      let y = v6.request("wake", p6).then((g) => {
         if (!s6.current) return g;
         let m = g.status ?? "unknown";
         r6(m);
@@ -11547,13 +11547,13 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
     }, []), c = (0, Ve.useCallback)((p6) => {
       if (o.current) return o.current;
       if (i.current) return Promise.resolve({ status: "retry_required" });
-      let v;
+      let v6;
       try {
-        if (v = JSON.stringify(p6.content), v === void 0 || new TextEncoder().encode(v).length > 16 * 1024) throw new Error("Invalid wake content");
+        if (v6 = JSON.stringify(p6.content), v6 === void 0 || new TextEncoder().encode(v6).length > 16 * 1024) throw new Error("Invalid wake content");
       } catch {
         return r6("invalid"), Promise.resolve({ status: "invalid" });
       }
-      let y = { operationId: crypto.randomUUID(), content: v };
+      let y = { operationId: crypto.randomUUID(), content: v6 };
       return i.current = y, u(y);
     }, [u]), d = (0, Ve.useCallback)(() => i.current ? u(i.current) : Promise.resolve({ status: "idle" }), [u]), f = t === "idle" ? "" : t === "sending" ? e6.sending : t === "accepted" ? e6.wakeAccepted : t === "rate_limited" ? n > 0 ? e6.wakeWait(Math.ceil(n / 1e3)) : e6.wakeRetryNow : t === "unknown" ? e6.wakeUnconfirmed : t === "forbidden" ? e6.wakeForbidden : t === "canceled" ? e6.wakeCanceled : t === "invalid" || t === "conflict" ? e6.wakeFailed : e6.wakeUnavailable;
     return { wakeAgent: c, retry: d, busy: t === "sending", status: t, message: f, retryAfterMs: n, canRetry: t === "unknown" || t === "rate_limited" };
@@ -11741,10 +11741,10 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
     var e6 = Mb().unknown(void 0), t = e6.domain, r6 = e6.range, n = 0, a = 1, i, o, l = false, s6 = 0, u = 0, c = 0.5;
     delete e6.unknown;
     function d() {
-      var f = t().length, p6 = a < n, v = p6 ? a : n, y = p6 ? n : a;
-      i = (y - v) / Math.max(1, f - s6 + u * 2), l && (i = Math.floor(i)), v += (y - v - i * (f - s6)) * c, o = i * (1 - s6), l && (v = Math.round(v), o = Math.round(o));
+      var f = t().length, p6 = a < n, v6 = p6 ? a : n, y = p6 ? n : a;
+      i = (y - v6) / Math.max(1, f - s6 + u * 2), l && (i = Math.floor(i)), v6 += (y - v6 - i * (f - s6)) * c, o = i * (1 - s6), l && (v6 = Math.round(v6), o = Math.round(o));
       var g = Y8(f).map(function(m) {
-        return v + i * m;
+        return v6 + i * m;
       });
       return r6(p6 ? g.reverse() : g);
     }
@@ -12314,7 +12314,7 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
     var t = e6.grouping === void 0 || e6.thousands === void 0 ? Wx : TD(Yx.call(e6.grouping, Number), e6.thousands + ""), r6 = e6.currency === void 0 ? "" : e6.currency[0] + "", n = e6.currency === void 0 ? "" : e6.currency[1] + "", a = e6.decimal === void 0 ? "." : e6.decimal + "", i = e6.numerals === void 0 ? Wx : FD(Yx.call(e6.numerals, String)), o = e6.percent === void 0 ? "%" : e6.percent + "", l = e6.minus === void 0 ? "\u2212" : e6.minus + "", s6 = e6.nan === void 0 ? "NaN" : e6.nan + "";
     function u(d) {
       d = ad(d);
-      var f = d.fill, p6 = d.align, v = d.sign, y = d.symbol, g = d.zero, m = d.width, h = d.comma, w4 = d.precision, b = d.trim, k = d.type;
+      var f = d.fill, p6 = d.align, v6 = d.sign, y = d.symbol, g = d.zero, m = d.width, h = d.comma, w4 = d.precision, b = d.trim, k = d.type;
       k === "n" ? (h = true, k = "g") : Vx[k] || (w4 === void 0 && (w4 = 12), b = true, k = "g"), (g || f === "0" && p6 === "=") && (g = true, f = "0", p6 = "=");
       var L = y === "$" ? r6 : y === "#" && /[boxX]/.test(k) ? "0" + k.toLowerCase() : "", D = y === "$" ? n : /[%p]/.test(k) ? o : "", x = Vx[k], S = /[defgprs%]/.test(k);
       w4 = w4 === void 0 ? 6 : /[gprs]/.test(k) ? Math.max(1, Math.min(21, w4)) : Math.max(0, Math.min(20, w4));
@@ -12324,7 +12324,7 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
         else {
           A = +A;
           var oe = A < 0 || 1 / A < 0;
-          if (A = isNaN(A) ? s6 : x(Math.abs(A), w4), b && (A = zD(A)), oe && +A == 0 && v !== "+" && (oe = false), P = (oe ? v === "(" ? v : l : v === "-" || v === "(" ? "" : v) + P, _ = (k === "s" ? qx[8 + Xb / 3] : "") + _ + (oe && v === "(" ? ")" : ""), S) {
+          if (A = isNaN(A) ? s6 : x(Math.abs(A), w4), b && (A = zD(A)), oe && +A == 0 && v6 !== "+" && (oe = false), P = (oe ? v6 === "(" ? v6 : l : v6 === "-" || v6 === "(" ? "" : v6) + P, _ = (k === "s" ? qx[8 + Xb / 3] : "") + _ + (oe && v6 === "(" ? ")" : ""), S) {
             for (I = -1, re = A.length; ++I < re; ) if (Q = A.charCodeAt(I), 48 > Q || Q > 57) {
               _ = (Q === 46 ? a + A.slice(I + 1) : A.slice(I)) + _, A = A.slice(0, I);
               break;
@@ -12354,7 +12354,7 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
       }, N;
     }
     function c(d, f) {
-      var p6 = u((d = ad(d), d.type = "f", d)), v = Math.max(-8, Math.min(8, Math.floor(go(f) / 3))) * 3, y = Math.pow(10, -v), g = qx[8 + v / 3];
+      var p6 = u((d = ad(d), d.type = "f", d)), v6 = Math.max(-8, Math.min(8, Math.floor(go(f) / 3))) * 3, y = Math.pow(10, -v6), g = qx[8 + v6 / 3];
       return function(m) {
         return p6(y * m) + g;
       };
@@ -12707,7 +12707,7 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
     if (this._x1 === null) this._ += "M" + (this._x1 = e6) + "," + (this._y1 = t);
     else if (d > Xa) if (!(Math.abs(c * l - s6 * u) > Xa) || !a) this._ += "L" + (this._x1 = e6) + "," + (this._y1 = t);
     else {
-      var f = r6 - i, p6 = n - o, v = l * l + s6 * s6, y = f * f + p6 * p6, g = Math.sqrt(v), m = Math.sqrt(d), h = a * Math.tan((J0 - Math.acos((v + d - y) / (2 * g * m))) / 2), w4 = h / m, b = h / g;
+      var f = r6 - i, p6 = n - o, v6 = l * l + s6 * s6, y = f * f + p6 * p6, g = Math.sqrt(v6), m = Math.sqrt(d), h = a * Math.tan((J0 - Math.acos((v6 + d - y) / (2 * g * m))) / 2), w4 = h / m, b = h / g;
       Math.abs(w4 - 1) > Xa && (this._ += "L" + (e6 + w4 * u) + "," + (t + w4 * c)), this._ += "A" + a + "," + a + ",0,0," + +(c * f > u * p6) + "," + (this._x1 = e6 + b * l) + "," + (this._y1 = t + b * s6);
     }
   }, arc: function(e6, t, r6, n, a, i) {
@@ -12804,8 +12804,8 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
   function O7(e6) {
     var t = e6.children, r6 = e6.data, n = r6 === void 0 ? [] : r6, a = e6.x, i = e6.y, o = e6.fill, l = o === void 0 ? "transparent" : o, s6 = e6.className, u = e6.curve, c = e6.innerRef, d = e6.defined, f = d === void 0 ? function() {
       return true;
-    } : d, p6 = z7(e6, $7), v = T7({ x: a, y: i, defined: f, curve: u });
-    return t ? Qc.default.createElement(Qc.default.Fragment, null, t({ path: v })) : Qc.default.createElement("path", rm({ ref: c, className: (0, F7.default)("visx-linepath", s6), d: v(n) || "", fill: l, strokeLinecap: "round" }, p6));
+    } : d, p6 = z7(e6, $7), v6 = T7({ x: a, y: i, defined: f, curve: u });
+    return t ? Qc.default.createElement(Qc.default.Fragment, null, t({ path: v6 })) : Qc.default.createElement("path", rm({ ref: c, className: (0, F7.default)("visx-linepath", s6), d: v6(n) || "", fill: l, strokeLinecap: "round" }, p6));
   }
   var I7 = xb(bb());
   var j7 = ["className", "innerRef"];
@@ -12963,7 +12963,7 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
     return { scale: o, x: n.x + (r6.x - i.x - n.x) * (1 - l), y: n.y + (r6.y - i.y - n.y) * (1 - l) };
   }
   function ls({ photos: e6, start: t, title: r6, detail: n, onClose: a }) {
-    let i = he(), o = (0, Mt.useRef)(null), l = (0, Mt.useRef)(null), s6 = (0, Mt.useRef)(Kl), u = (0, Mt.useRef)(/* @__PURE__ */ new Map()), c = (0, Mt.useRef)(null), d = (0, Mt.useRef)(null), [f, p6] = (0, Mt.useState)(t), [v, y] = (0, Mt.useState)(false), g = Sm(o, true), m = () => g(a), h = (0, Mt.useCallback)((S, N) => {
+    let i = he(), o = (0, Mt.useRef)(null), l = (0, Mt.useRef)(null), s6 = (0, Mt.useRef)(Kl), u = (0, Mt.useRef)(/* @__PURE__ */ new Map()), c = (0, Mt.useRef)(null), d = (0, Mt.useRef)(null), [f, p6] = (0, Mt.useState)(t), [v6, y] = (0, Mt.useState)(false), g = Sm(o, true), m = () => g(a), h = (0, Mt.useCallback)((S, N) => {
       s6.current = i9(l.current, S, N), y(s6.current.scale > 1);
     }, []);
     (0, Mt.useEffect)(() => {
@@ -12973,8 +12973,8 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
       return S.addEventListener("wheel", N, { passive: false }), () => S.removeEventListener("wheel", N);
     }, [h]), (0, Mt.useEffect)(() => {
       let S = o.current, N = S.ownerDocument.activeElement;
-      v && N !== S && S.contains(N) && S.focus({ preventScroll: true });
-    }, [v]), (0, Mt.useEffect)(() => {
+      v6 && N !== S && S.contains(N) && S.focus({ preventScroll: true });
+    }, [v6]), (0, Mt.useEffect)(() => {
       let S = o.current, N = S.ownerDocument.activeElement;
       (!N || !S.contains(N) || N.matches(":disabled")) && S.focus({ preventScroll: true });
     }, [f]);
@@ -13024,7 +13024,7 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
       }
       N.type === "swipe" && Math.abs(P.x) > 40 && Math.abs(P.x) > Math.abs(P.y) && w4(P.x < 0 ? 1 : -1);
     }, x = e6[f];
-    return (0, ar.jsxs)("dialog", { ref: o, className: "file-viewer", "data-zoomed": v || void 0, "aria-label": i.photosOf(r6), tabIndex: -1, onClick: b, onCancel: (S) => {
+    return (0, ar.jsxs)("dialog", { ref: o, className: "file-viewer", "data-zoomed": v6 || void 0, "aria-label": i.photosOf(r6), tabIndex: -1, onClick: b, onCancel: (S) => {
       S.preventDefault(), S.stopPropagation(), m();
     }, onKeyDown: (S) => {
       S.key === "Escape" ? (S.preventDefault(), S.stopPropagation(), m()) : (S.key === "ArrowRight" || S.key === "ArrowLeft") && (S.preventDefault(), w4(S.key === "ArrowRight" ? 1 : -1));
@@ -13176,9 +13176,9 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
   function d9({ caption: e6, items: t, rows: r6, selected: n, onSelect: a, onOpen: i, openLabel: o }) {
     let l = he(), s6 = (0, Nn.useRef)(null), u = (0, Nn.useRef)(/* @__PURE__ */ new Map()), c = (0, Nn.useRef)(), d = (0, Nn.useRef)(), f = yd();
     function p6(g) {
-      window.clearTimeout(d.current.timer), d.current.timer = window.setTimeout(v, g);
+      window.clearTimeout(d.current.timer), d.current.timer = window.setTimeout(v6, g);
     }
-    function v() {
+    function v6() {
       let g = d.current?.id;
       d.current = void 0, g !== void 0 && y();
     }
@@ -13249,11 +13249,11 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
   function H5({ label: e6, data: t, format: r6 = U5, max: n, orientation: a = m9(t) ? "columns" : "bars" }) {
     let i = he(), o = We(), [l, s6] = Lm();
     if (t.length === 0) return (0, T.jsxs)("div", { ...o, className: "file-chart", children: [(0, T.jsx)(ga, { label: e6 }), (0, T.jsx)("p", { children: i.noData })] });
-    let u = [0, ...t.map((m) => m.value)], c = Math.min(...u), d = Math.max(...u), f = c === d ? 1 : (d - c) * 0.15, p6 = [c < 0 ? c - f : 0, d > 0 ? d + f : c < 0 ? 0 : 1], v = Mm(u, n === void 0 ? p6 : [c, n]), y = id({ domain: v, range: a === "bars" ? [0, 250] : [120, 0] }), g = C7({ domain: t.map((m, h) => h), range: [0, s6], paddingInner: 0.35, paddingOuter: 0.35 / 2 });
+    let u = [0, ...t.map((m) => m.value)], c = Math.min(...u), d = Math.max(...u), f = c === d ? 1 : (d - c) * 0.15, p6 = [c < 0 ? c - f : 0, d > 0 ? d + f : c < 0 ? 0 : 1], v6 = Mm(u, n === void 0 ? p6 : [c, n]), y = id({ domain: v6, range: a === "bars" ? [0, 250] : [120, 0] }), g = C7({ domain: t.map((m, h) => h), range: [0, s6], paddingInner: 0.35, paddingOuter: 0.35 / 2 });
     return (0, T.jsxs)("div", { ...o, className: "file-chart file-drawn-chart", children: [(0, T.jsx)(ga, { label: e6 }), a === "bars" ? c < 0 ? (0, T.jsx)("div", { className: "file-signed-bars", children: t.map((m, h) => (0, T.jsxs)("div", { children: [(0, T.jsx)("span", { children: m.label }), (0, T.jsxs)("svg", { viewBox: "0 -2 250 24", preserveAspectRatio: "none", "aria-hidden": "true", children: [(0, T.jsx)("line", { x1: y(0), x2: y(0), y1: -2, y2: 22, stroke: "var(--ds-ink-2)", vectorEffect: "non-scaling-stroke" }), (0, T.jsx)(Zx, { x: Math.min(y(0), y(m.value)), y: 2, width: Math.abs(y(m.value) - y(0)), height: 16, fill: m.highlight ? ei : rs(h), stroke: "var(--ds-ink-2)", vectorEffect: "non-scaling-stroke" })] }), (0, T.jsx)("strong", { children: (0, T.jsx)("bdi", { children: m.valueLabel ?? r6(m.value) }) })] }, h)) }) : (0, T.jsx)("div", { className: "file-filled-bars", children: t.map((m, h) => (0, T.jsxs)("div", { className: "file-filled-bar", children: [(0, T.jsx)("span", { className: "file-filled-bar-fill", style: { width: m.value > 0 ? `max(8px, ${m.value / (n ?? d) * 100}%)` : 0, background: ei } }), m.icon && (0, T.jsx)("span", { className: "file-filled-bar-icon", "aria-hidden": "true", children: m.icon }), (0, T.jsx)("span", { className: "file-filled-bar-label", children: m.label }), (0, T.jsxs)("span", { className: "file-filled-bar-value", children: [(0, T.jsx)("bdi", { children: m.valueLabel ?? r6(m.value) }), m.note && (0, T.jsxs)("span", { className: "file-filled-bar-note", children: [" ", (0, T.jsx)("bdi", { children: m.note })] })] })] }, h)) }) : (0, T.jsxs)(T.Fragment, { children: [(0, T.jsxs)("svg", { ref: l, viewBox: `0 -20 ${s6} 160`, role: "img", "aria-label": `${e6}: ${t.map((m) => `${m.label} ${m.valueLabel ?? r6(m.value)}`).join(", ")}`, children: [y.ticks(3).map((m) => (0, T.jsx)("line", { x1: 0, x2: s6, y1: y(m), y2: y(m), stroke: m === 0 ? "var(--ds-ink-2)" : "var(--ds-hairline)" }, m)), t.map((m, h) => (0, T.jsxs)("g", { children: [(0, T.jsx)(Zx, { x: g(h), y: Math.min(y(0), y(m.value)), width: g.bandwidth(), height: Math.abs(y(m.value) - y(0)), fill: m.highlight ? ei : rs(h), stroke: "var(--ds-ink-2)" }), (0, T.jsx)("text", { x: g(h) + g.bandwidth() / 2, y: y(m.value) + (m.value < 0 ? 16 : -6), textAnchor: "middle", fill: "var(--ds-ink-2)", fontSize: 13, children: m.valueLabel ?? r6(m.value) })] }, h))] }), (0, T.jsx)("div", { className: "file-bar-labels", children: t.map((m, h) => (0, T.jsx)("span", { children: m.label }, h)) })] })] });
   }
   function g9({ label: e6, summary: t, headline: r6, xName: n, data: a, points: i, range: o, target: l, xLabels: s6 = [], format: u = U5 }) {
-    let c = he(), [d, f] = (0, pa.useState)(null), p6 = (0, pa.useRef)(false), [v, y] = Lm(), g = a ?? i.map((_, I) => ({ x: I, value: _, label: c.observationNumber(I + 1) }));
+    let c = he(), [d, f] = (0, pa.useState)(null), p6 = (0, pa.useRef)(false), [v6, y] = Lm(), g = a ?? i.map((_, I) => ({ x: I, value: _, label: c.observationNumber(I + 1) }));
     if (g.some((_, I) => !Number.isFinite(_.x) || I > 0 && _.x <= g[I - 1].x)) throw new RangeError("Line coordinates must be finite and strictly increasing.");
     let m = g.filter((_) => _.value !== null), h = m.map((_) => _.value);
     if (l && h.push(l.value), h.some((_) => !Number.isFinite(_))) throw new RangeError("Line values must be finite; use null for missing observations.");
@@ -13262,7 +13262,7 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
       let I = _.currentTarget.getBoundingClientRect(), re = (_.clientX - I.left) / I.width * y;
       f(m.reduce((Q, oe) => Math.abs(x(oe.x) - re) < Math.abs(x(Q.x) - re) ? oe : Q).x);
     }, P = (_) => `${_.label}: ${_.value === null ? c.noObservation : _.valueLabel ?? u(_.value)}`;
-    return (0, T.jsxs)("div", { className: "file-chart file-drawn-chart", children: [r6 ? (0, T.jsx)("div", { className: "file-chart-head is-headline", "aria-live": "polite", children: (0, T.jsx)("span", { children: r6(N) }) }) : (0, T.jsx)(ga, { label: e6, summary: t }), (0, T.jsxs)("svg", { ref: v, className: "file-line-plot", viewBox: `0 -15 ${y} 150`, "aria-label": e6, role: "group", onPointerDown: (_) => {
+    return (0, T.jsxs)("div", { className: "file-chart file-drawn-chart", children: [r6 ? (0, T.jsx)("div", { className: "file-chart-head is-headline", "aria-live": "polite", children: (0, T.jsx)("span", { children: r6(N) }) }) : (0, T.jsx)(ga, { label: e6, summary: t }), (0, T.jsxs)("svg", { ref: v6, className: "file-line-plot", viewBox: `0 -15 ${y} 150`, "aria-label": e6, role: "group", onPointerDown: (_) => {
       _.currentTarget.setPointerCapture(_.pointerId), p6.current = true, A(_);
     }, onPointerMove: (_) => {
       (p6.current || _.pointerType === "mouse") && A(_);
@@ -13345,8 +13345,8 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
     return Array.from({ length: e6 }, (r6, n) => ({ ms: t, wait: Math.round(n * t * 0.9) }));
   }
   function D9(e6, t, r6, n, a, i) {
-    let o = r6 - e6 - 2 * a, l = n - t - 2 * a, s6 = Math.PI / 2 * a, u = (d, f, p6, v) => {
-      let y = p6 + v / s6 * (Math.PI / 2);
+    let o = r6 - e6 - 2 * a, l = n - t - 2 * a, s6 = Math.PI / 2 * a, u = (d, f, p6, v6) => {
+      let y = p6 + v6 / s6 * (Math.PI / 2);
       return [d + a * Math.cos(y), f + a * Math.sin(y), Math.cos(y), Math.sin(y)];
     }, c = i;
     return c < o ? [e6 + a + c, t, 0, -1] : (c -= o, c < s6 ? u(r6 - a, t + a, -Math.PI / 2, c) : (c -= s6, c < l ? [r6, t + a + c, 1, 0] : (c -= l, c < s6 ? u(r6 - a, n - a, 0, c) : (c -= s6, c < o ? [r6 - a - c, n, 0, 1] : (c -= o, c < s6 ? u(e6 + a, n - a, Math.PI / 2, c) : (c -= s6, c < l ? [e6, n - a - c, -1, 0] : u(e6 + a, t + a, Math.PI, c - l)))))));
@@ -13355,13 +13355,13 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
   function N9(e6, t) {
     let r6 = 7 + e6 + 3, n = 7 + t + 3, a = Math.min(18, (r6 - 4) / 4, (n - 4) / 4), i = r6 - 4 - 2 * a, o = 2 * (i + n - 4 - 2 * a) + 2 * Math.PI * a, l = i * 0.22, s6 = i * 0.42, u = Math.round(Math.max(24, Math.min(160, (o + s6) / 8))), c = [];
     for (let f = 0; f <= u; f++) {
-      let p6 = (o + s6) * f / u, [v, y, g, m] = D9(4, 4, r6, n, a, (l + p6) % o), h = (p6 < o ? -1 + 4.7 * (p6 / o) : 3.7 + 3.2 * ((p6 - o) / s6)) + 0.7 * Math.sin(p6 / 23 + e6) + 0.4 * Math.sin(p6 / 9 + t);
-      c.push([v + g * h, y + m * h]);
+      let p6 = (o + s6) * f / u, [v6, y, g, m] = D9(4, 4, r6, n, a, (l + p6) % o), h = (p6 < o ? -1 + 4.7 * (p6 / o) : 3.7 + 3.2 * ((p6 - o) / s6)) + 0.7 * Math.sin(p6 / 23 + e6) + 0.4 * Math.sin(p6 / 9 + t);
+      c.push([v6 + g * h, y + m * h]);
     }
     let d = `M${Kt(c[0][0])} ${Kt(c[0][1])}`;
     for (let f = 0; f < c.length - 1; f++) {
-      let p6 = c[Math.max(0, f - 1)], v = c[f], y = c[f + 1], g = c[Math.min(c.length - 1, f + 2)];
-      d += `C${Kt(v[0] + (y[0] - p6[0]) / 6)} ${Kt(v[1] + (y[1] - p6[1]) / 6)} ${Kt(y[0] - (g[0] - v[0]) / 6)} ${Kt(y[1] - (g[1] - v[1]) / 6)} ${Kt(y[0])} ${Kt(y[1])}`;
+      let p6 = c[Math.max(0, f - 1)], v6 = c[f], y = c[f + 1], g = c[Math.min(c.length - 1, f + 2)];
+      d += `C${Kt(v6[0] + (y[0] - p6[0]) / 6)} ${Kt(v6[1] + (y[1] - p6[1]) / 6)} ${Kt(y[0] - (g[0] - v6[0]) / 6)} ${Kt(y[1] - (g[1] - v6[1]) / 6)} ${Kt(y[0])} ${Kt(y[1])}`;
     }
     return d;
   }
@@ -13659,7 +13659,7 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
       for (let o of r6) {
         let l = e6.get(o), s6 = this.entering.get(o.getAttribute("data-live-id"));
         if (!l) {
-          s6 !== void 0 && !n.some((v) => v.contains(o)) && this.enter(o, s6);
+          s6 !== void 0 && !n.some((v6) => v6.contains(o)) && this.enter(o, s6);
           continue;
         }
         let u = a.get(o), c = { x: l.left - u.left, y: l.top - u.top };
@@ -13769,8 +13769,8 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
   }
   var eN = { label: "Let\u2019s buy this", request: "I want this product. Check the current offer and prepare checkout for the selected variant. Resolve only essential missing choices in our conversation.", kind: "checkout" };
   function xd(e6, t) {
-    let r6 = he(), n = sm(), a = Rb(), i = (0, ri.useRef)(false), [o, l] = (0, ri.useState)(null), [s6, u] = (0, ri.useState)([]), c = t.photos[0], d = { type: "shopping.action", action: eN, product: { number: e6.number, title: e6.title, brand: e6.brand ?? null, meta: e6.meta ?? null, price: t.price ?? null, merchant: t.merchant ?? null, selection: t.selection ?? null, variant: t.variant ? { title: t.options.map((h) => t.chosen[h.name]).join(" / "), price: t.variant.price ?? null, listPrice: t.variant.listPrice ?? null, available: t.variant.available ?? null } : null, photo: c ? { src: c.src.startsWith("data:") ? null : c.src, alt: c.alt } : null } }, f = JSON.stringify(d), p6 = o === f, v = s6.includes(f), y = p6 && ["forbidden", "invalid", "conflict", "unavailable"].includes(a.status), g = async () => {
-      if (!(i.current || a.canRetry || v || y)) {
+    let r6 = he(), n = sm(), a = Rb(), i = (0, ri.useRef)(false), [o, l] = (0, ri.useState)(null), [s6, u] = (0, ri.useState)([]), c = t.photos[0], d = { type: "shopping.action", action: eN, product: { number: e6.number, title: e6.title, brand: e6.brand ?? null, meta: e6.meta ?? null, price: t.price ?? null, merchant: t.merchant ?? null, selection: t.selection ?? null, variant: t.variant ? { title: t.options.map((h) => t.chosen[h.name]).join(" / "), price: t.variant.price ?? null, listPrice: t.variant.listPrice ?? null, available: t.variant.available ?? null } : null, photo: c ? { src: c.src.startsWith("data:") ? null : c.src, alt: c.alt } : null } }, f = JSON.stringify(d), p6 = o === f, v6 = s6.includes(f), y = p6 && ["forbidden", "invalid", "conflict", "unavailable"].includes(a.status), g = async () => {
+      if (!(i.current || a.canRetry || v6 || y)) {
         i.current = true, l(f);
         try {
           (await a.wakeAgent({ content: d })).status === "accepted" && u((h) => [...h, f]);
@@ -13781,7 +13781,7 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
     }, m = async () => {
       (await a.retry()).status === "accepted" && o && u((h) => [...h, o]);
     };
-    return { available: n.isOwnerUser && e6.merchant !== void 0, soldOut: t.variant?.available === false, sent: v, sending: p6 && a.busy, disabled: a.busy || a.canRetry || a.retryAfterMs > 0 || v || y, send: g, canRetry: a.canRetry, retryDisabled: a.busy || a.retryAfterMs > 0, retry: m, message: o && !["sending", "accepted"].includes(a.status) ? `${r6.buy}: ${a.message}` : "" };
+    return { available: n.isOwnerUser && e6.merchant !== void 0, soldOut: t.variant?.available === false, sent: v6, sending: p6 && a.busy, disabled: a.busy || a.canRetry || a.retryAfterMs > 0 || v6 || y, send: g, canRetry: a.canRetry, retryDisabled: a.busy || a.retryAfterMs > 0, retry: m, message: o && !["sending", "accepted"].includes(a.status) ? `${r6.buy}: ${a.message}` : "" };
   }
   function tN() {
     return (0, Pt.jsx)("svg", { width: "16", height: "16", viewBox: "0 0 24 24", fill: "currentColor", "aria-hidden": "true", children: (0, Pt.jsx)("path", { d: "M20.5 12C20.5 9.76676 19.686 8.06004 18.2871 6.89355C16.8661 5.70886 14.7409 5 12 5C9.25912 5 7.13392 5.70886 5.71288 6.89355C4.31396 8.06004 3.49999 9.76677 3.49999 12C3.49999 12.4778 3.67754 13.2204 3.91698 13.9678C4.14619 14.6832 4.39417 15.2886 4.45995 15.4463C4.47153 15.474 4.45918 15.4447 4.47753 15.4883L4.51269 15.5781L4.55273 15.6973C4.71413 16.2258 4.88032 17.3955 4.10253 18.9609C4.45806 18.9447 4.80995 18.8667 5.14062 18.752C5.48117 18.6338 5.77064 18.4882 5.9746 18.3721C6.07544 18.3146 6.15337 18.2661 6.20312 18.2334C6.22792 18.2171 6.2459 18.2042 6.25585 18.1973C6.25889 18.1952 6.26114 18.1935 6.26269 18.1924C6.57078 17.9671 6.98047 17.9376 7.31835 18.1152C8.64944 18.8149 10.295 19 12 19C14.7409 19 16.8661 18.2911 18.2871 17.1064C19.686 15.94 20.5 14.2332 20.5 12ZM22.5 12C22.5 14.7665 21.4668 17.06 19.5674 18.6436C17.6898 20.2087 15.0646 21 12 21C10.3808 21 8.55858 20.8483 6.91699 20.1357C6.63773 20.2919 6.25326 20.4829 5.79589 20.6416C4.84476 20.9715 3.45924 21.2047 2.07226 20.5479C1.80018 20.419 1.59992 20.1742 1.52831 19.8818C1.45679 19.5894 1.52128 19.28 1.70312 19.04C2.39144 18.1322 2.60883 17.4279 2.66894 16.9775C2.72939 16.5244 2.63731 16.2736 2.63476 16.2666L2.63378 16.2646C2.63187 16.2601 2.63059 16.2546 2.62695 16.2461C2.62373 16.2386 2.61901 16.2282 2.61425 16.2168L2.61327 16.2158C2.53665 16.0321 2.2661 15.369 2.01269 14.5781C1.76944 13.8189 1.49999 12.8165 1.49999 12C1.49999 9.23347 2.5332 6.93995 4.43261 5.35645C6.31017 3.79128 8.93544 3 12 3C15.0646 3 17.6898 3.79129 19.5674 5.35645C21.4668 6.93996 22.5 9.23348 22.5 12Z" }) });
@@ -13842,8 +13842,8 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
     let n = e6.options ?? [], a = n.length > 0 ? e6.variants ?? [] : [], i = e6.selection, o = n.find((b) => b.values.length > 0 && b.values.every((k) => k.swatch)), l = n.length === 0 ? i?.options ?? {} : Object.fromEntries(n.flatMap((b) => {
       let k = t[b.name] ?? i?.options[b.name] ?? (b.values.length === 1 ? b.values[0].value : void 0);
       return k !== void 0 && b.values.some((L) => L.value === k) ? [[b.name, k]] : [];
-    })), s6 = n.length === 0 ? i?.unresolvedOptions ?? [] : n.filter((b) => l[b.name] === void 0).map((b) => b.name), u = a.filter((b) => cb(b, l)), c = n.length > 0 && s6.length === 0 ? u[0] : void 0, d = o ? l[o.name] : void 0, f = db(u) ?? (o && d !== void 0 ? db(a.filter((b) => b.options[o.name] === d)) : void 0) ?? e6.photos, p6 = u.filter((b) => b.price !== void 0), v = p6.length > 0 && p6.every((b) => b.price === p6[0].price) ? p6[0].price : void 0, y = v !== void 0 && p6.every((b) => b.listPrice === p6[0].listPrice) ? p6[0].listPrice : void 0, g = (b, k) => a.filter((L) => cb(L, { ...l, [b]: k })), m = Object.entries(t).every(([b, k]) => i?.options[b] === k), h = c?.id ?? (m ? i?.variantId : void 0), w4 = Object.fromEntries(Object.entries(i?.options ?? {}).filter(([b]) => !n.some((k) => k.name === b)));
-    return { options: n, swatches: o, swatch: d, chosen: l, unresolved: s6, variant: c, photos: f, price: v ?? e6.price, listPrice: y, merchant: e6.merchant && { name: e6.merchant.name, url: o3(u.map((b) => b.url)) ?? e6.merchant.url }, stock: aN({ options: n, swatches: o, chosen: l, unresolved: s6, variants: a, variant: c }, r6), soldOut: (b, k) => {
+    })), s6 = n.length === 0 ? i?.unresolvedOptions ?? [] : n.filter((b) => l[b.name] === void 0).map((b) => b.name), u = a.filter((b) => cb(b, l)), c = n.length > 0 && s6.length === 0 ? u[0] : void 0, d = o ? l[o.name] : void 0, f = db(u) ?? (o && d !== void 0 ? db(a.filter((b) => b.options[o.name] === d)) : void 0) ?? e6.photos, p6 = u.filter((b) => b.price !== void 0), v6 = p6.length > 0 && p6.every((b) => b.price === p6[0].price) ? p6[0].price : void 0, y = v6 !== void 0 && p6.every((b) => b.listPrice === p6[0].listPrice) ? p6[0].listPrice : void 0, g = (b, k) => a.filter((L) => cb(L, { ...l, [b]: k })), m = Object.entries(t).every(([b, k]) => i?.options[b] === k), h = c?.id ?? (m ? i?.variantId : void 0), w4 = Object.fromEntries(Object.entries(i?.options ?? {}).filter(([b]) => !n.some((k) => k.name === b)));
+    return { options: n, swatches: o, swatch: d, chosen: l, unresolved: s6, variant: c, photos: f, price: v6 ?? e6.price, listPrice: y, merchant: e6.merchant && { name: e6.merchant.name, url: o3(u.map((b) => b.url)) ?? e6.merchant.url }, stock: aN({ options: n, swatches: o, chosen: l, unresolved: s6, variants: a, variant: c }, r6), soldOut: (b, k) => {
       let L = g(b, k);
       return L.length > 0 && L.every((D) => D.available === false);
     }, offered: (b, k) => a.length === 0 || g(b, k).length > 0, selection: n.length === 0 ? i : { ...i?.productId !== void 0 && { productId: i.productId }, ...h !== void 0 && { variantId: h }, options: { ...w4, ...l }, unresolvedOptions: s6, ...i?.quantity !== void 0 && { quantity: i.quantity } } };
@@ -13962,7 +13962,7 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
     return { editable: i, addable: i && (!t || a) };
   }
   function dN({ collection: e6, checks: t = false }) {
-    let { editable: r6, addable: n } = cN(e6), a = K5(e6), i = (0, de.useMemo)(() => a.map(uN), [a]), o = (0, de.useMemo)(() => X5(e6), [e6]), l = he(), [s6, u] = (0, de.useState)(null), [c, d] = (0, de.useState)(false), [f, p6] = (0, de.useState)(false), [v, y] = (0, de.useState)(false), g = (0, de.useRef)(false), m = (0, de.useRef)(null), h = s6 ? i.findIndex((x) => x.id === s6.id) : -1;
+    let { editable: r6, addable: n } = cN(e6), a = K5(e6), i = (0, de.useMemo)(() => a.map(uN), [a]), o = (0, de.useMemo)(() => X5(e6), [e6]), l = he(), [s6, u] = (0, de.useState)(null), [c, d] = (0, de.useState)(false), [f, p6] = (0, de.useState)(false), [v6, y] = (0, de.useState)(false), g = (0, de.useRef)(false), m = (0, de.useRef)(null), h = s6 ? i.findIndex((x) => x.id === s6.id) : -1;
     (0, de.useEffect)(() => {
       s6 && !s6.lifted && !g.current && (m.current?.getBoundingClientRect(), u({ ...s6, lifted: true }));
     }, [s6]), (0, de.useEffect)(() => {
@@ -13984,7 +13984,7 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
       p6(false), setTimeout(() => {
         x && o.add(x), d(false), y(!!x);
       }, im);
-    } }) : (0, z.jsxs)("button", { type: "button", className: "file-list-add", "data-returning": v ? "" : void 0, disabled: !!s6, onClick: () => d(true), children: [(0, z.jsx)(v5, { size: 16 }), (0, z.jsx)("span", { children: l.listAdd })] }) })] });
+    } }) : (0, z.jsxs)("button", { type: "button", className: "file-list-add", "data-returning": v6 ? "" : void 0, disabled: !!s6, onClick: () => d(true), children: [(0, z.jsx)(v5, { size: 16 }), (0, z.jsx)("span", { children: l.listAdd })] }) })] });
   }
   function fN(e6) {
     if (!e6 || e6.getBoundingClientRect().top >= 0) return;
@@ -14005,29 +14005,29 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
     return (0, z.jsx)("span", { "aria-hidden": "true", className: "file-list-pillow" });
   }
   function vb({ item: e6, check: t, lifted: r6, menu: n, onAdd: a, onDone: i }) {
-    let o = he(), l = a !== void 0, [s6, u] = (0, de.useState)(e6?.title ?? ""), [c, d] = (0, de.useState)(e6 ? fo(e6) : ""), f = (0, de.useRef)(null), p6 = (0, de.useRef)(null), v = (0, de.useRef)(null), y = (0, de.useRef)(false), g = (0, de.useRef)(null), m = () => {
+    let o = he(), l = a !== void 0, [s6, u] = (0, de.useState)(e6?.title ?? ""), [c, d] = (0, de.useState)(e6 ? fo(e6) : ""), f = (0, de.useRef)(null), p6 = (0, de.useRef)(null), v6 = (0, de.useRef)(null), y = (0, de.useRef)(false), g = (0, de.useRef)(null), m = () => {
       let [D, x] = [s6.trim(), c.trim()];
       return D ? { title: D, ...x ? { detail: x } : {} } : x ? { title: x } : null;
     }, h = (D = m()) => {
-      y.current || (y.current = true, !e6 && D === null ? g.current = null : e6 && D === null ? g.current = { title: e6.title, detail: fo(e6) } : D && (g.current = { title: D.title, detail: D.detail ?? "" }), Kc(p6.current), Kc(v.current), i(D));
+      y.current || (y.current = true, !e6 && D === null ? g.current = null : e6 && D === null ? g.current = { title: e6.title, detail: fo(e6) } : D && (g.current = { title: D.title, detail: D.detail ?? "" }), Kc(p6.current), Kc(v6.current), i(D));
     };
     zm(f, true, () => h()), (0, de.useEffect)(() => {
       let D = p6.current;
       D.focus(), D.setSelectionRange(D.value.length, D.value.length);
     }, []), (0, de.useEffect)(() => {
-      r6 && (Ql(p6.current), Ql(v.current));
+      r6 && (Ql(p6.current), Ql(v6.current));
     }, [r6]);
     let w4 = (D) => {
       if (D.key === "Escape") D.preventDefault(), e6 ? (u(e6.title), d(fo(e6)), h({ title: e6.title, detail: fo(e6) || void 0 })) : h(null);
       else if (D.key === "Enter" && !D.nativeEvent.isComposing) {
         D.preventDefault();
         let x = m();
-        a && x ? (a(x), u(""), d(""), Kc(p6.current), Kc(v.current), p6.current?.focus()) : h(x);
+        a && x ? (a(x), u(""), d(""), Kc(p6.current), Kc(v6.current), p6.current?.focus()) : h(x);
       }
     }, b = g.current ?? { title: s6, detail: c }, k = r6 || !!b.detail.trim(), L = (D, x, S, N, A) => (0, z.jsx)("textarea", { ref: D, rows: 1, className: x, "data-hidden": !l && !r6 ? "" : void 0, "aria-label": S, placeholder: S === o.listItem ? o.listAdd : o.listDetail, enterKeyHint: l ? "next" : "done", value: N, onKeyDown: w4, onChange: (P) => {
       A(P.target.value), Ql(P.target);
     } });
-    return (0, z.jsxs)("div", { ref: f, className: "file-list-editor", "data-lifted": r6 ? "" : void 0, "data-done": e6?.done ? "" : void 0, children: [(0, z.jsx)(p3, {}), t, l && (0, z.jsxs)("span", { "aria-hidden": "true", className: "file-list-lead", "data-gone": r6 || g.current ? "" : void 0, children: [(0, z.jsx)(v5, { size: 16 }), (0, z.jsx)("span", { className: "file-list-lead-check" })] }), (0, z.jsxs)("div", { className: "file-list-fields", children: [!l && (0, z.jsxs)("span", { "aria-hidden": "true", className: "file-list-ghost", children: [(0, z.jsx)("span", { className: "file-list-title", children: b.title }), b.detail.trim() && (0, z.jsx)("span", { className: "file-list-sub", children: b.detail })] }), L(p6, "file-list-field file-list-title", o.listItem, s6, u), (0, z.jsx)("div", { className: "file-list-detail", "data-open": k ? "" : void 0, children: (0, z.jsx)("div", { className: "file-list-detail-inner", children: L(v, "file-list-field file-list-sub", o.listDetail, c, d) }) })] }), n && (0, z.jsx)("span", { className: "file-list-fades-in", children: (0, z.jsx)(g3, { entries: n }) })] });
+    return (0, z.jsxs)("div", { ref: f, className: "file-list-editor", "data-lifted": r6 ? "" : void 0, "data-done": e6?.done ? "" : void 0, children: [(0, z.jsx)(p3, {}), t, l && (0, z.jsxs)("span", { "aria-hidden": "true", className: "file-list-lead", "data-gone": r6 || g.current ? "" : void 0, children: [(0, z.jsx)(v5, { size: 16 }), (0, z.jsx)("span", { className: "file-list-lead-check" })] }), (0, z.jsxs)("div", { className: "file-list-fields", children: [!l && (0, z.jsxs)("span", { "aria-hidden": "true", className: "file-list-ghost", children: [(0, z.jsx)("span", { className: "file-list-title", children: b.title }), b.detail.trim() && (0, z.jsx)("span", { className: "file-list-sub", children: b.detail })] }), L(p6, "file-list-field file-list-title", o.listItem, s6, u), (0, z.jsx)("div", { className: "file-list-detail", "data-open": k ? "" : void 0, children: (0, z.jsx)("div", { className: "file-list-detail-inner", children: L(v6, "file-list-field file-list-sub", o.listDetail, c, d) }) })] }), n && (0, z.jsx)("span", { className: "file-list-fades-in", children: (0, z.jsx)(g3, { entries: n }) })] });
   }
   function pN({ item: e6, check: t, open: r6, lifted: n, edits: a, onOpen: i, onClose: o }) {
     let l = he(), s6 = (0, de.useRef)(null), u = e6.photos, c = e6.photo ?? u[0], d = e6.note?.trim(), f = fa(e6) && !!(e6.price || e6.was || e6.rating !== void 0), p6 = fa(e6) ? d || e6.detail : fo(e6) || void 0;
@@ -14038,13 +14038,13 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
       };
       return document.addEventListener("keydown", g), () => document.removeEventListener("keydown", g);
     }, [n, o]);
-    let v = f3(e6.url), y = [...v ? [{ label: l.listOpenLink, href: v }] : [], ...a ? [{ label: l.listDelete, destructive: true, onSelect: () => o(() => a.remove(e6.id)) }] : []];
-    return (0, z.jsxs)("div", { ref: s6, className: "file-list-card", "data-lifted": n ? "" : void 0, "data-done": e6.done ? "" : void 0, "data-product": fa(e6) ? "" : void 0, children: [(0, z.jsx)(p3, {}), t, (0, z.jsxs)("div", { className: "file-list-stack", children: [(0, z.jsxs)("div", { className: "file-list-summary", "data-card": fa(e6) ? "" : void 0, children: [i && (0, z.jsx)("button", { type: "button", className: "file-list-hit", "aria-label": a ? l.listEdit(e6.title) : e6.title, "aria-expanded": n, onClick: i }), (0, z.jsxs)("span", { className: "file-list-text", children: [(0, z.jsx)("span", { className: "file-list-title file-list-held", children: e6.title }), f ? (0, z.jsxs)("span", { className: "file-list-sub file-list-fades file-list-price-line", children: [e6.price && (0, z.jsx)("span", { className: "file-list-price", children: e6.price }), e6.was && (0, z.jsx)("s", { className: "file-list-was", children: e6.was }), e6.rating !== void 0 && (0, z.jsx)(m3, { rating: e6.rating, reviews: e6.reviews })] }) : p6 && (0, z.jsx)("span", { className: "file-list-sub file-list-fades", "data-note": d && fa(e6) ? "" : void 0, children: p6 })] }), c && (0, z.jsx)("img", { className: "file-list-thumb file-list-fades", src: c.src, alt: "", style: kr(c) })] }), fa(e6) && (0, z.jsx)("div", { className: "file-list-reveal", children: (0, z.jsx)("div", { className: "file-list-reveal-inner", children: r6 && (0, z.jsx)(mN, { item: e6, photo: c, photos: u, link: v, twoLines: f || !!p6, menu: y, onNote: a ? (g) => a.update(e6.id, { note: g || null }) : void 0 }) }) })] })] });
+    let v6 = f3(e6.url), y = [...v6 ? [{ label: l.listOpenLink, href: v6 }] : [], ...a ? [{ label: l.listDelete, destructive: true, onSelect: () => o(() => a.remove(e6.id)) }] : []];
+    return (0, z.jsxs)("div", { ref: s6, className: "file-list-card", "data-lifted": n ? "" : void 0, "data-done": e6.done ? "" : void 0, "data-product": fa(e6) ? "" : void 0, children: [(0, z.jsx)(p3, {}), t, (0, z.jsxs)("div", { className: "file-list-stack", children: [(0, z.jsxs)("div", { className: "file-list-summary", "data-card": fa(e6) ? "" : void 0, children: [i && (0, z.jsx)("button", { type: "button", className: "file-list-hit", "aria-label": a ? l.listEdit(e6.title) : e6.title, "aria-expanded": n, onClick: i }), (0, z.jsxs)("span", { className: "file-list-text", children: [(0, z.jsx)("span", { className: "file-list-title file-list-held", children: e6.title }), f ? (0, z.jsxs)("span", { className: "file-list-sub file-list-fades file-list-price-line", children: [e6.price && (0, z.jsx)("span", { className: "file-list-price", children: e6.price }), e6.was && (0, z.jsx)("s", { className: "file-list-was", children: e6.was }), e6.rating !== void 0 && (0, z.jsx)(m3, { rating: e6.rating, reviews: e6.reviews })] }) : p6 && (0, z.jsx)("span", { className: "file-list-sub file-list-fades", "data-note": d && fa(e6) ? "" : void 0, children: p6 })] }), c && (0, z.jsx)("img", { className: "file-list-thumb file-list-fades", src: c.src, alt: "", style: kr(c) })] }), fa(e6) && (0, z.jsx)("div", { className: "file-list-reveal", children: (0, z.jsx)("div", { className: "file-list-reveal-inner", children: r6 && (0, z.jsx)(mN, { item: e6, photo: c, photos: u, link: v6, twoLines: f || !!p6, menu: y, onNote: a ? (g) => a.update(e6.id, { note: g || null }) : void 0 }) }) })] })] });
   }
   function mN({ item: e6, photo: t, photos: r6, link: n, twoLines: a, menu: i, onNote: o }) {
     let l = he(), [s6, u] = (0, de.useState)(e6.note ?? ""), [c, d] = (0, de.useState)(null), f = r6, p6 = (0, de.useRef)(null);
     (0, de.useEffect)(() => Ql(p6.current), []);
-    let v = e6.store ?? (n ? new URL(n).hostname : void 0), y = n && v ? (0, z.jsxs)("a", { className: "file-list-source", href: n, target: "_blank", rel: "noopener noreferrer", children: [l.viewAt(v), (0, z.jsx)(Rm, { size: 14 })] }) : v && (0, z.jsx)("span", { className: "file-list-source", children: v });
+    let v6 = e6.store ?? (n ? new URL(n).hostname : void 0), y = n && v6 ? (0, z.jsxs)("a", { className: "file-list-source", href: n, target: "_blank", rel: "noopener noreferrer", children: [l.viewAt(v6), (0, z.jsx)(Rm, { size: 14 })] }) : v6 && (0, z.jsx)("span", { className: "file-list-source", children: v6 });
     return (0, z.jsxs)("div", { className: "file-list-details", "data-two-lines": a ? "" : void 0, children: [(0, z.jsx)("div", { className: "file-list-copy", children: (0, z.jsxs)("div", { className: "file-list-body", children: [(0, z.jsxs)("div", { className: "file-list-head", children: [(0, z.jsx)("span", { className: "file-list-title file-list-swap", children: e6.title }), i.length > 0 && (0, z.jsx)("span", { className: "file-list-shows", children: (0, z.jsx)(g3, { entries: i }) })] }), (e6.price || e6.was || e6.rating !== void 0) && (0, z.jsxs)("div", { className: "file-list-group", children: [(e6.price || e6.was) && (0, z.jsxs)("span", { className: "file-list-price-line", children: [e6.price && (0, z.jsx)("span", { className: "file-list-price", children: e6.price }), e6.was && (0, z.jsx)("s", { className: "file-list-was", children: e6.was })] }), e6.rating !== void 0 && (0, z.jsx)("span", { className: "file-list-price-line", children: (0, z.jsx)(m3, { rating: e6.rating, reviews: e6.reviews }) })] }), (0, z.jsxs)("div", { className: "file-list-group file-list-words", children: [e6.detail && (0, z.jsx)("span", { className: "file-list-sub", children: e6.detail }), !o && e6.note && (0, z.jsx)("span", { className: "file-list-sub file-list-note", children: e6.note }), o && (0, z.jsx)("textarea", { ref: p6, rows: 1, className: "file-list-field file-list-note", "aria-label": l.listNote, placeholder: l.listNote, enterKeyHint: "done", value: s6, onChange: (g) => {
       u(g.target.value), Ql(g.target);
     }, onKeyDown: (g) => {
@@ -14067,8 +14067,8 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
         r6.current = null;
       }, d = () => {
         r6.current !== null && Math.abs(s6.scrollTop - r6.current) < 2 && c();
-        let f = s6.scrollHeight - s6.clientHeight, p6 = o(s6), v = p6[p6.length - 1] ?? 0;
-        a(f < 2 ? null : { atStart: s6.scrollTop < 2, atEnd: s6.scrollTop > Math.min(f, v) - 2 });
+        let f = s6.scrollHeight - s6.clientHeight, p6 = o(s6), v6 = p6[p6.length - 1] ?? 0;
+        a(f < 2 ? null : { atStart: s6.scrollTop < 2, atEnd: s6.scrollTop > Math.min(f, v6) - 2 });
       };
       d(), s6.addEventListener("scroll", d, { passive: true });
       for (let f of ts) s6.addEventListener(f, c, { passive: true });
@@ -14079,7 +14079,7 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
       };
     }, []);
     let l = (s6) => {
-      let u = i(), c = o(u), d = r6.current ?? u.scrollTop, f = s6 > 0 ? c.find((v) => v > d + 2) : [...c].reverse().find((v) => v < d - 2), p6 = Math.min(u.scrollHeight - u.clientHeight, Math.max(0, f ?? (s6 > 0 ? u.scrollHeight : 0)));
+      let u = i(), c = o(u), d = r6.current ?? u.scrollTop, f = s6 > 0 ? c.find((v6) => v6 > d + 2) : [...c].reverse().find((v6) => v6 < d - 2), p6 = Math.min(u.scrollHeight - u.clientHeight, Math.max(0, f ?? (s6 > 0 ? u.scrollHeight : 0)));
       r6.current = p6, u.scrollTo({ top: p6, behavior: "smooth" });
     };
     return (0, z.jsx)("div", { ref: t, className: "file-list-photo-arrows", children: n && (0, z.jsxs)(z.Fragment, { children: [(0, z.jsx)("button", { type: "button", className: "file-strip-arrow", "aria-label": e6.previousPhoto, disabled: n.atStart, onClick: () => l(-1), children: km }), (0, z.jsx)("button", { type: "button", className: "file-strip-arrow", "aria-label": e6.nextPhoto, disabled: n.atEnd, onClick: () => l(1), children: Em })] }) });
@@ -14137,8 +14137,8 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
     return !r6 || !n ? u3(e6, t) : e6.soldOut(r6.name, n) ? t.valuesSoldOut([n]) : e6.variant?.available ? t.inStock(n) : n;
   }
   function CN({ ratio: e6 = "portrait", number: t, pick: r6 = false, title: n, brand: a, price: i, photo: o, options: l, variants: s6, selection: u, footer: c, lang: d, dir: f }) {
-    let p6 = lm(d), v = l3({ price: i, photos: o ? [o] : [], options: l, variants: s6, selection: u }, {}, p6), y = o ?? v.photos[0], g = SN(v, p6);
-    return (0, Nt.jsxs)(y3, { ratio: e6, footer: c, lang: d, dir: f, className: "file-product-image", children: [(0, Nt.jsxs)("div", { className: "file-product-image-photo", children: [y ? (0, Nt.jsx)("img", { src: y.src, alt: y.alt, style: { ...kr(y), objectFit: "cover" } }) : (0, Nt.jsx)("span", { className: "file-product-empty", children: p6.noPhoto }), t !== void 0 && (0, Nt.jsx)("span", { className: r6 ? "file-product-image-tag is-pick" : "file-product-image-tag", children: t })] }), (0, Nt.jsxs)("div", { className: "file-product-image-copy", children: [a && (0, Nt.jsx)("span", { className: "file-product-brand", children: a }), (0, Nt.jsxs)("div", { className: "file-product-line", children: [(0, Nt.jsx)("span", { className: "file-product-name file-hover-underline", children: n }), v.price && (0, Nt.jsx)("span", { className: "file-product-price", children: (0, Nt.jsx)(Am, { price: v.price, listPrice: v.listPrice }) })] }), (v.swatches || g) && (0, Nt.jsxs)("div", { className: "file-product-image-variant", children: [(0, Nt.jsx)(_m, { view: v, limit: 6, label: true }), g && (0, Nt.jsx)("span", { className: "file-product-image-size", children: g })] })] })] });
+    let p6 = lm(d), v6 = l3({ price: i, photos: o ? [o] : [], options: l, variants: s6, selection: u }, {}, p6), y = o ?? v6.photos[0], g = SN(v6, p6);
+    return (0, Nt.jsxs)(y3, { ratio: e6, footer: c, lang: d, dir: f, className: "file-product-image", children: [(0, Nt.jsxs)("div", { className: "file-product-image-photo", children: [y ? (0, Nt.jsx)("img", { src: y.src, alt: y.alt, style: { ...kr(y), objectFit: "cover" } }) : (0, Nt.jsx)("span", { className: "file-product-empty", children: p6.noPhoto }), t !== void 0 && (0, Nt.jsx)("span", { className: r6 ? "file-product-image-tag is-pick" : "file-product-image-tag", children: t })] }), (0, Nt.jsxs)("div", { className: "file-product-image-copy", children: [a && (0, Nt.jsx)("span", { className: "file-product-brand", children: a }), (0, Nt.jsxs)("div", { className: "file-product-line", children: [(0, Nt.jsx)("span", { className: "file-product-name file-hover-underline", children: n }), v6.price && (0, Nt.jsx)("span", { className: "file-product-price", children: (0, Nt.jsx)(Am, { price: v6.price, listPrice: v6.listPrice }) })] }), (v6.swatches || g) && (0, Nt.jsxs)("div", { className: "file-product-image-variant", children: [(0, Nt.jsx)(_m, { view: v6, limit: 6, label: true }), g && (0, Nt.jsx)("span", { className: "file-product-image-size", children: g })] })] })] });
   }
   function DN(e6, t) {
     let r6 = e6.values.map(({ value: n }) => n);
@@ -14146,13 +14146,13 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
   }
   function NN({ caption: e6, products: t, rows: r6 }) {
     let n = he(), [a, i] = (0, w3.useState)(null), o = s3(t), l = t.findIndex((p6) => p6.number === a), s6 = o.some((p6) => p6.price), u = o.find((p6) => p6.swatches)?.swatches, c = o.map(sd).find((p6) => p6 !== void 0), d = [...s6 ? [{ key: "price", cells: o.map((p6) => ({ label: n.price, value: p6.price ? (0, Ce.jsx)(Am, { price: p6.price, listPrice: p6.listPrice }) : "\u2014", className: "file-product-price", quiet: true })) }] : [], ...u ? [{ key: "colors", cells: o.map((p6) => ({ label: n.plural((p6.swatches ?? u).name), value: p6.swatches ? DN(p6.swatches, n) : "\u2014" })) }] : [], ...c ? [{ key: "sizes", cells: o.map((p6) => {
-      let v = sd(p6), y = n.plural((v ?? c).name);
-      return { label: v && p6.swatch ? n.optionIn(y, p6.swatch) : y, value: (v && u3(p6, n)) ?? "\u2014" };
-    }) }] : [], ...r6.map((p6) => ({ key: `row:${p6.label}`, cells: p6.values.map((v, y) => ({ label: p6.label, value: (0, Ce.jsx)("bdi", { children: v }), className: p6.best === y ? "is-best" : void 0 })) }))], f = (p6, v) => ({ order: p6 * (d.length + 1) + v });
-    return (0, Ce.jsxs)(Ce.Fragment, { children: [(0, Ce.jsx)("div", { className: "file-table-scroll", role: "region", "aria-label": e6, tabIndex: 0, children: (0, Ce.jsxs)("table", { className: "file-table is-products is-stacking", style: { "--file-table-columns": t.length }, children: [(0, Ce.jsx)("caption", { className: "file-visually-hidden", children: e6 }), (0, Ce.jsx)("thead", { children: (0, Ce.jsx)("tr", { children: t.map((p6, v) => {
-      let y = o[v].photos[0];
-      return (0, Ce.jsxs)("th", { scope: "col", style: f(v, 0), children: [(0, Ce.jsx)("button", { type: "button", className: "file-product-toggle", "aria-haspopup": "dialog", "aria-label": n.view(p6.title), onClick: () => i(p6.number), children: (0, Ce.jsxs)("span", { className: "file-product-head", children: [(0, Ce.jsxs)("span", { className: "file-product-head-photo", children: [y ? (0, Ce.jsx)("img", { src: y.src, alt: y.alt, style: kr(y), loading: "lazy" }) : (0, Ce.jsx)("span", { className: "file-product-empty", children: n.noPhoto }), (0, Ce.jsx)(bd, { product: p6 })] }), (0, Ce.jsx)("span", { className: "file-product-name file-hover-underline", children: p6.title }), (p6.brand || p6.meta) && (0, Ce.jsx)("span", { className: "file-product-brand", children: [p6.brand, p6.meta].filter(Boolean).join(" \xB7 ") })] }) }), (0, Ce.jsx)(_m, { view: o[v], limit: 6, label: true, choose: o[v].choose })] }, p6.number);
-    }) }) }), (0, Ce.jsx)("tbody", { children: d.map((p6, v) => (0, Ce.jsx)("tr", { children: p6.cells.map((y, g) => (0, Ce.jsxs)("td", { className: y.className, style: f(g, v + 1), children: [(0, Ce.jsx)("span", { className: y.quiet ? "file-visually-hidden" : "file-cell-label", children: y.label }), y.value] }, g)) }, p6.key)) })] }) }), l >= 0 && (0, Ce.jsx)($m, { product: t[l], selection: o[l], onClose: () => i(null) })] });
+      let v6 = sd(p6), y = n.plural((v6 ?? c).name);
+      return { label: v6 && p6.swatch ? n.optionIn(y, p6.swatch) : y, value: (v6 && u3(p6, n)) ?? "\u2014" };
+    }) }] : [], ...r6.map((p6) => ({ key: `row:${p6.label}`, cells: p6.values.map((v6, y) => ({ label: p6.label, value: (0, Ce.jsx)("bdi", { children: v6 }), className: p6.best === y ? "is-best" : void 0 })) }))], f = (p6, v6) => ({ order: p6 * (d.length + 1) + v6 });
+    return (0, Ce.jsxs)(Ce.Fragment, { children: [(0, Ce.jsx)("div", { className: "file-table-scroll", role: "region", "aria-label": e6, tabIndex: 0, children: (0, Ce.jsxs)("table", { className: "file-table is-products is-stacking", style: { "--file-table-columns": t.length }, children: [(0, Ce.jsx)("caption", { className: "file-visually-hidden", children: e6 }), (0, Ce.jsx)("thead", { children: (0, Ce.jsx)("tr", { children: t.map((p6, v6) => {
+      let y = o[v6].photos[0];
+      return (0, Ce.jsxs)("th", { scope: "col", style: f(v6, 0), children: [(0, Ce.jsx)("button", { type: "button", className: "file-product-toggle", "aria-haspopup": "dialog", "aria-label": n.view(p6.title), onClick: () => i(p6.number), children: (0, Ce.jsxs)("span", { className: "file-product-head", children: [(0, Ce.jsxs)("span", { className: "file-product-head-photo", children: [y ? (0, Ce.jsx)("img", { src: y.src, alt: y.alt, style: kr(y), loading: "lazy" }) : (0, Ce.jsx)("span", { className: "file-product-empty", children: n.noPhoto }), (0, Ce.jsx)(bd, { product: p6 })] }), (0, Ce.jsx)("span", { className: "file-product-name file-hover-underline", children: p6.title }), (p6.brand || p6.meta) && (0, Ce.jsx)("span", { className: "file-product-brand", children: [p6.brand, p6.meta].filter(Boolean).join(" \xB7 ") })] }) }), (0, Ce.jsx)(_m, { view: o[v6], limit: 6, label: true, choose: o[v6].choose })] }, p6.number);
+    }) }) }), (0, Ce.jsx)("tbody", { children: d.map((p6, v6) => (0, Ce.jsx)("tr", { children: p6.cells.map((y, g) => (0, Ce.jsxs)("td", { className: y.className, style: f(g, v6 + 1), children: [(0, Ce.jsx)("span", { className: y.quiet ? "file-visually-hidden" : "file-cell-label", children: y.label }), y.value] }, g)) }, p6.key)) })] }) }), l >= 0 && (0, Ce.jsx)($m, { product: t[l], selection: o[l], onClose: () => i(null) })] });
   }
   function LN({ children: e6 }) {
     return (0, Lt.jsx)("div", { className: "file-recommendations", children: e6 });
@@ -14492,6 +14492,134 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
     "zebra": "data:image/png;base64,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"
   };
 
+  // src/audio-engine.ts
+  var IDLE = { id: "", text: "", accent: "us", source: "recording", state: "idle" };
+  var current = IDLE;
+  var token = 0;
+  var element = null;
+  var utterance = null;
+  var volume = 1;
+  var listeners = /* @__PURE__ */ new Set();
+  function emit(next) {
+    current = next;
+    listeners.forEach((listener) => {
+      try {
+        listener(next);
+      } catch {
+      }
+    });
+  }
+  function getPlayback() {
+    return current;
+  }
+  function onPlayback(listener) {
+    listeners.add(listener);
+    return () => {
+      listeners.delete(listener);
+    };
+  }
+  function setEngineVolume(next) {
+    volume = Math.min(1, Math.max(0, next));
+    if (element) element.volume = volume;
+    if (utterance) utterance.volume = volume;
+  }
+  function audio() {
+    if (!element) {
+      element = new Audio();
+      element.preload = "auto";
+      element.addEventListener("ended", () => {
+        if (current.state === "playing") emit({ ...current, state: "idle" });
+      });
+      element.addEventListener("error", () => {
+        if (current.source !== "recording") return;
+        const code = element && element.error ? element.error.code : 0;
+        const reason = code === 4 ? "\u0627\u0644\u0635\u064A\u063A\u0629 \u0645\u0634 \u0645\u062F\u0639\u0648\u0645\u0629 \u0641\u064A \u0627\u0644\u0645\u062A\u0635\u0641\u062D" : "\u0627\u0644\u0645\u0644\u0641 \u0627\u0644\u0635\u0648\u062A\u064A \u0645\u0634 \u0645\u0648\u062C\u0648\u062F";
+        emit({ ...current, state: "error", error: reason });
+      });
+      element.addEventListener("playing", () => {
+        if (current.state === "loading") emit({ ...current, state: "playing" });
+      });
+      element.volume = volume;
+    }
+    return element;
+  }
+  function stop() {
+    token += 1;
+    if (element) {
+      try {
+        element.pause();
+      } catch {
+      }
+      try {
+        element.removeAttribute("src");
+        element.load();
+      } catch {
+      }
+    }
+    if (typeof window !== "undefined" && "speechSynthesis" in window) {
+      try {
+        window.speechSynthesis.cancel();
+      } catch {
+      }
+    }
+    utterance = null;
+    if (current.state !== "idle") emit({ ...IDLE, accent: current.accent });
+  }
+  async function playRecording(text, url, accent) {
+    stop();
+    const mine = token;
+    emit({ id: text, text, accent, source: "recording", state: "loading" });
+    const el = audio();
+    try {
+      el.src = url;
+      el.volume = volume;
+      await el.play();
+      if (mine !== token) return false;
+      emit({ id: text, text, accent, source: "recording", state: "playing" });
+      return true;
+    } catch (err) {
+      if (mine !== token) return false;
+      const message = err instanceof Error && err.name === "NotAllowedError" ? "\u0627\u0644\u0645\u062A\u0635\u0641\u062D \u0645\u0646\u0639 \u0627\u0644\u062A\u0634\u063A\u064A\u0644 \u0627\u0644\u062A\u0644\u0642\u0627\u0626\u064A\u060C \u062F\u0648\u0633 \u062A\u0627\u0646\u064A" : "\u0627\u0644\u0645\u0644\u0641 \u0627\u0644\u0635\u0648\u062A\u064A \u0645\u0634 \u0631\u0627\u0636\u064A \u064A\u0634\u062A\u063A\u0644";
+      emit({ id: text, text, accent, source: "recording", state: "error", error: message });
+      return false;
+    }
+  }
+  function reportError2(text, accent, message) {
+    stop();
+    emit({ id: text, text, accent, source: "recording", state: "error", error: message });
+  }
+  function speakText(text, accent, rate, voice, lang) {
+    stop();
+    if (typeof window === "undefined" || !("speechSynthesis" in window)) {
+      emit({ id: text, text, accent, source: "voice", state: "error", error: "\u0627\u0644\u0645\u062A\u0635\u0641\u062D \u0645\u0627\u0641\u064A\u0647\u0648\u0634 \u0635\u0648\u062A" });
+      return false;
+    }
+    const synth = window.speechSynthesis;
+    const next = new SpeechSynthesisUtterance(text);
+    next.lang = voice?.lang || lang;
+    if (voice) next.voice = voice;
+    next.rate = rate;
+    next.volume = volume;
+    next.pitch = 1;
+    const mine = token;
+    next.onstart = () => {
+      if (mine === token) emit({ id: text, text, accent, source: "voice", state: "playing" });
+    };
+    next.onend = () => {
+      if (mine === token) emit({ ...IDLE, accent });
+    };
+    next.onerror = (event) => {
+      if (mine !== token) return;
+      const code = event.error;
+      if (code === "interrupted" || code === "canceled") return;
+      emit({ id: text, text, accent, source: "voice", state: "error", error: "\u0635\u0648\u062A \u0627\u0644\u0645\u062A\u0635\u0641\u062D \u0645\u0627\u0642\u062F\u0631\u0634 \u064A\u0646\u0637\u0642 \u0627\u0644\u0643\u0644\u0645\u0629" });
+    };
+    utterance = next;
+    emit({ id: text, text, accent, source: "voice", state: "loading" });
+    synth.speak(next);
+    return true;
+  }
+
   // src/speech.ts
   var ACCENT_KEY = "read-english.accent";
   var currentAccent = "us";
@@ -14513,6 +14641,7 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
     };
   }
   function setAccent(next) {
+    if (next !== currentAccent) stop();
     currentAccent = next;
     try {
       window.localStorage.setItem(ACCENT_KEY, next);
@@ -14587,59 +14716,71 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
   }
   function speak(text, rate = 0.85, accent = currentAccent) {
     const file = recordingFor(text, accent);
-    if (file) return playRecording(file);
-    if (!speechSupported) return false;
-    const synth = window.speechSynthesis;
+    if (file) {
+      void playRecording(text, file, accent);
+      return true;
+    }
+    if (!speechSupported) {
+      reportError2(text, accent, "\u0627\u0644\u0645\u062A\u0635\u0641\u062D \u0645\u0627\u0641\u064A\u0647\u0648\u0634 \u0635\u0648\u062A\u060C \u0648\u0627\u0644\u0643\u0644\u0645\u0629 \u062F\u064A \u0645\u0627\u0644\u0647\u0627\u0634 \u062A\u0633\u062C\u064A\u0644");
+      return false;
+    }
     if (!chosen) chosen = chooseVoice();
     if (!chosenUs || !chosenUk) refreshAccents();
     const voice = accent === "uk" ? chosenUk || chosen : chosenUs || chosen;
-    const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = voice?.lang || (accent === "uk" ? "en-GB" : "en-US");
-    if (voice) utterance.voice = voice;
-    utterance.rate = rate;
-    utterance.volume = volume;
-    utterance.pitch = 1;
-    synth.cancel();
-    window.setTimeout(() => {
-      synth.speak(utterance);
-    }, 60);
-    return true;
+    return speakText(text, accent, rate, voice, accent === "uk" ? "en-GB" : "en-US");
+  }
+  function stopAudio() {
+    stop();
   }
   var VOLUME_KEY = "read-english.volume";
   var recordings = null;
   var recordingsPromise = null;
-  var volume = 1;
+  var volume2 = 1;
   var player = null;
   function initVolume() {
     try {
       const raw = window.localStorage.getItem(VOLUME_KEY);
       const n = raw === null ? NaN : Number(raw);
-      if (Number.isFinite(n)) volume = Math.min(1, Math.max(0, n));
+      if (Number.isFinite(n)) volume2 = Math.min(1, Math.max(0, n));
     } catch {
     }
   }
   function getVolume() {
-    return volume;
+    return volume2;
   }
   var volumeListeners = /* @__PURE__ */ new Set();
   function setVolume(next) {
-    volume = Math.min(1, Math.max(0, next));
+    volume2 = Math.min(1, Math.max(0, next));
+    setEngineVolume(volume2);
     try {
-      window.localStorage.setItem(VOLUME_KEY, String(volume));
+      window.localStorage.setItem(VOLUME_KEY, String(volume2));
     } catch {
     }
-    if (player) player.volume = volume;
+    if (player) player.volume = volume2;
     volumeListeners.forEach((listener) => {
       try {
-        listener(volume);
+        listener(volume2);
       } catch {
       }
     });
+  }
+  var recordingsListeners = /* @__PURE__ */ new Set();
+  function onRecordingsChange(listener) {
+    recordingsListeners.add(listener);
+    return () => {
+      recordingsListeners.delete(listener);
+    };
   }
   function loadRecordings() {
     if (recordings || recordingsPromise) return;
     recordingsPromise = fetch("recordings.json").then((r6) => r6.json()).then((data) => {
       recordings = data;
+      recordingsListeners.forEach((listener) => {
+        try {
+          listener();
+        } catch {
+        }
+      });
     }).catch(() => {
       recordings = {};
     });
@@ -14658,19 +14799,6 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
   }
   function hasRecording(text, accent = currentAccent) {
     return recordingFor(text, accent) !== null;
-  }
-  function playRecording(url) {
-    try {
-      if (!player) player = new Audio();
-      player.pause();
-      player.src = url;
-      player.volume = volume;
-      void player.play().catch(() => {
-      });
-      return true;
-    } catch {
-      return false;
-    }
   }
 
   // kit-shim:react/jsx-runtime
@@ -14704,9 +14832,7 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
     speak(entry.nameEn, 0.8, accent);
   }
   function playWord(word, accent) {
-    const file = recordingFor(word, accent);
-    if (file) playRecording(file);
-    else speak(word, 0.8, accent);
+    speak(word, 0.8, accent);
   }
   function artFor(word) {
     const art = ILLUSTRATIONS[word];
@@ -15054,7 +15180,7 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
   // src/data/helpers.ts
   var w = (en2, ar2, note) => ({ en: en2, ar: ar2, note });
   var r = (glyph, sound, example, extra = {}) => ({ glyph, sound, example, ...extra });
-  var q = (audio, options, why) => ({ audio, options, answer: audio, why });
+  var q = (audio2, options, why) => ({ audio: audio2, options, answer: audio2, why });
   var s = (en2, ar2, note) => ({ en: en2, ar: ar2, note });
   var p = (a, b, why) => ({ a, b, why });
 
@@ -18514,14 +18640,14 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
   var exs = null;
   var credits = null;
   var keys = null;
-  var listeners = /* @__PURE__ */ new Set();
+  var listeners2 = /* @__PURE__ */ new Set();
   function notify() {
-    for (const listener of listeners) listener();
+    for (const listener of listeners2) listener();
   }
   function onDictChange(listener) {
-    listeners.add(listener);
+    listeners2.add(listener);
     return () => {
-      listeners.delete(listener);
+      listeners2.delete(listener);
     };
   }
   function parseDefs() {
@@ -20912,6 +21038,709 @@ Public License instead of this License.`;
     ] });
   }
 
+  // src/sounds.ts
+  var GROUP_LABEL = {
+    short: "\u062D\u0631\u0643\u0627\u062A \u0642\u0635\u064A\u0631\u0629",
+    long: "\u062D\u0631\u0643\u0627\u062A \u0637\u0648\u064A\u0644\u0629",
+    diphthong: "\u062D\u0631\u0643\u0627\u062A \u0645\u0632\u062F\u0648\u062C\u0629",
+    consonant: "\u0633\u0648\u0627\u0643\u0646"
+  };
+  var GROUP_NOTE = {
+    short: "\u0635\u0648\u062A \u0642\u0635\u064A\u0631\u060C \u0645\u0646 \u063A\u064A\u0631 \u0645\u062F.",
+    long: "\u0635\u0648\u062A \u0645\u0645\u062F\u0648\u062F\u060C \u062E\u062F \u0648\u0642\u062A\u0643 \u0641\u064A\u0647.",
+    diphthong: "\u062D\u0631\u0643\u062A\u064A\u0646 \u0641\u064A \u0646\u064E\u0641\u064E\u0633 \u0648\u0627\u062D\u062F.",
+    consonant: "\u0633\u0627\u0643\u0646 \u0648\u0627\u062D\u062F\u060C \u0644\u0648\u062D\u062F\u0647."
+  };
+  var v = (word, ar2) => ({ word, ar: ar2, voice: true });
+  var SOUNDS = [
+    // ---- short vowels ----
+    {
+      id: "i-short",
+      ipa: "/\u026A/",
+      group: "short",
+      how: "\u0628\u064A\u0646 \u0627\u0644\u0643\u0633\u0631\u0629 \u0648\u0627\u0644\u0641\u062A\u062D\u0629\u060C \u0642\u0635\u064A\u0631 \u0648\u0633\u0631\u064A\u0639. \u0645\u0634 /i\u02D0/ \u0627\u0644\u0637\u0648\u064A\u0644\u0629.",
+      anchor: "\u0642\u0650\u0644\u0651\u0629",
+      verified: false,
+      examples: [{ word: "big", ar: "\u0643\u0628\u064A\u0631" }, { word: "fish", ar: "\u0633\u0645\u0643\u0629" }, { word: "milk", ar: "\u0644\u0628\u0646" }, { word: "city", ar: "\u0645\u062F\u064A\u0646\u0629" }]
+    },
+    {
+      id: "e-short",
+      ipa: "/e/",
+      group: "short",
+      how: '\u0641\u062A\u062D\u0629 \u0645\u062A\u0648\u0633\u0637\u0629\u060C \u0632\u064A \u0623\u0648\u0644 "\u0628\u0650\u062F" \u0641\u064A \u0627\u0644\u0645\u0635\u0631\u064A \u0644\u0648 \u0633\u0643\u0646\u062A \u0622\u062E\u0631\u0647\u0627.',
+      anchor: "\u0628\u0650\u0646\u062A",
+      verified: false,
+      examples: [{ word: "bed", ar: "\u0633\u0631\u064A\u0631" }, { word: "red", ar: "\u0623\u062D\u0645\u0631" }, { word: "egg", ar: "\u0628\u064A\u0636\u0629" }, { word: "desk", ar: "\u0645\u0643\u062A\u0628" }]
+    },
+    {
+      id: "ae",
+      ipa: "/\xE6/",
+      group: "short",
+      how: "\u0628\u064A\u0646 \u0627\u0644\u0641\u062A\u062D\u0629 \u0648\u0627\u0644\u0643\u0633\u0631\u0629\u060C \u0627\u0641\u062A\u062D \u0628\u0642\u0643 \u0623\u0643\u062A\u0631 \u0645\u0646 /e/ \u0648\u062E\u0644\u064A \u0627\u0644\u0635\u0648\u062A \u0645\u0646 \u0642\u062F\u0627\u0645.",
+      anchor: "\u0628\u064E\u0627\u0628 \u0645\u0641\u062A\u0648\u062D",
+      verified: false,
+      examples: [{ word: "cat", ar: "\u0642\u0637\u0629" }, { word: "bag", ar: "\u0634\u0646\u0637\u0629" }, { word: "hat", ar: "\u0642\u0628\u0639\u0629" }, { word: "jam", ar: "\u0645\u0631\u0628\u0649" }]
+    },
+    {
+      id: "u-short",
+      ipa: "/\u028C/",
+      group: "short",
+      how: '\u0641\u062A\u062D\u0629 \u0642\u0635\u064A\u0631\u0629 \u0645\u0646 \u0648\u0633\u0637 \u0628\u0642\u0643\u060C \u0632\u064A "\u0623\u064E\u0644\u064E\u0641" \u0645\u0646 \u063A\u064A\u0631 \u0645\u062F.',
+      anchor: "\u0623\u064E\u0644\u0650\u0641",
+      verified: false,
+      examples: [{ word: "cup", ar: "\u0643\u0648\u0628\u0627\u064A\u0629" }, { word: "cut", ar: "\u064A\u0642\u0637\u0639" }, { word: "bus", ar: "\u0623\u062A\u0648\u0628\u064A\u0633" }, { word: "come", ar: "\u062A\u0639\u0627\u0644\u0649" }]
+    },
+    {
+      id: "o-short",
+      ipa: "/\u0252/",
+      group: "short",
+      how: "\u0641\u062A\u062D\u0629 \u0645\u062F\u0648\u0631\u0629 \u0642\u0635\u064A\u0631\u0629. \u0627\u0644\u0623\u0645\u0631\u064A\u0643\u064A\u0629 \u0628\u062A\u0637\u0648\u0644\u0647\u0627 \u0644\u0640 /\u0251\u02D0/.",
+      anchor: "\u0628\u064F\u0637",
+      verified: false,
+      note: "\u0623\u0645\u0631\u064A\u0643\u064A: /\u0251\u02D0/ \u2014 hot \u062A\u0628\u0642\u0649 /h\u0251\u02D0t/.",
+      examples: [{ word: "hot", ar: "\u0633\u062E\u0646" }, { word: "box", ar: "\u0639\u0644\u0628\u0629" }, { word: "dog", ar: "\u0643\u0644\u0628" }, { word: "coffee", ar: "\u0642\u0647\u0648\u0629" }]
+    },
+    {
+      id: "oo-short",
+      ipa: "/\u028A/",
+      group: "short",
+      how: "\u0648\u0627\u0648 \u0642\u0635\u064A\u0631\u0629\u060C \u0645\u0646 \u063A\u064A\u0631 \u0645\u0627 \u062A\u0645\u062F \u0627\u0644\u0634\u0641\u0627\u064A\u0641.",
+      anchor: "\u0643\u064F\u0648\u0628",
+      verified: false,
+      examples: [{ word: "book", ar: "\u0643\u062A\u0627\u0628" }, { word: "good", ar: "\u0643\u0648\u064A\u0633" }]
+    },
+    {
+      id: "schwa",
+      ipa: "/\u0259/",
+      group: "short",
+      how: "\u0623\u0636\u0639\u0641 \u0635\u0648\u062A \u0641\u064A \u0627\u0644\u0625\u0646\u062C\u0644\u064A\u0632\u064A: \u0645\u0642\u0637\u0639 \u0645\u0634 \u0645\u062A\u0634\u062F\u062F \u0628\u064A\u062A\u0642\u0627\u0644 \u0633\u0631\u064A\u0639 \u0648\u062E\u0641\u064A\u0641.",
+      anchor: "\u0623\u064E",
+      verified: false,
+      examples: [{ word: "under", ar: "\u062A\u062D\u062A" }, { word: "dinner", ar: "\u0639\u0634\u0627" }]
+    },
+    // ---- long vowels ----
+    {
+      id: "ee",
+      ipa: "/i\u02D0/",
+      group: "long",
+      how: '\u0643\u0633\u0631\u0629 \u0645\u0645\u062F\u0648\u062F\u0629\u060C \u0632\u064A "\u0641\u0650\u064A\u0644".',
+      anchor: "\u0641\u0650\u064A\u0644",
+      verified: false,
+      examples: [{ word: "key", ar: "\u0645\u0641\u062A\u0627\u062D" }, v("see", "\u064A\u0634\u0648\u0641"), v("need", "\u0645\u062D\u062A\u0627\u062C")]
+    },
+    {
+      id: "ar",
+      ipa: "/\u0251\u02D0/",
+      group: "long",
+      how: '\u0623\u0644\u0641 \u0645\u0645\u062F\u0648\u062F\u0629 \u0645\u0646 \u0648\u0631\u0627\u060C \u0632\u064A "\u0628\u064E\u0627\u0628".',
+      anchor: "\u0628\u064E\u0627\u0628",
+      verified: false,
+      note: "\u0627\u0644\u0623\u0645\u0631\u064A\u0643\u064A \u0628\u064A\u0642\u0648\u0644\u0647\u0627 \u0623\u0642\u0635\u0631 \u0648\u0645\u0639 /r/ \u0648\u0627\u0636\u062D\u0629.",
+      examples: [{ word: "car", ar: "\u0639\u0631\u0628\u064A\u0629" }, { word: "dark", ar: "\u0636\u0644\u0645\u0629" }]
+    },
+    {
+      id: "or",
+      ipa: "/\u0254\u02D0/",
+      group: "long",
+      how: '\u0648\u0627\u0648 \u0645\u0645\u062F\u0648\u062F\u0629 \u0645\u062F\u0648\u0631\u0629\u060C \u0632\u064A "\u0646\u064F\u0648\u0631".',
+      anchor: "\u0646\u064F\u0648\u0631",
+      verified: false,
+      examples: [{ word: "ball", ar: "\u0643\u0648\u0631\u0629" }, { word: "door", ar: "\u0628\u0627\u0628" }]
+    },
+    {
+      id: "oo-long",
+      ipa: "/u\u02D0/",
+      group: "long",
+      how: "\u0648\u0627\u0648 \u0645\u0645\u062F\u0648\u062F\u0629\u060C \u0627\u0644\u0634\u0641\u0627\u064A\u0641 \u0645\u062F\u0648\u0631\u0629 \u0644\u0642\u062F\u0627\u0645.",
+      anchor: "\u0633\u064F\u0648\u0642",
+      verified: false,
+      examples: [{ word: "food", ar: "\u0623\u0643\u0644" }, v("school", "\u0645\u062F\u0631\u0633\u0629"), v("room", "\u0623\u0648\u0636\u0629")]
+    },
+    {
+      id: "er",
+      ipa: "/\u025C\u02D0/",
+      group: "long",
+      how: "\u0635\u0648\u062A \u0628\u064A\u0646 \u0627\u0644\u0641\u062A\u062D\u0629 \u0648\u0627\u0644\u0636\u0645\u0629\u060C \u0645\u0645\u062F\u0648\u062F\u060C \u0645\u0646 \u063A\u064A\u0631 /r/ \u0641\u064A \u0627\u0644\u0628\u0631\u064A\u0637\u0627\u0646\u064A.",
+      anchor: "\u0623\u064F\u0648\u0631",
+      verified: false,
+      note: "\u0628\u0631\u064A\u0637\u0627\u0646\u064A: /\u025C\u02D0/ \u0645\u0646 \u063A\u064A\u0631 \u0631. \u0623\u0645\u0631\u064A\u0643\u064A: /\u025D\u02D0/ \u0641\u064A\u0647\u0627 \u0631.",
+      examples: [v("girl", "\u0628\u0646\u062A"), v("bird", "\u0639\u0635\u0641\u0648\u0631\u0629"), v("nurse", "\u0645\u0645\u0631\u0636\u0629")]
+    },
+    // ---- diphthongs ----
+    {
+      id: "ei",
+      ipa: "/e\u026A/",
+      group: "diphthong",
+      how: '\u062A\u0628\u062F\u0623 /e/ \u0648\u062A\u0646\u062A\u0647\u064A /\u026A/\u060C \u0632\u064A "\u0628\u0650\u064A\u062A" \u0628\u0627\u0644\u0639\u0627\u0645\u064A\u0629.',
+      anchor: "\u0628\u0650\u064A\u062A",
+      verified: false,
+      examples: [{ word: "day", ar: "\u064A\u0648\u0645" }, { word: "game", ar: "\u0644\u0639\u0628\u0629" }, { word: "gate", ar: "\u0628\u0648\u0627\u0628\u0629" }]
+    },
+    {
+      id: "ai",
+      ipa: "/a\u026A/",
+      group: "diphthong",
+      how: '\u062A\u0628\u062F\u0623 /a/ \u0645\u0641\u062A\u0648\u062D\u0629 \u0648\u062A\u0646\u062A\u0647\u064A /\u026A/\u060C \u0632\u064A "\u0628\u064E\u064A\u0652\u062A".',
+      anchor: "\u0628\u064E\u064A\u0652\u062A",
+      verified: false,
+      examples: [{ word: "ice", ar: "\u062A\u0644\u062C" }, { word: "light", ar: "\u0646\u0648\u0631" }, { word: "time", ar: "\u0648\u0642\u062A" }, { word: "my", ar: "\u0628\u062A\u0627\u0639\u064A" }]
+    },
+    {
+      id: "ou",
+      ipa: "/\u0259\u028A/",
+      group: "diphthong",
+      how: "\u062A\u0628\u062F\u0623 /\u0259/ \u0648\u062A\u0646\u062A\u0647\u064A /\u028A/. \u0627\u0644\u0623\u0645\u0631\u064A\u0643\u064A \u0628\u064A\u0628\u062F\u0623\u0647\u0627 /o\u028A/.",
+      anchor: "\u0644\u064E\u0648",
+      verified: false,
+      note: "\u0628\u0631\u064A\u0637\u0627\u0646\u064A: /\u0259\u028A/. \u0623\u0645\u0631\u064A\u0643\u064A: /o\u028A/.",
+      examples: [{ word: "go", ar: "\u064A\u0631\u0648\u062D" }, { word: "cold", ar: "\u0628\u0631\u062F" }, { word: "coat", ar: "\u0628\u0627\u0644\u0637\u0648" }, { word: "phone", ar: "\u062A\u0644\u064A\u0641\u0648\u0646" }]
+    },
+    {
+      id: "au",
+      ipa: "/a\u028A/",
+      group: "diphthong",
+      how: '\u062A\u0628\u062F\u0623 /a/ \u0648\u062A\u0646\u062A\u0647\u064A /\u028A/\u060C \u0632\u064A "\u0644\u064E\u0648" \u0645\u0641\u062A\u0648\u062D\u0629.',
+      anchor: "\u0644\u064E\u0648",
+      verified: false,
+      examples: [v("now", "\u062F\u0644\u0648\u0642\u062A\u064A"), v("house", "\u0628\u064A\u062A"), v("mouth", "\u0628\u0642")]
+    },
+    {
+      id: "oi",
+      ipa: "/\u0254\u026A/",
+      group: "diphthong",
+      how: "\u062A\u0628\u062F\u0623 /\u0254/ \u0648\u062A\u0646\u062A\u0647\u064A /\u026A/.",
+      anchor: "\u0644\u064F\u064A",
+      verified: false,
+      examples: [v("boy", "\u0648\u0644\u062F"), v("coin", "\u0639\u0645\u0644\u0629"), v("voice", "\u0635\u0648\u062A")]
+    },
+    // ---- consonants ----
+    {
+      id: "p",
+      ipa: "/p/",
+      group: "consonant",
+      how: "\u0634\u0641\u062A\u064A\u0646 \u0645\u0642\u0641\u0648\u0644\u064A\u0646 \u0648\u0628\u0639\u062F\u064A\u0646 \u0646\u0641\u0633. \u0627\u0644\u0639\u0631\u0628\u064A \u0645\u0627\u0641\u064A\u0647\u0648\u0634 /p/\u060C \u0641\u062E\u062F \u0628\u0627\u0644\u0643 \u0645\u0646 /b/.",
+      anchor: "\u0628 \u0645\u0646 \u063A\u064A\u0631 \u0635\u0648\u062A",
+      verified: false,
+      examples: [{ word: "pat", ar: "\u064A\u0631\u0628\u062A" }, { word: "apple", ar: "\u062A\u0641\u0627\u062D\u0629" }, { word: "cup", ar: "\u0643\u0648\u0628\u0627\u064A\u0629" }]
+    },
+    {
+      id: "b",
+      ipa: "/b/",
+      group: "consonant",
+      how: "\u0632\u064A \u0627\u0644\u0628\u0627\u0621 \u0628\u0627\u0644\u0638\u0628\u0637\u060C \u0628\u0633 \u0627\u0644\u0634\u0641\u062A\u064A\u0646 \u0628\u064A\u062A\u0642\u0641\u0644\u0648\u0627 \u0623\u0642\u0648\u0649.",
+      anchor: "\u0628\u064E\u0627\u0628",
+      verified: false,
+      examples: [{ word: "bat", ar: "\u062E\u0641\u0627\u0634" }, { word: "bag", ar: "\u0634\u0646\u0637\u0629" }, { word: "big", ar: "\u0643\u0628\u064A\u0631" }, { word: "book", ar: "\u0643\u062A\u0627\u0628" }]
+    },
+    {
+      id: "t",
+      ipa: "/t/",
+      group: "consonant",
+      how: "\u0632\u064A \u0627\u0644\u062A\u0627\u0621\u060C \u0644\u0633\u0627\u0646\u0643 \u0639\u0644\u0649 \u0627\u0644\u0644\u062B\u0629 \u0627\u0644\u0644\u064A \u0648\u0631\u0627 \u0627\u0644\u0633\u0646\u0627\u0646 \u0627\u0644\u0639\u0644\u064A\u0627.",
+      anchor: "\u062A\u064E\u0645\u0652\u0631",
+      verified: false,
+      examples: [{ word: "time", ar: "\u0648\u0642\u062A" }, { word: "at", ar: "\u0641\u064A" }, { word: "cat", ar: "\u0642\u0637\u0629" }]
+    },
+    {
+      id: "d",
+      ipa: "/d/",
+      group: "consonant",
+      how: "\u0632\u064A \u0627\u0644\u062F\u0627\u0644.",
+      anchor: "\u062F\u064E\u0627\u0631",
+      verified: false,
+      examples: [{ word: "day", ar: "\u064A\u0648\u0645" }, { word: "dog", ar: "\u0643\u0644\u0628" }, { word: "door", ar: "\u0628\u0627\u0628" }, { word: "desk", ar: "\u0645\u0643\u062A\u0628" }]
+    },
+    {
+      id: "k",
+      ipa: "/k/",
+      group: "consonant",
+      how: "\u0632\u064A \u0627\u0644\u0643\u0627\u0641 \u0627\u0644\u0645\u0635\u0631\u064A\u0629\u060C \u0645\u0646 \u0648\u0631\u0627 \u0627\u0644\u0641\u0645.",
+      anchor: "\u0643\u064E\u0644\u0628",
+      verified: false,
+      examples: [{ word: "cat", ar: "\u0642\u0637\u0629" }, { word: "key", ar: "\u0645\u0641\u062A\u0627\u062D" }, { word: "cold", ar: "\u0628\u0631\u062F" }, { word: "book", ar: "\u0643\u062A\u0627\u0628" }]
+    },
+    {
+      id: "g",
+      ipa: "/\u0261/",
+      group: "consonant",
+      how: "\u0632\u064A \u0627\u0644\u062C\u064A\u0645 \u0627\u0644\u0645\u0635\u0631\u064A\u0629 (g)\u060C \u0645\u0646 \u0627\u0644\u062D\u0644\u0642.",
+      anchor: "\u062C\u064E\u0645\u064E\u0644",
+      verified: false,
+      examples: [{ word: "game", ar: "\u0644\u0639\u0628\u0629" }, { word: "gate", ar: "\u0628\u0648\u0627\u0628\u0629" }, { word: "go", ar: "\u064A\u0631\u0648\u062D" }, { word: "goat", ar: "\u0639\u0646\u0632\u0629" }]
+    },
+    {
+      id: "f",
+      ipa: "/f/",
+      group: "consonant",
+      how: "\u0632\u064A \u0627\u0644\u0641\u0627\u0621: \u0627\u0644\u0633\u0646\u0627\u0646 \u0627\u0644\u0639\u0644\u064A\u0627 \u0639\u0644\u0649 \u0627\u0644\u0634\u0641\u0629 \u0627\u0644\u0633\u0641\u0644\u0649.",
+      anchor: "\u0641\u0650\u064A\u0644",
+      verified: false,
+      examples: [{ word: "fat", ar: "\u0633\u0645\u064A\u0646" }, { word: "fine", ar: "\u0643\u0648\u064A\u0633" }, { word: "fish", ar: "\u0633\u0645\u0643\u0629" }, { word: "phone", ar: "\u062A\u0644\u064A\u0641\u0648\u0646" }]
+    },
+    {
+      id: "v",
+      ipa: "/v/",
+      group: "consonant",
+      how: "\u0632\u064A \u0627\u0644\u0641\u0627\u0621 \u0628\u0633 \u0628\u0635\u0648\u062A \u0645\u0646 \u0627\u0644\u0632\u0648\u0631. \u0627\u0644\u0639\u0631\u0628\u064A \u0645\u0627\u0641\u064A\u0647\u0648\u0634\u060C \u0645\u062A\u0642\u0648\u0644\u0634 /f/.",
+      anchor: "\u0641 \u0628\u0635\u0648\u062A",
+      verified: false,
+      examples: [{ word: "van", ar: "\u0639\u0631\u0628\u064A\u0629 \u0646\u0642\u0644" }]
+    },
+    {
+      id: "s",
+      ipa: "/s/",
+      group: "consonant",
+      how: "\u0632\u064A \u0627\u0644\u0633\u064A\u0646.",
+      anchor: "\u0633\u064E\u0644\u0627\u0645",
+      verified: false,
+      examples: [{ word: "city", ar: "\u0645\u062F\u064A\u0646\u0629" }, { word: "bus", ar: "\u0623\u062A\u0648\u0628\u064A\u0633" }, { word: "ice", ar: "\u062A\u0644\u062C" }]
+    },
+    {
+      id: "z",
+      ipa: "/z/",
+      group: "consonant",
+      how: "\u0632\u064A \u0627\u0644\u0633\u064A\u0646 \u0628\u0633 \u0628\u0635\u0648\u062A \u0645\u0646 \u0627\u0644\u0632\u0648\u0631.",
+      anchor: "\u0632\u064E\u0645\u0627\u0646",
+      verified: false,
+      examples: [v("zoo", "\u062D\u062F\u064A\u0642\u0629 \u062D\u064A\u0648\u0627\u0646"), v("easy", "\u0633\u0647\u0644"), v("nose", "\u0645\u0646\u0627\u062E\u064A\u0631")]
+    },
+    {
+      id: "sh",
+      ipa: "/\u0283/",
+      group: "consonant",
+      how: "\u0632\u064A \u0627\u0644\u0634\u064A\u0646.",
+      anchor: "\u0634\u064E\u0645\u0633",
+      verified: false,
+      examples: [v("ship", "\u0633\u0641\u064A\u0646\u0629"), v("she", "\u0647\u064A"), v("fish", "\u0633\u0645\u0643\u0629")]
+    },
+    {
+      id: "ch",
+      ipa: "/t\u0283/",
+      group: "consonant",
+      how: '\u0632\u064A "\u062A\u0634" \u0641\u064A \u0627\u0644\u0643\u0644\u0627\u0645 \u0627\u0644\u0645\u0635\u0631\u064A.',
+      anchor: "\u062A\u0634",
+      verified: false,
+      examples: [v("chair", "\u0643\u0631\u0633\u064A"), v("teacher", "\u0645\u062F\u0631\u0633"), v("watch", "\u064A\u062A\u0641\u0631\u062C")]
+    },
+    {
+      id: "j",
+      ipa: "/d\u0292/",
+      group: "consonant",
+      how: "\u0632\u064A \u0627\u0644\u062C\u064A\u0645 \u0627\u0644\u0645\u0635\u0631\u064A\u0629 \u0627\u0644\u0642\u0648\u064A\u0629 (\u062C).",
+      anchor: "\u062C\u064E\u0645\u0644",
+      verified: false,
+      examples: [{ word: "jam", ar: "\u0645\u0631\u0628\u0649" }, { word: "giant", ar: "\u0639\u0645\u0644\u0627\u0642" }]
+    },
+    {
+      id: "m",
+      ipa: "/m/",
+      group: "consonant",
+      how: "\u0632\u064A \u0627\u0644\u0645\u064A\u0645.",
+      anchor: "\u0645\u064E\u0627\u0621",
+      verified: false,
+      examples: [{ word: "milk", ar: "\u0644\u0628\u0646" }, { word: "my", ar: "\u0628\u062A\u0627\u0639\u064A" }]
+    },
+    {
+      id: "n",
+      ipa: "/n/",
+      group: "consonant",
+      how: "\u0632\u064A \u0627\u0644\u0646\u0648\u0646.",
+      anchor: "\u0646\u064F\u0648\u0631",
+      verified: false,
+      examples: [{ word: "dinner", ar: "\u0639\u0634\u0627" }, { word: "under", ar: "\u062A\u062D\u062A" }]
+    },
+    {
+      id: "ng",
+      ipa: "/\u014B/",
+      group: "consonant",
+      how: "\u0646\u0648\u0646 \u0645\u0646 \u0648\u0631\u0627\u060C \u0645\u0646 \u063A\u064A\u0631 \u0645\u0627 \u0627\u0644\u0644\u0633\u0627\u0646 \u064A\u0644\u0645\u0633 \u0633\u0642\u0641 \u0628\u0642\u0643.",
+      anchor: "\u0646\u063A",
+      verified: false,
+      examples: [v("sing", "\u064A\u063A\u0646\u064A"), v("long", "\u0637\u0648\u064A\u0644"), v("morning", "\u0635\u0628\u062D")]
+    },
+    {
+      id: "l",
+      ipa: "/l/",
+      group: "consonant",
+      how: "\u0632\u064A \u0627\u0644\u0644\u0627\u0645\u060C \u0628\u0633 \u0637\u0631\u0641 \u0627\u0644\u0644\u0633\u0627\u0646 \u0639\u0644\u0649 \u0627\u0644\u0644\u062B\u0629.",
+      anchor: "\u0644\u064E\u064A\u0644",
+      verified: false,
+      examples: [{ word: "light", ar: "\u0646\u0648\u0631" }, { word: "lion", ar: "\u0623\u0633\u062F" }, { word: "milk", ar: "\u0644\u0628\u0646" }]
+    },
+    {
+      id: "r",
+      ipa: "/r/",
+      group: "consonant",
+      how: "\u0627\u0644\u0644\u0633\u0627\u0646 \u0628\u064A\u062A\u0642\u0648\u0633 \u0645\u0646 \u063A\u064A\u0631 \u0645\u0627 \u064A\u0644\u0645\u0633 \u0633\u0642\u0641 \u0627\u0644\u0628\u0642. \u0645\u0634 \u0631 \u0645\u0634\u062F\u062F\u0629 \u0632\u064A \u0627\u0644\u0639\u0631\u0628\u064A.",
+      anchor: "\u0631\u064E\u0627",
+      verified: false,
+      examples: [{ word: "red", ar: "\u0623\u062D\u0645\u0631" }, { word: "rabbit", ar: "\u0623\u0631\u0646\u0628" }, { word: "car", ar: "\u0639\u0631\u0628\u064A\u0629" }]
+    },
+    {
+      id: "w",
+      ipa: "/w/",
+      group: "consonant",
+      how: "\u0632\u064A \u0627\u0644\u0648\u0627\u0648\u060C \u0627\u0644\u0634\u0641\u0627\u064A\u0641 \u0645\u062F\u0648\u0631\u0629.",
+      anchor: "\u0648\u064E\u0631\u062F",
+      verified: false,
+      examples: [v("we", "\u0625\u062D\u0646\u0627"), v("water", "\u0645\u064A\u0651\u0629"), v("window", "\u0634\u0628\u0627\u0643")]
+    },
+    {
+      id: "y",
+      ipa: "/j/",
+      group: "consonant",
+      how: '\u0632\u064A \u0627\u0644\u064A\u0627\u0621\u060C \u0632\u064A \u0623\u0648\u0644 "\u064A\u064E\u062F".',
+      anchor: "\u064A\u064E\u062F",
+      verified: false,
+      examples: [v("yes", "\u0623\u064A\u0648\u0647"), v("year", "\u0633\u0646\u0629"), v("you", "\u0625\u0646\u062A")]
+    },
+    {
+      id: "h",
+      ipa: "/h/",
+      group: "consonant",
+      how: "\u0632\u064A \u0627\u0644\u0647\u0627\u0621\u060C \u0646\u0641\u0633 \u062F\u0627\u0641\u064A \u0645\u0646 \u063A\u064A\u0631 \u062D\u0628\u0633.",
+      anchor: "\u0647\u064E\u0648\u0627",
+      verified: false,
+      examples: [{ word: "hat", ar: "\u0642\u0628\u0639\u0629" }, { word: "hand", ar: "\u0625\u064A\u062F" }, { word: "he", ar: "\u0647\u0648" }, { word: "hot", ar: "\u0633\u062E\u0646" }]
+    },
+    {
+      id: "th-voiceless",
+      ipa: "/\u03B8/",
+      group: "consonant",
+      how: "\u0637\u0631\u0641 \u0627\u0644\u0644\u0633\u0627\u0646 \u0628\u064A\u0646 \u0627\u0644\u0633\u0646\u0627\u0646 \u0648\u0628\u0639\u062F\u064A\u0646 \u0646\u0641\u0633. \u0627\u0644\u0639\u0631\u0628\u064A \u0645\u0627\u0641\u064A\u0647\u0648\u0634\u060C \u0645\u062A\u0642\u0648\u0644\u0634 /s/ \u0623\u0648 /t/.",
+      anchor: "\u062B",
+      verified: false,
+      examples: [v("think", "\u064A\u0641\u0643\u0631"), v("three", "\u062A\u0644\u0627\u062A\u0629"), v("bath", "\u0628\u0627\u0646\u064A\u0648")]
+    },
+    {
+      id: "th-voiced",
+      ipa: "/\xF0/",
+      group: "consonant",
+      how: '\u0646\u0641\u0633 /\u03B8/ \u0628\u0633 \u0628\u0635\u0648\u062A \u0645\u0646 \u0627\u0644\u0632\u0648\u0631\u060C \u0632\u064A "\u0630".',
+      anchor: "\u0630\u064E\u0647\u064E\u0628",
+      verified: false,
+      examples: [v("this", "\u062F\u0647"), v("mother", "\u0623\u0645"), v("the", "\u0627\u0644\u0640")]
+    }
+  ];
+  var MINIMAL_PAIRS = [
+    {
+      id: "cat-cut",
+      a: "cat",
+      arA: "\u0642\u0637\u0629",
+      b: "cut",
+      arB: "\u064A\u0642\u0637\u0639",
+      contrast: "/\xE6/ \u2194 /\u028C/",
+      explain: "cat \u0641\u064A\u0647\u0627 /\xE6/ \u0645\u0641\u062A\u0648\u062D\u0629 \u0645\u0646 \u0642\u062F\u0627\u0645\u060C cut \u0641\u064A\u0647\u0627 /\u028C/ \u0645\u0646 \u0648\u0633\u0637 \u0627\u0644\u0628\u0642."
+    },
+    {
+      id: "hat-hot",
+      a: "hat",
+      arA: "\u0642\u0628\u0639\u0629",
+      b: "hot",
+      arB: "\u0633\u062E\u0646",
+      contrast: "/\xE6/ \u2194 /\u0252/",
+      explain: "hat \u0641\u064A\u0647\u0627 /\xE6/ \u0645\u0641\u062A\u0648\u062D\u0629\u060C hot \u0641\u064A\u0647\u0627 /\u0252/ \u0645\u062F\u0648\u0631\u0629."
+    },
+    {
+      id: "bag-big",
+      a: "bag",
+      arA: "\u0634\u0646\u0637\u0629",
+      b: "big",
+      arB: "\u0643\u0628\u064A\u0631",
+      contrast: "/\xE6/ \u2194 /\u026A/",
+      explain: "bag \u0623\u0648\u0633\u0639 \u0648\u0623\u0641\u062A\u062D\u060C big \u0623\u0636\u064A\u0642 \u0648\u0623\u0633\u0631\u0639."
+    },
+    {
+      id: "bat-bed",
+      a: "bat",
+      arA: "\u062E\u0641\u0627\u0634",
+      b: "bed",
+      arB: "\u0633\u0631\u064A\u0631",
+      contrast: "/\xE6/ \u2194 /e/",
+      explain: "bed \u0623\u0642\u0631\u0628 \u0644\u0644\u0643\u0633\u0631\u0629\u060C bat \u0623\u0641\u062A\u062D."
+    }
+  ];
+  var STRESS_WORDS = [
+    { word: "apple", ar: "\u062A\u0641\u0627\u062D\u0629", syllables: ["ap", "ple"], stress: 0 },
+    { word: "dinner", ar: "\u0639\u0634\u0627", syllables: ["din", "ner"], stress: 0 },
+    { word: "coffee", ar: "\u0642\u0647\u0648\u0629", syllables: ["cof", "fee"], stress: 0 },
+    { word: "rabbit", ar: "\u0623\u0631\u0646\u0628", syllables: ["rab", "bit"], stress: 0 },
+    { word: "city", ar: "\u0645\u062F\u064A\u0646\u0629", syllables: ["ci", "ty"], stress: 0 },
+    { word: "lion", ar: "\u0623\u0633\u062F", syllables: ["li", "on"], stress: 0 },
+    { word: "under", ar: "\u062A\u062D\u062A", syllables: ["un", "der"], stress: 0 },
+    { word: "giant", ar: "\u0639\u0645\u0644\u0627\u0642", syllables: ["gi", "ant"], stress: 0 }
+  ];
+  var INTONATION = [
+    { id: "q", sentence: "Are you coming?", ar: "\u0625\u0646\u062A \u062C\u0627\u064A\u061F", pattern: "rising" },
+    { id: "st", sentence: "I live in Cairo.", ar: "\u0623\u0646\u0627 \u0633\u0627\u0643\u0646 \u0641\u064A \u0627\u0644\u0642\u0627\u0647\u0631\u0629.", pattern: "falling" },
+    { id: "ch", sentence: "Would you like tea or coffee?", ar: "\u062A\u062D\u0628 \u0634\u0627\u064A \u0648\u0644\u0627 \u0642\u0647\u0648\u0629\u061F", pattern: "choice" },
+    { id: "tag", sentence: "She is a teacher, isn't she?", ar: "\u0647\u064A \u0645\u062F\u0631\u0633\u0629\u060C \u0645\u0634 \u0643\u062F\u0647\u061F", pattern: "fall-rise" }
+  ];
+  var PATTERN_LABEL = {
+    rising: "\u0646\u0627\u0632\u0644 \u064A\u0637\u0644\u0639",
+    falling: "\u0646\u0627\u0632\u0644 \u0644\u062A\u062D\u062A",
+    "fall-rise": "\u064A\u0646\u0632\u0644 \u0648\u064A\u0637\u0644\u0639",
+    choice: "\u064A\u0637\u0644\u0639 \u0641\u064A \u0627\u0644\u0623\u0648\u0644 \u0648\u064A\u0646\u0632\u0644 \u0641\u064A \u0627\u0644\u0622\u062E\u0631"
+  };
+  function soundsByGroup(group) {
+    return SOUNDS.filter((s6) => s6.group === group);
+  }
+
+  // src/pronunciation.tsx
+  var PROGRESS_KEY = "read-english.pronunciation";
+  function loadPracticed() {
+    try {
+      const raw = window.localStorage.getItem(PROGRESS_KEY);
+      const parsed = raw ? JSON.parse(raw) : [];
+      return Array.isArray(parsed) ? parsed.filter((x) => typeof x === "string") : [];
+    } catch {
+      return [];
+    }
+  }
+  function savePracticed(ids) {
+    try {
+      window.localStorage.setItem(PROGRESS_KEY, JSON.stringify(ids));
+    } catch {
+    }
+  }
+  function StateLine({ playback }) {
+    if (playback.state === "error" && playback.error) {
+      return /* @__PURE__ */ jsx("p", { className: "en-pr-state is-error", role: "status", children: playback.error });
+    }
+    if (playback.state === "loading") return /* @__PURE__ */ jsx("p", { className: "en-pr-state", role: "status", children: "\u0628\u064A\u062C\u0647\u0651\u0632 \u0627\u0644\u0635\u0648\u062A\u2026" });
+    if (playback.state === "playing") {
+      return /* @__PURE__ */ jsxs("p", { className: "en-pr-state is-on", role: "status", children: [
+        "\u0628\u064A\u0634\u062A\u063A\u0644: ",
+        playback.text || "\u0645\u0642\u0637\u0639",
+        " \xB7 ",
+        playback.source === "voice" ? "\u0635\u0648\u062A \u0627\u0644\u0645\u062A\u0635\u0641\u062D" : "\u062A\u0633\u062C\u064A\u0644 \u062D\u0642\u064A\u0642\u064A"
+      ] });
+    }
+    return /* @__PURE__ */ jsx("p", { className: "en-pr-state", role: "status", children: "\u0633\u0627\u0643\u062A" });
+  }
+  function ExampleWord({ word, ar: ar2, accent }) {
+    const us2 = hasRecording(word, "us");
+    const uk = hasRecording(word, "uk");
+    const available = accent === "us" ? us2 : uk;
+    return /* @__PURE__ */ jsxs("li", { className: "en-pr-ex", children: [
+      /* @__PURE__ */ jsx("span", { className: "en-pr-ex-word", dir: "ltr", children: word }),
+      /* @__PURE__ */ jsx("span", { className: "en-pr-ex-ar", children: ar2 }),
+      /* @__PURE__ */ jsxs("span", { className: "en-pr-ex-tags", children: [
+        /* @__PURE__ */ jsxs("button", { type: "button", className: "en-pr-chip", onClick: () => speak(word, 0.8, "us"), children: [
+          "\u0623\u0645\u0631\u064A\u0643\u064A ",
+          us2 ? "" : "\xB7 \u0645\u062A\u0635\u0641\u062D"
+        ] }),
+        /* @__PURE__ */ jsxs("button", { type: "button", className: "en-pr-chip", onClick: () => speak(word, 0.8, "uk"), children: [
+          "\u0628\u0631\u064A\u0637\u0627\u0646\u064A ",
+          uk ? "" : "\xB7 \u0645\u062A\u0635\u0641\u062D"
+        ] })
+      ] }),
+      us2 || uk ? null : /* @__PURE__ */ jsx("span", { className: "en-pr-warn", children: "\u0645\u0627\u0644\u0647\u0627\u0634 \u062A\u0633\u062C\u064A\u0644 \u062D\u0642\u064A\u0642\u064A \u0644\u0633\u0647\u060C \u0641\u0628\u062A\u062A\u0642\u0627\u0644 \u0628\u0635\u0648\u062A \u0627\u0644\u0645\u062A\u0635\u0641\u062D" })
+    ] });
+  }
+  function SoundCard({ sound, accent, practiced, mark }) {
+    return /* @__PURE__ */ jsxs("article", { className: "en-pr-card", children: [
+      /* @__PURE__ */ jsxs("div", { className: "en-pr-card-top", children: [
+        /* @__PURE__ */ jsxs("div", { className: "en-pr-symbol", children: [
+          /* @__PURE__ */ jsx("p", { className: "en-pr-symbol-ipa", dir: "ltr", children: sound.ipa }),
+          /* @__PURE__ */ jsxs("p", { className: "en-pr-symbol-anchor", children: [
+            "\u0632\u064A ",
+            sound.anchor
+          ] })
+        ] }),
+        /* @__PURE__ */ jsx("button", { type: "button", className: "en-pr-play", onClick: () => {
+          mark();
+          speak(sound.examples[0].word, 0.8, accent);
+        }, "aria-label": `\u0627\u0633\u0645\u0639 ${sound.ipa}`, children: /* @__PURE__ */ jsx("span", { "aria-hidden": "true", children: "\u25B6" }) })
+      ] }),
+      /* @__PURE__ */ jsx("p", { className: "en-pr-how", children: sound.how }),
+      sound.note ? /* @__PURE__ */ jsx("p", { className: "en-pr-note", children: sound.note }) : null,
+      /* @__PURE__ */ jsxs("div", { className: "en-pr-badges", children: [
+        /* @__PURE__ */ jsx("span", { className: "en-pr-badge", children: GROUP_LABEL[sound.group] }),
+        /* @__PURE__ */ jsx("span", { className: `en-pr-badge${sound.verified ? "" : " is-soft"}`, children: sound.verified ? "\u0645\u062A\u062D\u0642\u0642" : "\u0645\u062D\u062A\u0627\u062C \u0645\u0631\u0627\u062C\u0639\u0629 \u0645\u0631\u062C\u0639" }),
+        practiced ? /* @__PURE__ */ jsx("span", { className: "en-pr-badge is-done", children: "\u0627\u062A\u062F\u0631\u0651\u0628" }) : null
+      ] }),
+      /* @__PURE__ */ jsx("ul", { className: "en-pr-examples", children: sound.examples.map((ex2) => /* @__PURE__ */ jsx(ExampleWord, { word: ex2.word, ar: ex2.ar, accent }, ex2.word)) })
+    ] });
+  }
+  function MinimalPairs() {
+    const [pick, setPick] = react_default.useState(null);
+    const [answer, setAnswer] = react_default.useState(null);
+    const [asked, setAsked] = react_default.useState(null);
+    function ask(pairId) {
+      const pair = MINIMAL_PAIRS.find((p6) => p6.id === pairId);
+      if (!pair) return;
+      const side = Math.random() < 0.5 ? "a" : "b";
+      setPick({ id: pairId, side });
+      setAsked(pairId);
+      setAnswer(null);
+      speak(side === "a" ? pair.a : pair.b, 0.8, "us");
+    }
+    return /* @__PURE__ */ jsxs("section", { className: "en-sec", children: [
+      /* @__PURE__ */ jsx("h2", { className: "en-sec-head", children: "\u0623\u0632\u0648\u0627\u062C \u0645\u062A\u0642\u0627\u0631\u0628\u0629" }),
+      /* @__PURE__ */ jsx("p", { className: "en-sec-note", children: "\u0643\u0644\u0645\u062A\u064A\u0646 \u0628\u064A\u0646\u0647\u0645 \u0635\u0648\u062A \u0648\u0627\u062D\u062F \u0628\u0633. \u0627\u0633\u0645\u0639\u060C \u0648\u0627\u062E\u062A\u0627\u0631 \u0627\u0644\u0644\u064A \u0633\u0645\u0639\u062A\u0647." }),
+      /* @__PURE__ */ jsx("div", { className: "en-pr-pairs", children: MINIMAL_PAIRS.map((pair) => {
+        const mine = pick && pick.id === pair.id ? pick.side : null;
+        return /* @__PURE__ */ jsxs("div", { className: "en-pr-pair", children: [
+          /* @__PURE__ */ jsx("p", { className: "en-pr-pair-contrast", dir: "ltr", children: pair.contrast }),
+          /* @__PURE__ */ jsxs("div", { className: "en-pr-pair-words", children: [
+            /* @__PURE__ */ jsxs("button", { type: "button", className: "en-pr-chip", onClick: () => {
+              setAsked(null);
+              speak(pair.a, 0.8, "us");
+            }, children: [
+              /* @__PURE__ */ jsx("span", { dir: "ltr", children: pair.a }),
+              " \xB7 ",
+              pair.arA
+            ] }),
+            /* @__PURE__ */ jsxs("button", { type: "button", className: "en-pr-chip", onClick: () => {
+              setAsked(null);
+              speak(pair.b, 0.8, "us");
+            }, children: [
+              /* @__PURE__ */ jsx("span", { dir: "ltr", children: pair.b }),
+              " \xB7 ",
+              pair.arB
+            ] })
+          ] }),
+          /* @__PURE__ */ jsx("button", { type: "button", className: "en-pr-ask", onClick: () => ask(pair.id), children: "\u0627\u0633\u0645\u0639\u0646\u064A \u0648\u0623\u0646\u0627 \u0623\u0642\u0648\u0644 \u0648\u0627\u062D\u062F\u0629" }),
+          asked === pair.id ? /* @__PURE__ */ jsxs("div", { className: "en-pr-answers", children: [
+            /* @__PURE__ */ jsx("button", { type: "button", className: "en-pr-chip", onClick: () => setAnswer("a"), children: pair.a }),
+            /* @__PURE__ */ jsx("button", { type: "button", className: "en-pr-chip", onClick: () => setAnswer("b"), children: pair.b })
+          ] }) : null,
+          asked === pair.id && answer ? /* @__PURE__ */ jsxs("p", { className: `en-pr-result${answer === mine ? " is-right" : " is-wrong"}`, children: [
+            answer === mine ? "\u0635\u062D." : "\u0644\u0623\u060C \u062F\u064A \u0627\u0644\u062A\u0627\u0646\u064A\u0629.",
+            " ",
+            pair.explain
+          ] }) : null
+        ] }, pair.id);
+      }) })
+    ] });
+  }
+  function StressSection({ accent }) {
+    return /* @__PURE__ */ jsxs("section", { className: "en-sec", children: [
+      /* @__PURE__ */ jsx("h2", { className: "en-sec-head", children: "\u062A\u0634\u062F\u064A\u062F \u0627\u0644\u0643\u0644\u0645\u0629" }),
+      /* @__PURE__ */ jsx("p", { className: "en-sec-note", children: "\u0627\u0644\u0645\u0642\u0637\u0639 \u0627\u0644\u0645\u0634\u062F\u0651\u062F \u0623\u0639\u0644\u0649 \u0648\u0623\u0637\u0648\u0644. \u062F\u0648\u0633 \u0639\u0644\u0649 \u0627\u0644\u0643\u0644\u0645\u0629 \u0648\u0627\u0633\u0645\u0639 \u0627\u0644\u0641\u0631\u0642." }),
+      /* @__PURE__ */ jsx("div", { className: "en-pr-stress", children: STRESS_WORDS.map((w4) => /* @__PURE__ */ jsxs("button", { type: "button", className: "en-pr-stress-card", onClick: () => speak(w4.word, 0.75, accent), children: [
+        /* @__PURE__ */ jsx("span", { className: "en-pr-stress-syl", dir: "ltr", children: w4.syllables.map((syl, i) => /* @__PURE__ */ jsx("span", { className: i === w4.stress ? "is-stress" : "", children: syl }, syl + i)) }),
+        /* @__PURE__ */ jsx("span", { className: "en-pr-stress-ar", children: w4.ar })
+      ] }, w4.word)) })
+    ] });
+  }
+  function IntonationSection({ accent }) {
+    return /* @__PURE__ */ jsxs("section", { className: "en-sec", children: [
+      /* @__PURE__ */ jsx("h2", { className: "en-sec-head", children: "\u0627\u0644\u0646\u063A\u0645\u0629 \u0641\u064A \u0627\u0644\u062C\u0645\u0644\u0629" }),
+      /* @__PURE__ */ jsx("p", { className: "en-sec-note", children: "\u0627\u0644\u062C\u0645\u0644 \u062F\u064A \u0645\u0627\u0644\u0647\u0627\u0634 \u062A\u0633\u062C\u064A\u0644\u060C \u0641\u0628\u062A\u062A\u0642\u0627\u0644 \u0628\u0635\u0648\u062A \u0627\u0644\u0645\u062A\u0635\u0641\u062D. \u0627\u0633\u0645\u0639 \u0627\u0644\u0646\u063A\u0645\u0629 \u0628\u0633." }),
+      /* @__PURE__ */ jsx("ul", { className: "en-pr-intonation", children: INTONATION.map((line) => /* @__PURE__ */ jsxs("li", { children: [
+        /* @__PURE__ */ jsx("button", { type: "button", className: "en-pr-chip", onClick: () => speak(line.sentence, 0.8, accent), "aria-label": `\u0627\u0633\u0645\u0639 ${line.sentence}`, children: "\u25B6" }),
+        /* @__PURE__ */ jsx("span", { className: "en-pr-line", dir: "ltr", children: line.sentence }),
+        /* @__PURE__ */ jsx("span", { className: "en-pr-pattern", children: PATTERN_LABEL[line.pattern] }),
+        /* @__PURE__ */ jsx("span", { className: "en-pr-line-ar", children: line.ar })
+      ] }, line.id)) })
+    ] });
+  }
+  function PronunciationPage() {
+    const [group, setGroup] = react_default.useState("short");
+    const [soundId, setSoundId] = react_default.useState(soundsByGroup("short")[0].id);
+    const [accent, setAccentState] = react_default.useState(getAccent());
+    const [playback, setPlayback] = react_default.useState(getPlayback());
+    const [practiced, setPracticed] = react_default.useState(loadPracticed);
+    react_default.useEffect(() => onPlayback(setPlayback), []);
+    react_default.useEffect(() => onAccentChange((next) => setAccentState(next)), []);
+    const [, bumpRecordings] = react_default.useState(0);
+    react_default.useEffect(() => {
+      const off = onRecordingsChange(() => bumpRecordings((n) => n + 1));
+      loadRecordings();
+      return off;
+    }, []);
+    const list = soundsByGroup(group);
+    const sound = SOUNDS.find((s6) => s6.id === soundId) ?? list[0];
+    function mark(id2) {
+      setPracticed((prev) => {
+        if (prev.includes(id2)) return prev;
+        const next = [...prev, id2];
+        savePracticed(next);
+        return next;
+      });
+    }
+    const done = practiced.length;
+    const total = SOUNDS.length;
+    return /* @__PURE__ */ jsxs("div", { className: "en-lesson en-pr", children: [
+      /* @__PURE__ */ jsx("header", { className: "en-lesson-bar", children: /* @__PURE__ */ jsxs("div", { className: "en-lesson-bar-top", children: [
+        /* @__PURE__ */ jsx(Link, { to: "/", className: "en-crumb", children: "\u2039 \u0627\u0644\u062E\u0637\u0629" }),
+        /* @__PURE__ */ jsxs("div", { className: "en-lesson-id", children: [
+          /* @__PURE__ */ jsx("p", { className: "en-lesson-unit", children: "\u0627\u0644\u0646\u0637\u0642" }),
+          /* @__PURE__ */ jsx("h1", { className: "en-lesson-title", children: "\u0645\u062E\u0627\u0631\u062C \u0627\u0644\u0623\u0635\u0648\u0627\u062A" })
+        ] }),
+        /* @__PURE__ */ jsxs("div", { className: "en-pr-accent", role: "group", "aria-label": "\u0627\u062E\u062A\u0627\u0631 \u0627\u0644\u0646\u0637\u0642", children: [
+          /* @__PURE__ */ jsx("button", { type: "button", className: `en-pr-accent-btn${accent === "us" ? " is-on" : ""}`, onClick: () => setAccent("us"), "aria-pressed": accent === "us", children: "\u0623\u0645\u0631\u064A\u0643\u064A" }),
+          /* @__PURE__ */ jsx("button", { type: "button", className: `en-pr-accent-btn${accent === "uk" ? " is-on" : ""}`, onClick: () => setAccent("uk"), "aria-pressed": accent === "uk", children: "\u0628\u0631\u064A\u0637\u0627\u0646\u064A" })
+        ] })
+      ] }) }),
+      /* @__PURE__ */ jsx("main", { className: "en-lesson-main", children: /* @__PURE__ */ jsxs("div", { className: "en-pr-layout", children: [
+        /* @__PURE__ */ jsxs("aside", { className: "en-pr-side", "aria-label": "\u0627\u0644\u0623\u0635\u0648\u0627\u062A", children: [
+          /* @__PURE__ */ jsx("p", { className: "en-pr-side-title", children: "\u0627\u0644\u0645\u062C\u0645\u0648\u0639\u0627\u062A" }),
+          Object.keys(GROUP_LABEL).map((g) => /* @__PURE__ */ jsxs(
+            "button",
+            {
+              type: "button",
+              className: `en-pr-group${g === group ? " is-on" : ""}`,
+              onClick: () => {
+                setGroup(g);
+                setSoundId(soundsByGroup(g)[0].id);
+              },
+              children: [
+                /* @__PURE__ */ jsx("span", { children: GROUP_LABEL[g] }),
+                /* @__PURE__ */ jsx("span", { className: "en-pr-group-count", children: soundsByGroup(g).length })
+              ]
+            },
+            g
+          )),
+          /* @__PURE__ */ jsx("p", { className: "en-pr-side-note", children: GROUP_NOTE[group] })
+        ] }),
+        /* @__PURE__ */ jsxs("div", { className: "en-pr-main", children: [
+          /* @__PURE__ */ jsx("nav", { className: "en-pr-rail", "aria-label": "\u0623\u0635\u0648\u0627\u062A \u0627\u0644\u0645\u062C\u0645\u0648\u0639\u0629", children: list.map((s6) => /* @__PURE__ */ jsx(
+            "button",
+            {
+              type: "button",
+              className: `en-pr-rail-btn${s6.id === soundId ? " is-on" : ""}${practiced.includes(s6.id) ? " is-done" : ""}`,
+              onClick: () => setSoundId(s6.id),
+              dir: "ltr",
+              children: s6.ipa
+            },
+            s6.id
+          )) }),
+          /* @__PURE__ */ jsx(SoundCard, { sound, accent, practiced: practiced.includes(sound.id), mark: () => mark(sound.id) }),
+          /* @__PURE__ */ jsxs("section", { className: "en-sec en-pr-repeat", children: [
+            /* @__PURE__ */ jsx("h2", { className: "en-sec-head", children: "\u0627\u0633\u0645\u0639 \u0648\u0643\u0631\u0651\u0631" }),
+            /* @__PURE__ */ jsxs("div", { className: "en-pr-repeat-row", children: [
+              /* @__PURE__ */ jsx("button", { type: "button", className: "en-pr-play", onClick: () => speak(sound.examples[0].word, 0.8, accent), "aria-label": "\u0627\u0633\u0645\u0639", children: "\u25B6" }),
+              /* @__PURE__ */ jsx("button", { type: "button", className: "en-pr-stop", onClick: () => stopAudio(), children: "\u0648\u0642\u0641" }),
+              /* @__PURE__ */ jsx(StateLine, { playback })
+            ] }),
+            /* @__PURE__ */ jsx("p", { className: "en-sec-note", children: "\u0627\u0644\u0645\u0648\u0642\u0639 \u0645\u0627\u0628\u064A\u0633\u062C\u0651\u0644\u0634 \u0635\u0648\u062A\u0643 \u0648\u0645\u0627\u0628\u064A\u062F\u0651\u064A\u0634 \u062F\u0631\u062C\u0629 \u0646\u0637\u0642: \u0645\u0641\u064A\u0634 \u062A\u0642\u064A\u064A\u0645 \u062D\u0642\u064A\u0642\u064A \u0645\u0628\u0646\u064A \u0639\u0644\u0649 \u062A\u0639\u0631\u0651\u0641 \u0643\u0644\u0627\u0645\u060C \u0641\u0645\u0634 \u0647\u0646\u0642\u0648\u0644 \u0625\u0646\u0643 \u0646\u0637\u0642\u062A \u0635\u062D \u0623\u0648 \u063A\u0644\u0637." })
+          ] }),
+          /* @__PURE__ */ jsx(MinimalPairs, {}),
+          /* @__PURE__ */ jsx(StressSection, { accent }),
+          /* @__PURE__ */ jsx(IntonationSection, { accent }),
+          /* @__PURE__ */ jsxs("section", { className: "en-sec en-pr-progress", children: [
+            /* @__PURE__ */ jsx("h2", { className: "en-sec-head", children: "\u062A\u0642\u062F\u0645\u0643" }),
+            /* @__PURE__ */ jsx("div", { className: "en-pr-bar", role: "img", "aria-label": `${done} \u0645\u0646 ${total}`, children: /* @__PURE__ */ jsx("span", { style: { width: `${Math.round(done / total * 100)}%` } }) }),
+            /* @__PURE__ */ jsxs("p", { className: "en-sec-note", children: [
+              "\u0627\u062A\u062F\u0631\u0651\u0628\u062A \u0639\u0644\u0649 ",
+              done,
+              " \u0635\u0648\u062A \u0645\u0646 ",
+              total,
+              "."
+            ] })
+          ] })
+        ] })
+      ] }) }),
+      /* @__PURE__ */ jsxs("footer", { className: "en-pr-footer", children: [
+        /* @__PURE__ */ jsx("p", { children: "\u0627\u0644\u0623\u0635\u0648\u0627\u062A \u0648\u0627\u0644\u062A\u0633\u062C\u064A\u0644\u0627\u062A \u0645\u0646 \u0645\u0635\u0627\u062F\u0631 \u0645\u0641\u062A\u0648\u062D\u0629\u060C \u0648\u0643\u0644 \u062D\u0627\u062C\u0629 \u0645\u0648\u062B\u0651\u0642\u0629 \u0641\u064A \u0635\u0641\u062D\u0629 \u0627\u0644\u0645\u0635\u0627\u062F\u0631." }),
+        /* @__PURE__ */ jsx(Link, { to: "/sources", className: "en-pr-footer-link", children: "\u0627\u0644\u0645\u0635\u0627\u062F\u0631 \u0648\u0627\u0644\u0631\u062E\u0635" })
+      ] })
+    ] });
+  }
+
   // src/theme.ts
   var THEMES = [
     { id: "classic-light", label: "\u0643\u062A\u0627\u0628", design: "classic", mode: "light", dot: "#7d5f1c" },
@@ -21206,13 +22035,13 @@ Public License instead of this License.`;
         release();
       }
     };
-    const stop = () => {
+    const stop2 = () => {
       recorder.current?.stop();
       recorder.current = null;
     };
     return /* @__PURE__ */ jsxs("div", { className: "en-rec", children: [
       /* @__PURE__ */ jsxs("div", { className: "en-rec-actions", children: [
-        state === "recording" ? /* @__PURE__ */ jsx(FileButton, { variant: "primary", compact: true, onClick: stop, children: "\u0648\u0642\u0651\u0641 \u0627\u0644\u062A\u0633\u062C\u064A\u0644" }) : /* @__PURE__ */ jsx(FileButton, { variant: "secondary", compact: true, onClick: () => {
+        state === "recording" ? /* @__PURE__ */ jsx(FileButton, { variant: "primary", compact: true, onClick: stop2, children: "\u0648\u0642\u0651\u0641 \u0627\u0644\u062A\u0633\u062C\u064A\u0644" }) : /* @__PURE__ */ jsx(FileButton, { variant: "secondary", compact: true, onClick: () => {
           void start();
         }, children: "\u0633\u062C\u0651\u0644 \u0635\u0648\u062A\u0643" }),
         /* @__PURE__ */ jsx(FileButton, { variant: "ghost", compact: true, onClick: () => speak(word.en, rate), children: "\u0627\u0633\u0645\u0639 \u0627\u0644\u0646\u0637\u0642 \u0627\u0644\u0635\u062D" })
@@ -21681,7 +22510,7 @@ Public License instead of this License.`;
     }, []);
     const [queue, setQueue] = useState(pool);
     const [seen, setSeen] = useState(0);
-    const current = queue[0];
+    const current2 = queue[0];
     const advance = () => {
       setQueue((items) => items.slice(1));
       setSeen((value) => value + 1);
@@ -21695,7 +22524,7 @@ Public License instead of this License.`;
         Header,
         {
           title: "\u062A\u062F\u0631\u064A\u0628 \u0633\u0631\u064A\u0639",
-          fact: current ? `\u0643\u0644\u0645\u0629 ${seen + 1}` : "\u062E\u0644\u0635\u062A \u0627\u0644\u062F\u0641\u0639\u0629",
+          fact: current2 ? `\u0643\u0644\u0645\u0629 ${seen + 1}` : "\u062E\u0644\u0635\u062A \u0627\u0644\u062F\u0641\u0639\u0629",
           intro: "\u0643\u0644\u0645\u0627\u062A \u0645\u0646 \u0627\u0644\u062F\u0631\u0648\u0633 \u0627\u0644\u0644\u064A \u062E\u0644\u0635\u062A\u0647\u0627. \u0627\u0642\u0631\u0627 \u0627\u0644\u0643\u0644\u0645\u0629 \u0628\u0635\u0648\u062A \u0639\u0627\u0644\u064A \u0627\u0644\u0623\u0648\u0644\u060C \u0648\u0628\u0639\u062F\u064A\u0646 \u0627\u0633\u0645\u0639\u0647\u0627 \u0648\u0627\u0639\u0631\u0641 \u0644\u0648 \u0643\u0646\u062A \u0635\u062D."
         }
       ),
@@ -21703,11 +22532,11 @@ Public License instead of this License.`;
         /* @__PURE__ */ jsx(Link, { to: "/", className: "en-back", children: "\u0631\u062C\u0648\u0639 \u0644\u0644\u062E\u0637\u0629" }),
         /* @__PURE__ */ jsx("button", { type: "button", className: slow ? "en-slow is-on" : "en-slow", onClick: () => setSlow(!slow), "aria-pressed": slow, children: slow ? "\u0627\u0644\u0646\u0637\u0642 \u0627\u0644\u0628\u0637\u064A\u0621 \u0634\u063A\u0651\u0627\u0644" : "\u0646\u0637\u0642 \u0628\u0637\u064A\u0621" })
       ] }),
-      current ? /* @__PURE__ */ jsxs("div", { className: "en-review", children: [
-        /* @__PURE__ */ jsx("p", { className: "en-review-word", dir: "ltr", children: current.en }),
-        /* @__PURE__ */ jsx("p", { className: "en-review-ar", children: current.ar }),
+      current2 ? /* @__PURE__ */ jsxs("div", { className: "en-review", children: [
+        /* @__PURE__ */ jsx("p", { className: "en-review-word", dir: "ltr", children: current2.en }),
+        /* @__PURE__ */ jsx("p", { className: "en-review-ar", children: current2.ar }),
         /* @__PURE__ */ jsxs("div", { className: "en-review-actions", children: [
-          /* @__PURE__ */ jsx(FileButton, { variant: "primary", compact: true, onClick: () => speak(current.en, rate), children: "\u0627\u0633\u0645\u0639\u0647\u0627" }),
+          /* @__PURE__ */ jsx(FileButton, { variant: "primary", compact: true, onClick: () => speak(current2.en, rate), children: "\u0627\u0633\u0645\u0639\u0647\u0627" }),
           /* @__PURE__ */ jsx(FileButton, { variant: "secondary", compact: true, onClick: advance, children: "\u0642\u0631\u064A\u062A\u0647\u0627 \u0635\u062D" }),
           /* @__PURE__ */ jsx(FileButton, { variant: "ghost", compact: true, onClick: again, children: "\u0631\u062C\u0651\u0639\u0647\u0627 \u062A\u0627\u0646\u064A" })
         ] }),
@@ -21846,8 +22675,8 @@ Public License instead of this License.`;
           return;
         }
         if (event.key === "d" || event.key === "D") {
-          setTheme((current) => {
-            const next = flipMode(current);
+          setTheme((current2) => {
+            const next = flipMode(current2);
             saveTheme(next);
             return next;
           });
@@ -21899,6 +22728,7 @@ Public License instead of this License.`;
           /* @__PURE__ */ jsx(NavLink, { to: "/practice", children: "\u062A\u0645\u0631\u064A\u0646" }),
           /* @__PURE__ */ jsx(NavLink, { to: "/reading", children: "\u0642\u0631\u0627\u0621\u0629" }),
           /* @__PURE__ */ jsx(NavLink, { to: "/letters", children: "\u0627\u0644\u062D\u0631\u0648\u0641" }),
+          /* @__PURE__ */ jsx(NavLink, { to: "/pronunciation", children: "\u0627\u0644\u0646\u0637\u0642" }),
           /* @__PURE__ */ jsx(NavLink, { to: "/sources", children: "\u0627\u0644\u0645\u0635\u0627\u062F\u0631" })
         ] }),
         /* @__PURE__ */ jsx(SearchBox, {}),
@@ -21965,6 +22795,7 @@ Public License instead of this License.`;
         /* @__PURE__ */ jsx(Route, { path: "/", element: /* @__PURE__ */ jsx(Home, { done, opened, progressText, progressLink }) }),
         /* @__PURE__ */ jsx(Route, { path: "/letters", element: /* @__PURE__ */ jsx(AlphabetPage, {}) }),
         /* @__PURE__ */ jsx(Route, { path: "/letters/sounds", element: /* @__PURE__ */ jsx(LettersPage, {}) }),
+        /* @__PURE__ */ jsx(Route, { path: "/pronunciation", element: /* @__PURE__ */ jsx(PronunciationPage, {}) }),
         /* @__PURE__ */ jsx(Route, { path: "/reading", element: /* @__PURE__ */ jsx(ReadingIndex, {}) }),
         /* @__PURE__ */ jsx(Route, { path: "/checkup", element: /* @__PURE__ */ jsx(CheckupPage, { id: checkups[0].id }) }),
         checkupRoutes,
