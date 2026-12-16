@@ -9122,61 +9122,6 @@ body {
   color: var(--ink);
   margin: 0 0 6px;
 }
-.en-update {
-  position: fixed;
-  inset-inline-start: 14px;
-  bottom: 14px;
-  z-index: 25;
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  font-family: var(--font-body);
-}
-.en-update-note {
-  background: var(--accent);
-  color: #fff;
-  font-size: 13px;
-  font-weight: 600;
-  padding: 8px 14px;
-  border-radius: 999px;
-  box-shadow: var(--shadow-1);
-}
-.en-update-btn {
-  min-height: 40px;
-  padding: 0 16px;
-  border-radius: 999px;
-  cursor: pointer;
-  border: 1px solid var(--line);
-  background: var(--surf);
-  color: var(--ink-2);
-  font: inherit;
-  font-size: 13.5px;
-  font-weight: 600;
-  box-shadow: var(--shadow-1);
-  transition:
-    background 140ms ease,
-    color 140ms ease,
-    border-color 140ms ease;
-}
-.en-update-btn:hover {
-  border-color: var(--accent);
-  color: var(--accent-ink);
-}
-.en-update.is-fresh .en-update-btn {
-  border-color: var(--accent);
-  color: var(--accent-ink);
-  background: var(--accent-wash);
-}
-.en-update-btn:disabled {
-  opacity: .7;
-  cursor: default;
-}
-@media (max-width: 640px) {
-  .en-update {
-    bottom: 10px;
-    inset-inline-start: 10px;
-  }
-}
 .en-sheet {
   inset-inline: 0;
   bottom: 12px;
@@ -9291,36 +9236,6 @@ body {
 .en-sheet-vol input[type=range] {
   width: 108px;
   accent-color: var(--accent);
-}
-.en-update {
-  z-index: 95;
-  pointer-events: none;
-}
-.en-update-note,
-.en-update-btn {
-  pointer-events: auto;
-  min-height: 44px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font: inherit;
-  cursor: pointer;
-  position: relative;
-}
-.en-update-note {
-  border: 0;
-  padding: 0 18px;
-  font-size: 14px;
-  font-weight: 700;
-  border-radius: 999px;
-  background: var(--accent);
-  color: #fff;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, .18);
-}
-.en-update-btn {
-  padding: 0 18px;
-  font-size: 14px;
-  font-weight: 700;
 }
 .en-card-list {
   list-style: none;
@@ -9529,31 +9444,10 @@ body {
   body {
     padding-bottom: 76px;
   }
-  .en-update-note,
-  .en-update-btn {
-    min-height: 40px;
-    font-size: 13px;
-    padding: 0 14px;
-  }
-  .en-update {
-    bottom: 8px;
-    inset-inline-start: 8px;
-  }
 }
 @media (max-width: 640px) {
   .en-dash {
     margin-bottom: 58px;
-  }
-}
-@media (max-width: 640px) {
-  .en-update {
-    inset-inline-start: auto;
-    inset-inline-end: 10px;
-  }
-}
-@media (max-width: 640px) {
-  .en-update:not(.is-fresh) .en-update-btn {
-    display: none;
   }
 }
 :where(a, button, input, select, textarea, [tabindex]):focus-visible {

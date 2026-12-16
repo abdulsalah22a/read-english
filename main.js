@@ -29945,100 +29945,6 @@ Public License instead of this License.`;
       ] })
     ] });
   }
-  function loadedBuild() {
-    const tag = document.querySelector('script[src*="main.js"]');
-    const match = tag && tag.src.match(/[?&]v=(\d+)/);
-    return match ? match[1] : "";
-  }
-  var PRESS_KEY = "read-english.update-pressed";
-  function updateHref() {
-    try {
-      const url = new URL(window.location.href);
-      url.searchParams.set("u", String(Date.now()));
-      return url.toString();
-    } catch {
-      return window.location.href;
-    }
-  }
-  function UpdateControl() {
-    const [build] = useState(() => loadedBuild());
-    const [fresh, setFresh] = useState(null);
-    const [busy, setBusy] = useState(false);
-    const [href, setHref] = useState(() => updateHref());
-    const [pressed, setPressed] = useState(() => {
-      try {
-        const at = Number(window.sessionStorage.getItem(PRESS_KEY) || 0);
-        return Number.isFinite(at) && at > 0 && Date.now() - at < 10 * 60 * 1e3;
-      } catch {
-        return false;
-      }
-    });
-    useEffect(() => {
-      if (!build) return;
-      let alive = true;
-      const check = async () => {
-        try {
-          const response = await fetch(`index.html?probe=${Date.now()}`, { cache: "no-store" });
-          if (!response.ok) return;
-          const text = await response.text();
-          const match = text.match(/main\.js\?v=(\d+)/);
-          if (!alive || !match) return;
-          if (match[1] !== build) {
-            setFresh(match[1]);
-            setHref(updateHref());
-          } else {
-            setFresh(null);
-            try {
-              window.sessionStorage.removeItem(PRESS_KEY);
-            } catch {
-            }
-            setPressed(false);
-          }
-        } catch {
-        }
-      };
-      const timer = window.setInterval(check, 6e4);
-      const onVisible = () => {
-        if (document.visibilityState === "visible") check();
-      };
-      document.addEventListener("visibilitychange", onVisible);
-      const first = window.setTimeout(check, 3e3);
-      return () => {
-        alive = false;
-        window.clearInterval(timer);
-        window.clearTimeout(first);
-        document.removeEventListener("visibilitychange", onVisible);
-      };
-    }, [build]);
-    const reload = () => {
-      setBusy(true);
-      try {
-        window.sessionStorage.setItem(PRESS_KEY, String(Date.now()));
-      } catch {
-      }
-      const url = new URL(window.location.href);
-      url.searchParams.set("u", String(Date.now()));
-      window.location.replace(url.toString());
-    };
-    const noteText = pressed && fresh ? "\u0644\u0633\u0647 \u0628\u064A\u0646\u0632\u0644 \u0639\u0644\u0649 \u0627\u0644\u0633\u064A\u0631\u0641\u0631 \u2014 \u062C\u0631\u0651\u0628 \u0628\u0639\u062F \u062F\u0642\u064A\u0642\u0629" : "\u0641\u064A\u0647 \u062A\u062D\u062F\u064A\u062B \u062C\u062F\u064A\u062F \u2014 \u062F\u0648\u0633 \u062A\u062D\u062F\u064A\u062B";
-    const press = () => {
-      setBusy(true);
-      try {
-        window.sessionStorage.setItem(PRESS_KEY, String(Date.now()));
-      } catch {
-      }
-    };
-    return /* @__PURE__ */ jsxs("div", { className: fresh ? "en-update is-fresh" : "en-update", children: [
-      fresh ? /* @__PURE__ */ jsx("button", { type: "button", className: "en-update-note", onClick: () => {
-        press();
-        window.location.replace(href);
-      }, disabled: busy, children: noteText }) : null,
-      /* @__PURE__ */ jsx("button", { type: "button", className: "en-update-btn", onClick: () => {
-        press();
-        window.location.replace(href);
-      }, disabled: busy, "aria-label": "\u062A\u062D\u062F\u064A\u062B \u0627\u0644\u0635\u0641\u062D\u0629 \u0644\u0623\u062D\u062F\u062B \u0646\u0633\u062E\u0629", children: busy ? "\u0628\u064A\u062D\u062F\u0651\u062B\u2026" : "\u062A\u062D\u062F\u064A\u062B" })
-    ] });
-  }
   function Home({ done, opened, progressText, progressLink }) {
     const next = lessons.find((lesson) => !done.includes(lesson.id));
     const nextUnit = next ? unitOf(next) : void 0;
@@ -30634,7 +30540,6 @@ Public License instead of this License.`;
           lesson.id
         ))
       ] }),
-      /* @__PURE__ */ jsx(UpdateControl, {}),
       /* @__PURE__ */ jsxs(Closing, { children: [
         "\u0627\u0644\u0635\u0648\u062A \u0645\u0646 \u0627\u0644\u0645\u062A\u0635\u0641\u062D \u0646\u0641\u0633\u0647\u060C \u0645\u0641\u064A\u0634 \u0623\u064A \u062E\u062F\u0645\u0629 \u0645\u062F\u0641\u0648\u0639\u0629. \u0627\u0644\u0634\u0631\u062D \u0648\u0627\u0644\u0642\u0648\u0627\u0639\u062F \u0645\u0643\u062A\u0648\u0628\u064A\u0646 \u0644\u0644\u0642\u0631\u0627\u0621\u0629 \u0645\u0631\u0629 \u0648\u0627\u062D\u062F\u0629\u060C \u0648\u0627\u0644\u062A\u0643\u0631\u0627\u0631 \u0647\u0648 \u0627\u0644\u0644\u064A \u0628\u064A\u062B\u0628\u0651\u062A. \u0627\u0644\u0642\u0627\u0645\u0648\u0633 \u0627\u0644\u0639\u0627\u0645 \u0645\u0646 FreeDict English-Arabic (Arabeyes Wordlist) \u0628\u0631\u062E\u0635\u0629 GPL-2.0\u060C \u0648\u0627\u0644\u0623\u0645\u062B\u0644\u0629 \u0645\u0646 Tatoeba \u0628\u0631\u062E\u0635\u0629 CC BY 2.0\u060C \u0648\u0627\u0644\u062E\u0637\u0648\u0637 \u0628\u0631\u062E\u0635\u0629 SIL OFL 1.1 \u2014 \u0627\u0644\u062A\u0641\u0627\u0635\u064A\u0644 \u0648\u0646\u0635\u0648\u0635 \u0627\u0644\u0631\u062E\u0635 \u0641\u064A ",
         /* @__PURE__ */ jsx(Link, { to: "/sources", children: "\u0627\u0644\u0645\u0635\u0627\u062F\u0631 \u0648\u0627\u0644\u0631\u062E\u0635" }),
