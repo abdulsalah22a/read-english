@@ -1,6 +1,6 @@
 /* Read English service worker: the shell comes from cache on a repeat visit,
    and a new deploy is picked up in the background. */
-const VERSION = '20261216214036';
+const VERSION = '20261217010000';
 const CACHE = 'read-english-' + VERSION;
 const SHELL = ['./', 'index.html', 'main.css?v=' + VERSION, 'main.js?v=' + VERSION];
 
