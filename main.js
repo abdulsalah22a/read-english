@@ -20258,7 +20258,7 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
   }
 
   // src/checkup.tsx
-  var checkups2 = [
+  var checkups = [
     {
       id: "c1",
       name: "\u0627\u0644\u0641\u062D\u0635 \u0627\u0644\u0623\u0648\u0644",
@@ -20372,7 +20372,7 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
     }
   ];
   function CheckupPage({ id: id2 }) {
-    const checkup = useMemo(() => checkups2.find((entry) => entry.id === id2) || checkups2[0], [id2]);
+    const checkup = useMemo(() => checkups.find((entry) => entry.id === id2) || checkups[0], [id2]);
     const [stage, setStage] = useState("words");
     const [known, setKnown] = useState({});
     const [seen, setSeen] = useState({});
@@ -20529,7 +20529,7 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
               setSeen({});
               setAnswers({});
             }, children: "\u0623\u0639\u062F \u0627\u0644\u0641\u062D\u0635" }),
-            checkups2.filter((entry) => entry.id !== checkup.id).map((entry) => /* @__PURE__ */ jsx(Link, { to: `/checkup/${entry.id}`, className: "file-button is-compact", children: entry.name }, entry.id)),
+            checkups.filter((entry) => entry.id !== checkup.id).map((entry) => /* @__PURE__ */ jsx(Link, { to: `/checkup/${entry.id}`, className: "file-button is-compact", children: entry.name }, entry.id)),
             /* @__PURE__ */ jsx(Link, { to: "/", className: "file-button is-compact", children: "\u0627\u0644\u062E\u0637\u0629" })
           ] })
         ] })
