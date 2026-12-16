@@ -2836,6 +2836,34 @@ html[data-size="3"] .file-card {
 .en-pr-card-top .en-pr-play {
   order: 0;
 }
+.en-topnav {
+  flex-wrap: wrap !important;
+  row-gap: 6px;
+}
+.en-topnav > * {
+  flex: 0 1 auto !important;
+  min-width: 0;
+}
+.en-topnav .file-nav {
+  flex-wrap: wrap !important;
+}
+.en-cats {
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)) !important;
+}
+.en-hero {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+.en-hero-img {
+  max-width: 100% !important;
+  height: auto !important;
+  max-height: 240px !important;
+}
+.en-hero-copy,
+.en-hero-art,
+.en-cat,
+.en-cat-text {
+  min-width: 0 !important;
+}
 
 /* src/theme.css */
 html,
