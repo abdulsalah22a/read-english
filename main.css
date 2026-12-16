@@ -9402,3 +9402,77 @@ body {
 .en-card-main {
   justify-items: start;
 }
+.en-dash {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.en-dash-stat {
+  display: grid;
+  gap: 2px;
+  justify-items: center;
+  padding: 12px 10px;
+  background: var(--surf);
+  border: 1px solid var(--line);
+  border-radius: var(--panel-radius, 14px);
+}
+.en-dash-num {
+  font-family: var(--ds-font-display);
+  font-size: 24px;
+  line-height: 1.2;
+  color: var(--ink);
+}
+.en-dash-lab {
+  font-size: 12px;
+  color: var(--ink-4);
+}
+.en-dash-go {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: var(--panel-radius, 14px);
+  background: var(--accent-wash);
+  border: 1px solid var(--accent);
+  color: var(--accent-ink);
+  text-decoration: none;
+  font-weight: 700;
+}
+.en-dash-go-lab {
+  font-size: 13px;
+  opacity: .85;
+}
+.en-dash-go-title {
+  font-family: var(--ds-font-display);
+  font-size: 17px;
+}
+.en-dash-go:hover {
+  background: var(--accent);
+  color: #fff;
+}
+.en-lesson .en-photos img,
+.en-photos img {
+  max-height: 220px;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.en-photos {
+  border-radius: var(--panel-radius, 14px);
+  overflow: hidden;
+}
+.en-lesson .file-photo-zoom,
+.file-photo-zoom {
+  border-radius: var(--panel-radius, 14px);
+  overflow: hidden;
+}
+.en-lesson .file-photo-zoom img,
+.file-photo-zoom img {
+  max-height: 220px;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}

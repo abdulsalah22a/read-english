@@ -14185,9 +14185,6 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
   var react_default = fM;
   var { useState, useEffect, useLayoutEffect, useMemo, useCallback, useRef, useId, useReducer, useContext, createElement, createContext, Fragment, forwardRef, memo, Children, isValidElement, cloneElement, StrictMode } = fM;
 
-  // src/photos/cover.jpg
-  var cover_default = "./assets/G3SW6RCD.jpg";
-
   // src/videos.ts
   var lessonVideos = {
     u1l1: { src: "videos/u1l1.mp4", seconds: 261 },
@@ -29949,9 +29946,29 @@ Public License instead of this License.`;
           intro: "\u0645\u0633\u0627\u0631 \u0648\u0627\u062D\u062F: \u0635\u0648\u062A \u0627\u0644\u062D\u0631\u0641\u060C \u0628\u0639\u062F\u064A\u0646 \u0627\u0644\u0642\u0627\u0639\u062F\u0629\u060C \u0628\u0639\u062F\u064A\u0646 \u0643\u0644\u0645\u0627\u062A \u062D\u0642\u064A\u0642\u064A\u0629\u060C \u0628\u0639\u062F\u064A\u0646 \u062C\u0645\u0644\u0629\u060C \u0648\u0641\u064A \u0627\u0644\u0622\u062E\u0631 \u062A\u0645\u0631\u064A\u0646. \u0643\u0644 \u0627\u0644\u0634\u0631\u062D \u0628\u0627\u0644\u0639\u0631\u0628\u064A\u060C \u0648\u0643\u0644 \u0635\u0648\u062A \u0628\u062A\u0633\u0645\u0639\u0647 \u0645\u0646 \u0627\u0644\u0645\u062A\u0635\u0641\u062D."
         }
       ),
-      /* @__PURE__ */ jsx(Photos, { items: [{ src: cover_default, alt: "\u0631\u0633\u0645 \u062A\u0648\u0636\u064A\u062D\u064A \u0644\u0643\u062A\u0627\u0628 \u0645\u0641\u062A\u0648\u062D" }], label: "\u0635\u0648\u0631\u0629 \u062A\u0648\u0636\u064A\u062D\u064A\u0629" }),
       /* @__PURE__ */ jsx(Caption, { children: `${units.length} \u0648\u062D\u062F\u0629 \u0648${totalLessons} \u062F\u0631\u0633. \u0627\u0644\u0641\u064A\u062F\u064A\u0648\u0647\u0627\u062A \u0643\u0644\u0647\u0627 ${spokenLength(totalVideoSeconds)}\u060C \u0648\u0623\u0642\u0635\u0631 \u0641\u064A\u062F\u064A\u0648 ${clock(shortestVideo)} \u0648\u0623\u0637\u0648\u0644 \u0648\u0627\u062D\u062F ${clock(longestVideo)}.` }),
       /* @__PURE__ */ jsxs(Group, { label: "\u062A\u0642\u062F\u0645\u0643", heading: "\u0627\u0646\u062A \u0648\u0627\u0642\u0641 \u0641\u064A\u0646", children: [
+        /* @__PURE__ */ jsxs("div", { className: "en-dash", children: [
+          /* @__PURE__ */ jsxs("div", { className: "en-dash-stat", children: [
+            /* @__PURE__ */ jsx("span", { className: "en-dash-num", children: done.length }),
+            /* @__PURE__ */ jsx("span", { className: "en-dash-lab", children: "\u062F\u0631\u0633 \u062E\u0644\u0635\u062A\u0647" })
+          ] }),
+          /* @__PURE__ */ jsxs("div", { className: "en-dash-stat", children: [
+            /* @__PURE__ */ jsx("span", { className: "en-dash-num", children: opened.length }),
+            /* @__PURE__ */ jsx("span", { className: "en-dash-lab", children: "\u062F\u0631\u0633 \u0641\u062A\u062D\u062A\u0647" })
+          ] }),
+          /* @__PURE__ */ jsxs("div", { className: "en-dash-stat", children: [
+            /* @__PURE__ */ jsxs("span", { className: "en-dash-num", children: [
+              Math.round(done.length / totalLessons * 100),
+              "%"
+            ] }),
+            /* @__PURE__ */ jsx("span", { className: "en-dash-lab", children: "\u0645\u0646 \u0627\u0644\u0643\u0648\u0631\u0633" })
+          ] }),
+          next ? /* @__PURE__ */ jsxs(Link, { to: `/lesson/${next.id}`, className: "en-dash-go", children: [
+            /* @__PURE__ */ jsx("span", { className: "en-dash-go-lab", children: "\u0643\u0645\u0651\u0644 \u0645\u0646 \u0647\u0646\u0627" }),
+            /* @__PURE__ */ jsx("span", { className: "en-dash-go-title", children: next.title })
+          ] }) : null
+        ] }),
         /* @__PURE__ */ jsx("div", { className: "en-progress", "aria-hidden": "true", children: /* @__PURE__ */ jsx("div", { className: "en-progress-fill", style: { width: `${Math.round(opened.length / totalLessons * 100)}%` } }) }),
         /* @__PURE__ */ jsxs("p", { className: "en-home-line", children: [
           "\u0641\u062A\u062D\u062A ",
