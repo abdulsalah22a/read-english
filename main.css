@@ -9267,3 +9267,28 @@ body {
   min-width: 0;
   overflow-wrap: anywhere;
 }
+.en-sheet-audio {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.en-sheet-src {
+  font-size: 12px;
+  color: var(--ink-4);
+}
+.en-sheet-src.is-rec {
+  color: var(--ok, var(--ink-3));
+}
+.en-sheet-vol {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--ink-3);
+}
+.en-sheet-vol input[type=range] {
+  width: 108px;
+  accent-color: var(--accent);
+}
