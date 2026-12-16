@@ -27451,6 +27451,7 @@ zucchini	Zucchini has water and fiber.	\u062A\u062D\u062A\u0648\u064A \u0627\u06
     useEffect(() => {
       setLocalAccent(getAccent());
     }, [open.key]);
+    useEffect(() => onAccentChange((next) => setLocalAccent(next)), []);
     useEffect(() => {
       const onKey = (event) => {
         if (event.key === "Escape") onClose();
@@ -27468,6 +27469,8 @@ zucchini	Zucchini has water and fiber.	\u062A\u062D\u062A\u0648\u064A \u0627\u06
       speak(open.word, 0.9, next);
     };
     const onDown = (event) => {
+      const target = event.target;
+      if (target && target.closest("button, input, label, a")) return;
       drag.current = { y: event.clientY, x: event.clientX };
       const node = event.currentTarget;
       try {
@@ -27517,7 +27520,28 @@ zucchini	Zucchini has water and fiber.	\u062A\u062D\u062A\u0648\u064A \u0627\u06
                   "\u2190 ",
                   general.via
                 ] }) : null,
-                /* @__PURE__ */ jsx("button", { type: "button", className: "en-sheet-x", onClick: onClose, "aria-label": "\u0627\u0642\u0641\u0644", children: /* @__PURE__ */ jsx("svg", { viewBox: "0 0 16 16", width: "16", height: "16", "aria-hidden": "true", focusable: "false", children: /* @__PURE__ */ jsx("path", { d: "M3.5 3.5l9 9M12.5 3.5l-9 9", stroke: "currentColor", strokeWidth: "1.8", strokeLinecap: "round", fill: "none" }) }) })
+                /* @__PURE__ */ jsx(
+                  "button",
+                  {
+                    type: "button",
+                    className: "en-sheet-x",
+                    onClick: (event) => {
+                      event.stopPropagation();
+                      onClose();
+                    },
+                    onPointerDown: (event) => {
+                      event.stopPropagation();
+                    },
+                    onPointerUp: (event) => {
+                      event.stopPropagation();
+                    },
+                    onPointerMove: (event) => {
+                      event.stopPropagation();
+                    },
+                    "aria-label": "\u0627\u0642\u0641\u0644",
+                    children: /* @__PURE__ */ jsx("svg", { viewBox: "0 0 16 16", width: "16", height: "16", "aria-hidden": "true", focusable: "false", children: /* @__PURE__ */ jsx("path", { d: "M3.5 3.5l9 9M12.5 3.5l-9 9", stroke: "currentColor", strokeWidth: "1.8", strokeLinecap: "round", fill: "none" }) })
+                  }
+                )
               ]
             }
           ),
