@@ -14673,10 +14673,7 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
     return text.trim().toLowerCase().replace(/[.!?,;:"'()\u2018\u2019\u201c\u201d]/g, "");
   }
   function recordingFor(text, accent = currentAccent) {
-    if (!recordings) {
-      void loadRecordings();
-      return null;
-    }
+    if (!recordings) loadRecordings();
     const entry = recordings[key(text)];
     if (!entry) return null;
     return entry[accent] || null;
