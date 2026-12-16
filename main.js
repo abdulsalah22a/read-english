@@ -14185,6 +14185,9 @@ ${String(e6)}`), new Response(r6, { status: 500, headers: { "Content-Type": "tex
   var react_default = fM;
   var { useState, useEffect, useLayoutEffect, useMemo, useCallback, useRef, useId, useReducer, useContext, createElement, createContext, Fragment, forwardRef, memo, Children, isValidElement, cloneElement, StrictMode } = fM;
 
+  // src/photos/cover.jpg
+  var cover_default = "./assets/G3SW6RCD.jpg";
+
   // src/videos.ts
   var lessonVideos = {
     u1l1: { src: "videos/u1l1.mp4", seconds: 261 },
@@ -30038,15 +30041,131 @@ Public License instead of this License.`;
     const nextUnit = next ? unitOf(next) : void 0;
     const [closedUnits, setClosedUnits] = useState([]);
     return /* @__PURE__ */ jsxs(Fragment2, { children: [
-      /* @__PURE__ */ jsx(
-        Header,
-        {
-          title: "\u0627\u0642\u0631\u0627 \u0627\u0644\u0625\u0646\u062C\u0644\u064A\u0632\u064A \u0645\u0646 \u0627\u0644\u0635\u0641\u0631",
-          fact: `${done.length} \u0645\u0646 ${totalLessons} \u062F\u0631\u0633`,
-          factKnown: done.length > 0,
-          intro: "\u0645\u0633\u0627\u0631 \u0648\u0627\u062D\u062F: \u0635\u0648\u062A \u0627\u0644\u062D\u0631\u0641\u060C \u0628\u0639\u062F\u064A\u0646 \u0627\u0644\u0642\u0627\u0639\u062F\u0629\u060C \u0628\u0639\u062F\u064A\u0646 \u0643\u0644\u0645\u0627\u062A \u062D\u0642\u064A\u0642\u064A\u0629\u060C \u0628\u0639\u062F\u064A\u0646 \u062C\u0645\u0644\u0629\u060C \u0648\u0641\u064A \u0627\u0644\u0622\u062E\u0631 \u062A\u0645\u0631\u064A\u0646. \u0643\u0644 \u0627\u0644\u0634\u0631\u062D \u0628\u0627\u0644\u0639\u0631\u0628\u064A\u060C \u0648\u0643\u0644 \u0635\u0648\u062A \u0628\u062A\u0633\u0645\u0639\u0647 \u0645\u0646 \u0627\u0644\u0645\u062A\u0635\u0641\u062D."
-        }
-      ),
+      /* @__PURE__ */ jsxs("section", { className: "en-hero", "aria-labelledby": "en-hero-h", children: [
+        /* @__PURE__ */ jsxs("div", { className: "en-hero-copy", children: [
+          /* @__PURE__ */ jsx("p", { className: "en-hero-kicker", children: "\u0645\u0646 \u0627\u0644\u0635\u0641\u0631 \u0644\u062D\u062F \u0645\u0627 \u062A\u0642\u0631\u0627 \u0644\u0648\u062D\u062F\u0643" }),
+          /* @__PURE__ */ jsxs("h1", { id: "en-hero-h", className: "en-hero-title", children: [
+            "\u0627\u0642\u0631\u0627 ",
+            /* @__PURE__ */ jsx("span", { className: "en-hero-mark", children: "\u0627\u0644\u0625\u0646\u062C\u0644\u064A\u0632\u064A" }),
+            " \u0645\u0646 \u0627\u0644\u0635\u0641\u0631"
+          ] }),
+          /* @__PURE__ */ jsx("p", { className: "en-hero-sub", children: "\u0635\u0648\u062A \u0627\u0644\u062D\u0631\u0641\u060C \u0628\u0639\u062F\u064A\u0646 \u0627\u0644\u0642\u0627\u0639\u062F\u0629\u060C \u0628\u0639\u062F\u064A\u0646 \u0643\u0644\u0645\u0629 \u062D\u0642\u064A\u0642\u064A\u0629\u060C \u0648\u0628\u0639\u062F\u0647\u0627 \u062C\u0645\u0644\u0629\u060C \u0648\u0641\u064A \u0627\u0644\u0622\u062E\u0631 \u062A\u0645\u0631\u064A\u0646. \u0627\u0644\u0634\u0631\u062D \u0643\u0644\u0647 \u0628\u0627\u0644\u0639\u0631\u0628\u064A\u060C \u0648\u0643\u0644 \u0635\u0648\u062A \u0628\u062A\u0633\u0645\u0639\u0647 \u0645\u0646 \u0627\u0644\u0645\u062A\u0635\u0641\u062D." }),
+          /* @__PURE__ */ jsxs("div", { className: "en-hero-actions", children: [
+            /* @__PURE__ */ jsxs(Link, { to: next ? `/lesson/${next.id}` : "/review", className: "en-hero-cta", children: [
+              next ? "\u0627\u0628\u062F\u0623 \u0627\u0644\u062A\u0639\u0644\u0651\u0645" : "\u0631\u0627\u062C\u0639 \u0645\u0646 \u0627\u0644\u0623\u0648\u0644",
+              /* @__PURE__ */ jsx("span", { className: "en-hero-arrow", "aria-hidden": "true", children: "\u2190" })
+            ] }),
+            /* @__PURE__ */ jsxs("span", { className: "en-hero-count", children: [
+              done.length,
+              " \u0645\u0646 ",
+              totalLessons,
+              " \u062F\u0631\u0633 \u062E\u0644\u0635\u062A\u0647"
+            ] })
+          ] }),
+          /* @__PURE__ */ jsxs("ul", { className: "en-hero-proof", children: [
+            /* @__PURE__ */ jsx("li", { children: "\u0645\u062C\u0627\u0646\u064A \u0628\u0627\u0644\u0643\u0627\u0645\u0644" }),
+            /* @__PURE__ */ jsx("li", { children: "\u0645\u0646 \u063A\u064A\u0631 \u062A\u0633\u062C\u064A\u0644" }),
+            /* @__PURE__ */ jsx("li", { children: "\u0635\u0648\u062A \u0623\u0645\u0631\u064A\u0643\u064A \u0648\u0628\u0631\u064A\u0637\u0627\u0646\u064A" })
+          ] })
+        ] }),
+        /* @__PURE__ */ jsxs("div", { className: "en-hero-art", children: [
+          /* @__PURE__ */ jsx("img", { src: cover_default, alt: "", className: "en-hero-img", width: 1240, height: 930, loading: "eager", decoding: "async" }),
+          /* @__PURE__ */ jsx("p", { className: "en-hero-art-note", children: "Dream big \xB7 \u0627\u0642\u0631\u0627 \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0647" })
+        ] })
+      ] }),
+      /* @__PURE__ */ jsxs("nav", { className: "en-cats", "aria-label": "\u0645\u062F\u0627\u062E\u0644 \u0633\u0631\u064A\u0639\u0629", children: [
+        /* @__PURE__ */ jsxs(Link, { to: "/letters", className: "en-cat is-blue", children: [
+          /* @__PURE__ */ jsx("span", { className: "en-cat-ic", "aria-hidden": "true", children: "Aa" }),
+          /* @__PURE__ */ jsxs("span", { className: "en-cat-text", children: [
+            /* @__PURE__ */ jsx("b", { children: "\u0627\u0644\u062D\u0631\u0648\u0641" }),
+            /* @__PURE__ */ jsx("small", { children: "\u0627\u0644\u0634\u0643\u0644 \u0648\u0627\u0644\u0635\u0648\u062A" })
+          ] })
+        ] }),
+        /* @__PURE__ */ jsxs(Link, { to: "/practice", className: "en-cat is-green", children: [
+          /* @__PURE__ */ jsx("span", { className: "en-cat-ic", "aria-hidden": "true", children: "/\u0259/" }),
+          /* @__PURE__ */ jsxs("span", { className: "en-cat-text", children: [
+            /* @__PURE__ */ jsx("b", { children: "\u0627\u0644\u0646\u0637\u0642" }),
+            /* @__PURE__ */ jsx("small", { children: "\u0627\u0633\u0645\u0639 \u0648\u0643\u0631\u0651\u0631" })
+          ] })
+        ] }),
+        /* @__PURE__ */ jsxs(Link, { to: "/review", className: "en-cat is-violet", children: [
+          /* @__PURE__ */ jsx("span", { className: "en-cat-ic", "aria-hidden": "true", children: "W" }),
+          /* @__PURE__ */ jsxs("span", { className: "en-cat-text", children: [
+            /* @__PURE__ */ jsx("b", { children: "\u0627\u0644\u0643\u0644\u0645\u0627\u062A" }),
+            /* @__PURE__ */ jsx("small", { children: "\u0645\u0639\u0646\u0649 \u0648\u0635\u0648\u062A" })
+          ] })
+        ] }),
+        /* @__PURE__ */ jsxs(Link, { to: "/reading", className: "en-cat is-amber", children: [
+          /* @__PURE__ */ jsx("span", { className: "en-cat-ic", "aria-hidden": "true", children: "\xB6" }),
+          /* @__PURE__ */ jsxs("span", { className: "en-cat-text", children: [
+            /* @__PURE__ */ jsx("b", { children: "\u0627\u0644\u0642\u0631\u0627\u0621\u0629" }),
+            /* @__PURE__ */ jsx("small", { children: "\u0646\u0635 \u0643\u0627\u0645\u0644" })
+          ] })
+        ] }),
+        /* @__PURE__ */ jsxs(Link, { to: "/checkup", className: "en-cat is-teal", children: [
+          /* @__PURE__ */ jsx("span", { className: "en-cat-ic", "aria-hidden": "true", children: "\u2713" }),
+          /* @__PURE__ */ jsxs("span", { className: "en-cat-text", children: [
+            /* @__PURE__ */ jsx("b", { children: "\u0627\u0644\u0641\u062D\u0635" }),
+            /* @__PURE__ */ jsx("small", { children: "\u0627\u0639\u0631\u0641 \u0645\u0633\u062A\u0648\u0627\u0643" })
+          ] })
+        ] })
+      ] }),
+      /* @__PURE__ */ jsxs("div", { className: "en-band", children: [
+        /* @__PURE__ */ jsxs("section", { className: "en-path", "aria-labelledby": "en-path-h", children: [
+          /* @__PURE__ */ jsx("h2", { id: "en-path-h", className: "en-band-head", children: "\u0645\u0633\u0627\u0631 \u0627\u0644\u062A\u0639\u0644\u0651\u0645" }),
+          /* @__PURE__ */ jsxs("ol", { className: "en-path-steps", children: [
+            /* @__PURE__ */ jsx("li", { children: /* @__PURE__ */ jsxs(Link, { to: "/letters", children: [
+              /* @__PURE__ */ jsx("span", { className: "en-step-num", children: "1" }),
+              /* @__PURE__ */ jsx("span", { className: "en-step-lab", children: "\u0627\u0644\u062D\u0631\u0648\u0641" })
+            ] }) }),
+            /* @__PURE__ */ jsx("li", { children: /* @__PURE__ */ jsxs(Link, { to: "/practice", children: [
+              /* @__PURE__ */ jsx("span", { className: "en-step-num", children: "2" }),
+              /* @__PURE__ */ jsx("span", { className: "en-step-lab", children: "\u0627\u0644\u0627\u0633\u062A\u0645\u0627\u0639" })
+            ] }) }),
+            /* @__PURE__ */ jsx("li", { children: /* @__PURE__ */ jsxs(Link, { to: "/review", children: [
+              /* @__PURE__ */ jsx("span", { className: "en-step-num", children: "3" }),
+              /* @__PURE__ */ jsx("span", { className: "en-step-lab", children: "\u0627\u0644\u0643\u0644\u0645\u0627\u062A" })
+            ] }) }),
+            /* @__PURE__ */ jsx("li", { children: /* @__PURE__ */ jsxs(Link, { to: "/reading", children: [
+              /* @__PURE__ */ jsx("span", { className: "en-step-num", children: "4" }),
+              /* @__PURE__ */ jsx("span", { className: "en-step-lab", children: "\u0627\u0644\u0646\u0635\u0648\u0635" })
+            ] }) }),
+            /* @__PURE__ */ jsx("li", { children: /* @__PURE__ */ jsxs(Link, { to: "/checkup", children: [
+              /* @__PURE__ */ jsx("span", { className: "en-step-num", children: "5" }),
+              /* @__PURE__ */ jsx("span", { className: "en-step-lab", children: "\u0627\u0644\u0641\u062D\u0635" })
+            ] }) })
+          ] })
+        ] }),
+        /* @__PURE__ */ jsxs("aside", { className: "en-trophy", "aria-label": "\u062A\u0642\u062F\u0645\u0643 \u0641\u064A \u0627\u0644\u0643\u0648\u0631\u0633", children: [
+          /* @__PURE__ */ jsx("h2", { className: "en-band-head", children: "\u0627\u0646\u062A \u0648\u0627\u0642\u0641 \u0641\u064A\u0646" }),
+          /* @__PURE__ */ jsxs("div", { className: "en-trophy-row", children: [
+            /* @__PURE__ */ jsxs("svg", { className: "en-trophy-ic", viewBox: "0 0 24 24", "aria-hidden": "true", focusable: "false", children: [
+              /* @__PURE__ */ jsx("path", { d: "M7 4h10v3a5 5 0 0 1-10 0V4Z", fill: "currentColor", opacity: ".9" }),
+              /* @__PURE__ */ jsx("path", { d: "M7 5H4v1.5A3.5 3.5 0 0 0 7.5 10H8M17 5h3v1.5A3.5 3.5 0 0 1 16.5 10H16", fill: "none", stroke: "currentColor", strokeWidth: "1.4", strokeLinecap: "round" }),
+              /* @__PURE__ */ jsx("path", { d: "M11 12h2v4h-2z", fill: "currentColor", opacity: ".7" }),
+              /* @__PURE__ */ jsx("path", { d: "M8.5 19h7", stroke: "currentColor", strokeWidth: "1.6", strokeLinecap: "round" }),
+              /* @__PURE__ */ jsx("path", { d: "M9.5 16.5h5l.6 2.5h-6.2z", fill: "currentColor", opacity: ".85" })
+            ] }),
+            /* @__PURE__ */ jsxs("div", { children: [
+              /* @__PURE__ */ jsxs("p", { className: "en-trophy-num", children: [
+                Math.round(done.length / totalLessons * 100),
+                "%"
+              ] }),
+              /* @__PURE__ */ jsx("p", { className: "en-trophy-lab", children: "\u0645\u0646 \u0627\u0644\u0643\u0648\u0631\u0633 \u062E\u0644\u0635\u062A\u0647" })
+            ] })
+          ] }),
+          /* @__PURE__ */ jsxs("p", { className: "en-trophy-line", children: [
+            "\u0641\u062A\u062D\u062A ",
+            /* @__PURE__ */ jsx("b", { children: opened.length }),
+            " \u0645\u0646 ",
+            totalLessons,
+            " \u062F\u0631\u0633\u060C \u0648\u062E\u0644\u0635\u062A ",
+            /* @__PURE__ */ jsx("b", { children: done.length }),
+            "."
+          ] }),
+          /* @__PURE__ */ jsx(Link, { to: next ? `/lesson/${next.id}` : "/review", className: "en-trophy-cta", children: next ? "\u0643\u0645\u0651\u0644 \u0645\u0646 \u0647\u0646\u0627" : "\u0631\u0627\u062C\u0639 \u0645\u0646 \u0627\u0644\u0623\u0648\u0644" })
+        ] })
+      ] }),
       /* @__PURE__ */ jsx(Caption, { children: `${units.length} \u0648\u062D\u062F\u0629 \u0648${totalLessons} \u062F\u0631\u0633. \u0627\u0644\u0641\u064A\u062F\u064A\u0648\u0647\u0627\u062A \u0643\u0644\u0647\u0627 ${spokenLength(totalVideoSeconds)}\u060C \u0648\u0623\u0642\u0635\u0631 \u0641\u064A\u062F\u064A\u0648 ${clock(shortestVideo)} \u0648\u0623\u0637\u0648\u0644 \u0648\u0627\u062D\u062F ${clock(longestVideo)}.` }),
       /* @__PURE__ */ jsxs(Group, { label: "\u062A\u0642\u062F\u0645\u0643", heading: "\u0627\u0646\u062A \u0648\u0627\u0642\u0641 \u0641\u064A\u0646", children: [
         /* @__PURE__ */ jsxs("div", { className: "en-dash", children: [
@@ -30149,7 +30268,19 @@ Public License instead of this License.`;
             ] }) })
           ] }) : null
         ] }, unit.n);
-      }) }) })
+      }) }) }),
+      /* @__PURE__ */ jsxs("footer", { className: "en-footer", children: [
+        /* @__PURE__ */ jsx("p", { className: "en-footer-quote", children: "\xAB\u0623\u062D\u0633\u0646 \u0637\u0631\u064A\u0642\u0629 \u062A\u062A\u0639\u0644\u0645 \u0625\u0646\u062C\u0644\u064A\u0632\u064A \u0625\u0646\u0643 \u062A\u0645\u0627\u0631\u0633 \u0643\u0644 \u064A\u0648\u0645.\xBB" }),
+        /* @__PURE__ */ jsxs("nav", { className: "en-footer-nav", "aria-label": "\u0631\u0648\u0627\u0628\u0637 \u0627\u0644\u0641\u0648\u062A\u0631", children: [
+          /* @__PURE__ */ jsx(Link, { to: "/", children: "\u0627\u0644\u062E\u0637\u0629" }),
+          /* @__PURE__ */ jsx(Link, { to: "/letters", children: "\u0627\u0644\u062D\u0631\u0648\u0641" }),
+          /* @__PURE__ */ jsx(Link, { to: "/review", children: "\u062A\u062F\u0631\u064A\u0628" }),
+          /* @__PURE__ */ jsx(Link, { to: "/reading", children: "\u0642\u0631\u0627\u0621\u0629" }),
+          /* @__PURE__ */ jsx(Link, { to: "/checkup", children: "\u0627\u0644\u0641\u062D\u0635" }),
+          /* @__PURE__ */ jsx(Link, { to: "/sources", children: "\u0627\u0644\u0645\u0635\u0627\u062F\u0631" })
+        ] }),
+        /* @__PURE__ */ jsx("p", { className: "en-footer-meta", children: "Read English \xB7 \u0627\u062A\u0639\u0644\u0651\u0645 \u0627\u0644\u0646\u0647\u0627\u0631\u062F\u0647\u060C \u0627\u062A\u0643\u0644\u0645 \u0628\u0643\u0631\u0629" })
+      ] })
     ] });
   }
   function ProgressLink({ value }) {
