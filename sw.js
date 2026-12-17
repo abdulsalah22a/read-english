@@ -1,6 +1,6 @@
 /* Read English service worker: every online load checks the network first, so a
    new deploy is visible on the next reload. Offline still works from the cache. */
-const VERSION = '20261217090000';
+const VERSION = '20261218014500';
 const CACHE = 'read-english-' + VERSION;
 const SHELL = ['./', 'index.html', 'main.css?v=' + VERSION, 'main.js?v=' + VERSION];
 
@@ -14,6 +14,9 @@ const isCode = (url) => /\/main\.(js|css)$/.test(url.pathname)
     || /\/sw\.js$/.test(url.pathname);
 
 self.addEventListener('install', (event) => {
+    // Take over as soon as the new file is in, so a stuck old cache cannot
+    // outlive a deploy while a tab stays open.
+    self.skipWaiting();
     event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)).catch(() => undefined));
 });
 
