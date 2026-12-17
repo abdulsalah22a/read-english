@@ -1,8 +1,17 @@
-/* Read English service worker: the shell comes from cache on a repeat visit,
-   and a new deploy is picked up in the background. */
-const VERSION = '20261217081000';
+/* Read English service worker: every online load checks the network first, so a
+   new deploy is visible on the next reload. Offline still works from the cache. */
+const VERSION = '20261217083000';
 const CACHE = 'read-english-' + VERSION;
 const SHELL = ['./', 'index.html', 'main.css?v=' + VERSION, 'main.js?v=' + VERSION];
+
+const withTimeout = (ms, run) => new Promise((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error('slow network')), ms);
+    run().then((value) => { clearTimeout(timer); resolve(value); }, (error) => { clearTimeout(timer); reject(error); });
+});
+
+const isCode = (url) => /\/main\.(js|css)$/.test(url.pathname)
+    || url.pathname.indexOf('/chunks/') !== -1
+    || /\/sw\.js$/.test(url.pathname);
 
 self.addEventListener('install', (event) => {
     event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)).catch(() => undefined));
@@ -11,7 +20,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
     event.waitUntil((async () => {
         const keys = await caches.keys();
-        await Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)));
+        await Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key)));
         await self.clients.claim();
     })());
 });
@@ -25,13 +34,16 @@ self.addEventListener('fetch', (event) => {
     if (req.method !== 'GET') return;
     const url = new URL(req.url);
     if (url.origin !== location.origin) return;
-    // Navigations: network first so a new deploy is seen, cache as the fallback.
+
+    // Pages: the network decides, the cache only covers being offline.
     if (req.mode === 'navigate') {
         event.respondWith((async () => {
             try {
-                const fresh = await fetch(req);
-                const cache = await caches.open(CACHE);
-                cache.put('index.html', fresh.clone()).catch(() => undefined);
+                const fresh = await withTimeout(4000, () => fetch(req, { cache: 'no-store' }));
+                if (fresh && fresh.ok) {
+                    const cache = await caches.open(CACHE);
+                    cache.put('index.html', fresh.clone()).catch(() => undefined);
+                }
                 return fresh;
             } catch {
                 const cache = await caches.open(CACHE);
@@ -40,10 +52,26 @@ self.addEventListener('fetch', (event) => {
         })());
         return;
     }
-    // Static assets: cache first, refresh in the background.
+
+    // Code: check with the server (a cheap 304 when nothing changed), fall back to cache.
+    if (isCode(url)) {
+        event.respondWith((async () => {
+            const cache = await caches.open(CACHE);
+            try {
+                const fresh = await withTimeout(5000, () => fetch(req, { cache: 'no-cache' }));
+                if (fresh && fresh.ok) cache.put(req, fresh.clone()).catch(() => undefined);
+                return fresh;
+            } catch {
+                return (await cache.match(req)) || Response.error();
+            }
+        })());
+        return;
+    }
+
+    // Pictures, fonts, audio and video: cache first, refresh in the background.
     event.respondWith((async () => {
         const cache = await caches.open(CACHE);
-        const hit = await cache.match(req, { ignoreSearch: false });
+        const hit = await cache.match(req);
         const network = fetch(req).then((res) => {
             if (res && res.ok) cache.put(req, res.clone()).catch(() => undefined);
             return res;
