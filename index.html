@@ -5,8 +5,16 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>اقرا الإنجليزي من الصفر</title>
 <meta name="description" content="كورس إنجليزي من الصفر بالعربي: صوت صوت، وشرح مكتوب لكل حرف، وقراءة متدرجة.">
-<link rel="modulepreload" href="main.js?v=20261217095000">
-<link rel="stylesheet" href="main.css?v=20261217095000">
+<script>
+// The reader's text size is applied before the first paint, so a reload never
+// flashes the default size first.
+try {
+  var savedSize = Number(localStorage.getItem('read-english.textsize.v1'));
+  if (savedSize === 1 || savedSize === 2 || savedSize === 3) document.documentElement.dataset.size = String(savedSize);
+} catch (error) { /* storage blocked: the default size is fine */ }
+</script>
+<link rel="modulepreload" href="main.js?v=20261217101500">
+<link rel="stylesheet" href="main.css?v=20261217101500">
 <style>
 html,body,#root{position:static;height:auto;overflow:visible;overflow-x:clip;overscroll-behavior:auto}
 </style>
@@ -62,6 +70,6 @@ window.instinctFile = {
   </section>
 </div>
 <div id="root"></div>
-<script type="module" src="main.js?v=20261217095000"></script>
+<script type="module" src="main.js?v=20261217101500"></script>
 </body>
 </html>
