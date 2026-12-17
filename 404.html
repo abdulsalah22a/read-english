@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اقرا الإنجليزي من الصفر</title>
+<script>
+/* GitHub Pages serves this file for any unknown path under /read-english/.
+   The app routes on the hash, so send the path back into the hash instead of
+   showing a 404 - links opened in a new tab or copied out of the page land here. */
+(function () {
+  var base = '/read-english/';
+  var path = location.pathname;
+  var rest = path.indexOf(base) === 0 ? path.slice(base.length) : path.replace(/^\/+/, '');
+  rest = rest.replace(/^read-english\//, '').replace(/\/+$/, '');
+  location.replace(base + '#/' + rest);
+})();
+</script>
+</head>
+<body>
+<p>بنفتح الصفحة… <a href="/read-english/">اضغط هنا لو ما فتحتش</a></p>
+</body>
+</html>
