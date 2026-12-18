@@ -1,6 +1,6 @@
 /* Read English service worker: every online load checks the network first, so a
    new deploy is visible on the next reload. Offline still works from the cache. */
-const VERSION = '20261218035000';
+const VERSION = '20261218040000';
 const CACHE = 'read-english-' + VERSION;
 const SHELL = ['./', 'index.html', 'main.css?v=' + VERSION, 'main.js?v=' + VERSION];
 
