@@ -1,0 +1,1 @@
+import{a,b,c,d,e,f,g,h,i,j,k}from"./chunk-FTW2WZ7N.js";import"./chunks/chunk-IHRIUEAN.js";export{f as dictCount,d as dictFailedToLoad,e as dictLoaded,a as dictMeta,g as exampleCount,i as exampleCreditGeneral,j as exampleGeneral,c as loadDict,h as lookupGeneral,b as onDictChange,k as suggestGeneral};
