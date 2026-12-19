@@ -1,4 +1,4 @@
-import{a as n}from"./chunk-FTW2WZ7N.js?v=20261219150000";import{l as a,s as e,t}from"./chunks/chunk-OFQKN3QT.js";import"./chunks/chunk-IHRIUEAN.js";var h=`GNU GENERAL PUBLIC LICENSE
+import{a as n}from"./chunk-FTW2WZ7N.js";import{l as a,s as e,t}from"./chunks/chunk-OFQKN3QT.js";import"./chunks/chunk-IHRIUEAN.js";var h=`GNU GENERAL PUBLIC LICENSE
                        Version 2, June 1991
 
  Copyright (C) 1989, 1991 Free Software Foundation, Inc.,
