@@ -13,13 +13,13 @@ try {
   if (savedSize === 1 || savedSize === 2 || savedSize === 3) document.documentElement.dataset.size = String(savedSize);
 } catch (error) { /* storage blocked: the default size is fine */ }
 </script>
-<link rel="modulepreload" href="main.js?v=20261219133000">
-<link rel="stylesheet" href="main.css?v=20261219133000">
-<link rel="stylesheet" href="dash.css?v=20261219133000">
-    <link rel="stylesheet" href="study.css?v=20261219133000">
-    <link rel="stylesheet" href="nav.css?v=20261219133000">
-    <link rel="stylesheet" href="studio.css?v=20261219133000">
-    <link rel="stylesheet" href="exam.css?v=20261219133000">
+<link rel="modulepreload" href="main.js?v=20261219140000">
+<link rel="stylesheet" href="main.css?v=20261219140000">
+<link rel="stylesheet" href="dash.css?v=20261219140000">
+    <link rel="stylesheet" href="study.css?v=20261219140000">
+    <link rel="stylesheet" href="nav.css?v=20261219140000">
+    <link rel="stylesheet" href="studio.css?v=20261219140000">
+    <link rel="stylesheet" href="exam.css?v=20261219140000">
 <style>
 html,body,#root{position:static;height:auto;overflow:visible;overflow-x:clip;overscroll-behavior:auto}
 </style>
@@ -71,10 +71,35 @@ window.instinctFile = {
     <p class="b-sub">صوت الحرف، بعدين القاعدة، بعدين كلمة حقيقية، وبعدها تقرا لوحدك. كل حاجة بالعربي، والصوت من المتصفح.</p>
     <a class="b-cta" href="#/letters">ابدأ التعلّم ←</a>
     <ul class="b-proof"><li>مجاني بالكامل</li><li>من غير تسجيل</li><li>صوت أمريكي وبريطاني</li></ul>
-    <p class="b-err" id="boot-err">الصفحة بطيئة في التحميل. جرّب تحديث الصفحة.</p>
+    <p class="b-err" id="boot-err">الموقع محتاج ثانية كمان… لو مظهرش، دوس تحديث.</p>
+    <p class="b-err"><button type="button" id="boot-retry" style="margin-top:8px;padding:10px 18px;border:0;border-radius:999px;background:#1f6fd0;color:#fff;font:inherit;font-weight:600;cursor:pointer">حدّث الصفحة</button></p>
   </section>
 </div>
 <div id="root"></div>
-<script type="module" src="main.js?v=20261219133000"></script>
+<script>
+// A stale cache or a half-finished deploy can leave the app unable to start.
+// The retry drops the cache and the service worker, then loads once more; the
+// session flag stops it from looping if the site is genuinely down.
+(function () {
+  var retry = document.getElementById('boot-retry');
+  if (!retry) return;
+  retry.addEventListener('click', function () {
+    retry.disabled = true;
+    retry.textContent = 'بيحدّث…';
+    var done = function () { location.reload(); };
+    try {
+      if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) {
+        navigator.serviceWorker.getRegistrations().then(function (list) {
+          list.forEach(function (reg) { reg.unregister(); });
+          if (window.caches && caches.keys) {
+            caches.keys().then(function (keys) { return Promise.all(keys.map(function (k) { return caches.delete(k); })); }).then(done, done);
+          } else { done(); }
+        }, done);
+      } else { done(); }
+    } catch (e) { done(); }
+  });
+})();
+</script>
+<script type="module" src="main.js?v=20261219140000"></script>
 </body>
 </html>
