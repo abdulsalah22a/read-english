@@ -1,0 +1,1 @@
+import{c as e}from"./chunk-WF7JB7S7.js";var{BrowserRouter:t,HashRouter:a,MemoryRouter:r,Link:u,NavLink:s,Navigate:R,Outlet:i,Route:m,Routes:c,useLocation:n,useNavigate:v,useParams:L,useSearchParams:N}=e;export{u as a,n as b,v as c,L as d};
